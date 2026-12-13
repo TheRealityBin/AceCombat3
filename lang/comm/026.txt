@@ -1,0 +1,11 @@
+# 026/015.u/001.tim — General route: Megafloat
+3.00	あのデカ物が科学バカの巣だとは、	That monster is a nest of eggheads?
+3.01	世も末だな！	What a world!
+3.02	キース、無駄口叩く前に	Keith, quit running your mouth
+3.03	フロートを叩け！	and hit the float!
+3.04	メガフロートから船舶が発進した。	Ships are leaving the Megafloat.
+3.05	ただちにこれを追撃せよ。	Pursue them at once.
+3.06	よし、フロートから逃げた	Right, I'll sink the speedboats
+3.07	高速艇も沈める。	that fled the float, too.
+3.08	チョロチョロと出てきたな……。	Scurrying out, are they...
+3.09	ん……逃がしたか。	Hm... they got away.

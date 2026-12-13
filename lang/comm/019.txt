@@ -1,0 +1,12 @@
+# 019/015.u/001.tim — flying a Neucom plane, jamming
+3.00	やっぱり、ニューコムの機体は違う。	Neucom planes really are different.
+3.01	でも、ニューコムの	But is it okay to fly
+3.02	カラーリングのままで飛んでいいの？	in Neucom colors?
+3.03	ジャミング、開始します。	Starting jamming.
+3.04	レーダー照射を感知。	Radar lock detected.
+3.05	迎撃に備えろ。	Prepare to intercept.
+3.06	作戦終了。	Operation complete.
+3.07	ただちにＵＰＥＯ本部へ帰還せよ。	Return to UPEO HQ at once.
+3.08	ジャミング、再開。	Resuming jamming.
+3.09	安全な高度まで上昇してください。	Please climb to a safe altitude.
+3.10	着陸します。	Landing.

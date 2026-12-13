@@ -1,0 +1,8 @@
+# 047/015.u/001.tim — Neucom route: space satellites
+3.00	航行時間は三分間です。	You have three minutes of flight time.
+3.01	衛星をすべて破壊してください。	Destroy all the satellites.
+3.02	大気圏に再突入します。	Re-entering the atmosphere.
+3.03	機体を安定させてください。	Keep your aircraft stable.
+3.04	レーダーで大気圏突入成功を確認しました。	Radar confirms successful re-entry.
+3.05	そのまま帰還してください。	Return to base as you are.
+3.06	機首を上げた状態で	With the nose held up,

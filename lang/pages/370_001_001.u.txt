@@ -1,0 +1,9 @@
+# 370/001/001.u.tim
+3.00	だって、楽だし慣れてる事じゃないか。	After all, it's easy, and you're used to it.
+3.01	思い出せ……。	Remember...
+3.02	いつでも、お前たちは時間と物に	You always struggled in a world
+3.03	縛られた世界でアガキ、	bound by time and things,
+3.04	結局、考えるフリだけで	and in the end only pretended to think,
+3.05	何もしてこなかっただろ。	never doing anything.
+3.06	だから、この世界には無駄が増えすぎた。	That's why this world has too much waste.
+3.07	そうは思わないか──？	Don't you think so --?

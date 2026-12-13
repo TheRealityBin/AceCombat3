@@ -1,0 +1,25 @@
+# 384/001/001.u.tim
+3.00	何故この戦闘機は	might wonder why this fighter
+3.01	フォート・グレイス空港上空に現れるまで、	could fly without ever being spotted
+3.02	一度もゼネラルリソース側の	by General Resource's
+3.03	警戒システムに発見されずに	warning systems until it appeared
+3.04	飛行出来たのか……と、疑問に思う方も	over Fort Grace Airport...
+3.05	おられるのではないでしょうか。	some of you may be wondering.
+3.06	もしも、このようにして	If a fighter can slip through
+3.07	戦闘機が簡単に警戒システムを潜り抜け、	the warning systems this easily
+3.08	ゼネラルリソース側の空港に	and land at a
+3.09	着陸する事が出来るならば、	General Resource airport,
+3.10	我々は知らず知らずのうちに	then without knowing it, we are
+3.11	大変な危険と隣り合わせで暮らしている、	living right next to grave danger,
+c.00	とも考えられますよね？	you could say, right?
+c.01	はい、まさに、その通りですね。	Yes, exactly so.
+c.02	そこで我々としては、	So we applied to General Resource
+c.03	ゼネラルリソース本社に	headquarters for special
+c.04	特別な取材許可を申請しました。	permission to report.
+c.05	その結果、今回は、	As a result, General Resource
+c.06	なんとゼネラルリソース防衛部隊隊長	defense unit leader Mr. Abyssal Dision
+c.07	アビサル・ディジョン氏が、	has, remarkably,
+c.08	先程、ビデオフォンを通じて	answered our questions directly
+c.09	我々の疑問に直接答えてくれました。	by videophone a short while ago.
+c.10	それでは早速、	So, without further ado,
+c.11	その模様をＶＴＲでご覧ください。	please watch the tape.

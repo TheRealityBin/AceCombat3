@@ -1,0 +1,25 @@
+# 296/001/000.u.tim
+3.00	前回の事件によって、我々の意志は	The last incident seems to have
+3.01	ＵＰＥＯに限らずニューコムにも	carried our will clearly to Neucom
+3.02	確かに届いたようだ。	as well as UPEO.
+3.03	彼らは、最新の高々度攻撃機を使った	They have launched an attack using
+3.04	戦闘に打って出た。	their newest high-altitude attacker.
+3.05	しかも、我々の持つこれまでの	And we have already confirmed that
+3.06	エアロコフィンが、自力でその高度まで	our current Aero-COFFINs can't
+3.07	到達出来ない事もすでに確認済みだ。	reach that altitude on their own.
+3.08	そこでキミには、今回の作戦用に	So for this mission, I have rushed
+3.09	特殊機体を緊急に用意した。	a special aircraft ready for you.
+3.10	高々度までロケットを使って打ち上げられ、	Rocket up to high altitude,
+3.11	成層圏ギリギリから降下し、	dive from the edge of the stratosphere,
+c.00	自分たちのテクノロジーに頼り	and hit them from above while they
+c.01	油断している彼らを上から叩いてほしい。	rest easy, trusting their technology.
+c.02	私は基地を護衛……	I will guard the base...
+c.03	キースは下から彼らを襲撃し、	Keith will attack them from below,
+c.04	挟み撃ちにするつもりだ。	catching them in a pincer.
+c.05	これは、確かにかつてないタイプの	This is certainly an operation
+c.06	作戦ではある。	like no other.
+c.07	しかし、テクノロジーを売り物にする	But as we take on Neucom in earnest,
+c.08	ニューコムを本気で相手にする以上、	a company that sells technology,
+c.09	これからはゼネラルでの常識など通用しない	there will be more and more times when
+c.10	場面も増えるだろう。	General's common sense won't work.
+c.11	それは、越えねばならない壁だ。	That is a wall we must get over.

@@ -1,0 +1,8 @@
+# 016/015.u/001.tim — airborne troops landing
+3.00	地上に空挺部隊の降下を確認。	Airborne troops landing on the ground.
+3.01	至急、迎撃にあたれ！	Intercept them immediately!
+3.02	……ニューコムの力。	...The power of Neucom.
+3.03	この戦争は、もう止められないのか?!	Can no one stop this war now?!
+3.04	星を目指す光……大きい。	A light reaching for the stars... huge.
+c.00	作戦の成功を確認。	Mission success confirmed.
+c.01	引き続き残存戦力の掃討に移れ。	Now mop up the remaining forces.

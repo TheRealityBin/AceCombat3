@@ -1,0 +1,12 @@
+# 326/001/000.u.tim
+3.00	どうした……またいないのか。	What's this... not there again?
+3.01	それとも居留守か。	Or pretending to be out?
+3.02	まぁ、いい。	Well, fine.
+3.03	──それにしてもだ。	-- Even so.
+3.04	もしかしたら、私の見当違いなのか。	Perhaps I was mistaken.
+3.05	あ……この質問にオマエが	Ah... you don't need
+3.06	答える必要はないぞ。	to answer that.
+3.07	ただな、もし再び私が	But if you should
+3.08	必要になったのならば、	need me again,
+3.09	その時、考える事にしよう。	I'll think about it then.
+3.10	──では、ごきげんよう。	-- Well then, farewell.

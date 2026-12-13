@@ -1,0 +1,9 @@
+# 406/001/000.u.tim
+3.00	……これでＵＰＥＯを使わずして大戦が始まる。	...Now the great war begins without using UPEO.
+3.01	邪魔者は消えた。この漁夫の利、高くつくぞ。	The obstacle is gone. That free ride costs.
+3.02	ふ……いつからいた？	Heh... how long have you been there?
+3.03	わかっている。	I know.
+3.04	ＵＰＥＯのアイドルは、お前にくれてやる。	You can have UPEO's idol.
+3.05	早く、革命とやらでこのＵＳＥＡを焼き尽くせ。	Hurry, burn USEA with your "revolution".
+3.06	……そして、ゼネラルとニューコムの	...And the one standing in the scorched ruins
+3.07	焼け野原に立つのは、私だ。	of General and Neucom will be me.

@@ -1,0 +1,15 @@
+# 288/001/000.u.tim
+3.00	今回のＵＰＥＯとの接触、	I reported this contact with UPEO
+3.01	上司には訓練の際、偶発的に起こった	to my superiors as an accident
+3.02	事故として報告しておいた。	that happened during training.
+3.03	しかし、私の遂げたかった目的は	But the goal I wanted to achieve
+3.04	完璧に達成された。	was achieved perfectly.
+3.05	それから、キミのかつての同僚との接触、	And your contact with your old colleague -
+3.06	あの件については、いつか必ず説明する。	I promise to explain that someday.
+3.07	すまないが、今は何も聞かないで	I'm sorry, but for now
+3.08	おいてくれ。	please don't ask.
+3.09	ただ、私の求めている未来は、	I will only tell you that the future
+3.10	従来の組織を超えたところにある。	I seek lies beyond the old
+3.11	それだけは伝えておこう。	organizations.
+c.00	キミの協力に感謝している。	I'm grateful for your help.
+c.01	では、次は通常の任務で──。	Well then, next time on regular duty --.

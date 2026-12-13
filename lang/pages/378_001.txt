@@ -1,0 +1,25 @@
+# 378/001/000.u.tim
+3.00	メリトン地域の今後１時間以内の	Chance of rain in the Meriton area
+3.01	降水確率は７６．５％です。	over the next hour: 76.5%.
+3.02	予想最高気温は２０℃、	Expected high 20 C,
+3.03	予想最低気温は１５℃……。	expected low 15 C...
+3.04	始まりはキャッシュディスペンサーでした。	It began with the cash dispensers.
+3.05	電脳空間の基幹ルートの制御システムに	A flood of intrusions hit the control
+3.06	大量の割り込みが発生し、	systems of cyberspace's backbone routes,
+3.07	電脳空間を流れるすべての情報が	and all information flowing through
+3.08	混乱している模様です。	cyberspace seems to be in chaos.
+3.09	このためゼネラルリソース、ニューコムの	As a result, many facilities, including banks
+3.10	両社に関連する銀行など多くの施設が	tied to General Resource and Neucom,
+3.11	機能停止に至ったのです。	have stopped functioning.
+c.00	原理的に電脳空間でこのような事故は	In principle, accidents like this
+c.01	起こり得ないはずですが、	can't happen in cyberspace,
+c.02	原因の究明を待ちたいと思います。	so we'll await an explanation.
+c.03	これは事故ではありません。	This was no accident.
+c.04	たった今、入った情報によりますと、	According to information just in,
+c.05	ウロボロスと名乗る集団から、	General Resource headquarters has
+c.06	この一連のパニックを	received a statement from a group calling
+c.07	仕掛けたとの犯行声明が、	itself Ouroboros, claiming it caused
+c.08	ゼネラルリソース本社に届いたとの事です。	this series of panics.
+c.09	ただし……同社の広報では、	However... the company's PR office
+c.10	この件についての	has refused to release
+c.11	情報公開を拒否しています。	any information on the matter.

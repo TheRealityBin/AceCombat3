@@ -1,0 +1,24 @@
+# 309/001/002.u.tim
+3.00	記録を再現しているだけなのだ。	my own data was built.
+3.01	君も電脳化という言葉を知っているだろう。	You know the word "cyberization".
+3.02	人間の精神や心、魂といった	It is the technology of extracting
+3.03	物理的な存在ではない情報だけを抽出し、	only the non-physical information - mind,
+3.04	電子によるネットワーク上で	heart, soul - and booting it as life
+3.05	生命として起動させる技術だ。	on an electronic network.
+3.06	そして、この技術によって	And now that, through it,
+3.07	肉体を捨てて生まれ変わった今の私には、	I have cast off my body and been reborn,
+3.08	確かに欲がない。	I truly have no greed.
+3.09	──あるのは、	-- All I have
+3.10	この世界を食い潰そうとしている人類どもに	is the will to a revolution that deals
+3.11	私と同じ処置を施そうという	the same treatment to the humans
+c.00	革命への意志だけである。	devouring this world.
+c.01	だからこそ私は、私の革命によって	That is why I am confident that
+c.02	まだ誰も成し得なかった	by my revolution I can build
+c.03	新世界を築く自信がある。	a new world no one has achieved.
+c.04	──私を信じてほしい。	-- I want you to trust me.
+c.05	そして、君にもこの来たるべき我々の時代に	And I sincerely hope you will join us
+c.06	参加してほしいと心から願っている。	in this coming age of ours.
+c.07	既に世界は我々の手の内にある。	The world is already in our hands.
+c.08	君からの喜ぶべき回答を待っている。	I await your happy answer.
+c.09	それでは……次は、	Until then... next time,
+c.10	今という名の未来で会おう。	let us meet in the future called now.

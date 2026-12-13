@@ -1,0 +1,5 @@
+# 155/004/000.u.tim
+3.00	ニューコムのロケット打ち上げ目的は、	The aim of Neucom's rocket launch appears to
+3.01	我が社の軌道上レーザー攻撃衛星の破壊だったようだ。	have been destroying our orbital laser satellite.
+3.02	また、宇宙開発基地を占拠する事にも成功した。	We also succeeded in seizing the space base.
+3.03	詳細報告に期待する。	We look forward to your full report.

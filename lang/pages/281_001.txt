@@ -1,0 +1,20 @@
+# 281/001/000.u.tim
+3.00	よう、新入り。	Hey, rookie.
+3.01	確かにオマエの腕は、	Sure, I'll admit your skill is
+3.02	ゼネラルでも中の下ぐらいである事は	about middle-to-low here
+3.03	認めてやる。	at General.
+3.04	だがな、ディジョンにちょっとばかし	But don't go acting big just because
+3.05	気に入られているからって	Dision has taken
+3.06	デカイ顔はするな。	a little shine to you.
+3.07	オマエと奴では、レベルが全くちがう。	You and he are on totally different levels.
+3.08	俺には、まだ奴がどういうつもりで	I still can't figure out
+3.09	オマエを直属の部下にしたのか	why he made you
+3.10	理解できんのだ。	his direct subordinate.
+3.11	オマエがくる前でも	Even before you came,
+c.00	俺と奴で十分だったんだ。	he and I were plenty.
+c.01	……ま、それは俺の気分だから	...Well, that's just how I feel,
+c.02	オマエが気にする事ではないがな。	so don't you worry about it.
+c.03	オマエがヘマをすれば、	Just don't forget: if you mess up,
+c.04	ディジョンが責任を被るって事を	Dision takes
+c.05	忘れるなよ。	the blame.
+c.06	じゃあ。	Later.

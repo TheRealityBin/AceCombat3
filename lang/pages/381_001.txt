@@ -1,0 +1,18 @@
+# 381/001/000.u.tim
+3.00	我々の決起を……多くの人々は、	Many people will surely
+3.01	まだ誤解している事だろう。	still misunderstand our uprising.
+3.02	確かに現時点で人々が目にしているモノは、	True, what people see right now is
+3.03	人類にとってお馴染みの	nothing but the killing
+3.04	殺し合いに過ぎないからだ。	so familiar to mankind.
+3.05	ただ……これだけは言っておこう。	But... let me say this much.
+3.06	ゼネラルリソース、ニューコム、	The armies held by General Resource,
+3.07	ＵＰＥＯといった組織が保持している軍隊と	Neucom and UPEO, and the fighting going on
+3.08	たった今も行われている交戦は、	even now, are the gateway
+3.09	我々が望む革命にとって入口。	to the revolution we desire.
+3.10	……そう。	...Yes.
+3.11	我々にとって真実の敵とは、	Our true enemy
+c.00	ゼネラルリソース、ニューコム、	is not General Resource, or Neucom,
+c.01	ましてＵＰＥＯなどといった権力ではない。	much less a power like UPEO.
+c.02	この革命が完成する時、	When this revolution is complete,
+c.03	我々が──いや、人類全体が掴むモノは	what we -- no, all mankind -- will grasp
+c.04	このような権力ではない！	is no power like these!

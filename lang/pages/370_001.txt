@@ -1,0 +1,25 @@
+# 370/001/000.u.tim
+3.00	さてさて、このメールが送信された	Now, now, to all of you
+3.01	全ての諸君に対し、	who received this mail,
+3.02	ここで一つ断っておく事がある。	let me make one thing clear.
+3.03	この飛行船には、殺傷能力の高い	This airship is fully loaded
+3.04	細菌兵器を満載しておいた。	with a highly lethal bioweapon.
+3.05	そう──	Yes --
+3.06	今後、我々の行動を邪魔しようとする	it means we're always ready
+3.07	ヤカラには、いつでもとっておきの	to deliver a special present
+3.08	プレゼントをお届けする準備は、	to anyone who tries
+3.09	してあるという意味だよ。	to get in our way.
+3.10	そのくらい理解していただけるだろうね。	You can understand that much, surely.
+3.11	しかし、それ以上……お前たちは考えるな！	But beyond that... don't you think!
+c.00	ただ、見ていろ！	Just watch!
+c.01	この誰もが知っている欲によって	Toward a world rotted through
+c.02	腐りきった世界に向けて、	by the greed everyone knows,
+c.03	我々が行おうとしている崇高なる目的と	you need know nothing of the noble goal
+c.04	それにいたるまでの行動と意味について、	we pursue, or of the actions
+c.05	何も知る必要などないぞっ！	and meaning that lead to it!
+c.06	どうだ……この方が、わくわくするだろう？	Well... isn't this more thrilling?
+c.07	お前たちが、我々の意味について考え	The mere thought of you pondering
+c.08	ナニガシかの推測をするのではないか	our meaning and guessing at something
+c.09	と思っただけで虫酸が走るんだよ。	makes my skin crawl.
+c.10	だから、ただ見ているだけでいい。	So just watch.
+c.11	我々の好意は受けるべきだ。	You should accept our kindness.

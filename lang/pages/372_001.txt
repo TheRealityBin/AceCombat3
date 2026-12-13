@@ -1,0 +1,25 @@
+# 372/001/000.u.tim
+3.00	全ての配信コマンドを通じて	Breaking news on
+3.01	ニュース速報をお伝えします。	all broadcast channels.
+3.02	ＵＰＥＯの代表議員で、	The UPEO plane carrying Director
+3.03	先のゼネラルリソースとニューコムによる	Gabriel W. Clarkson, UPEO's representative,
+3.04	フェイス・パーク紛争でも、	known for bringing General Resource
+3.05	両社の代表を平和的な解決のテーブルに	and Neucom to the table
+3.06	座らせた功労者として知られる、	in the Faith Park conflict,
+3.07	ガブリエル・Ｗ・クラークソン代表を乗せた	appears to have crashed,
+3.08	ＵＰＥＯ専用機の墜落が	as was confirmed
+3.09	つい先程、確認された模様です。	a short while ago.
+3.10	現場は、ランパート地区付近の山中で、	At the site, in the mountains near Rampart,
+3.11	半径５キロに渡って専用機のものと	wreckage believed to be from the plane
+c.00	見られる残骸が散乱しています。	is scattered over a 5 km radius.
+c.01	乗員乗客の安否については、	Given the damage to the aircraft,
+c.02	機体の損傷度から見ても	prospects for the crew and passengers
+c.03	絶望的な見通しです。	are grim.
+c.04	現場では、地元警察とＵＰＥＯが協力し、	Local police and UPEO are working
+c.05	現場付近での捜索活動を続けています。	together on searches near the site.
+c.06	同機は、今日午後１時、	The plane left New Ark airport,
+c.07	ＵＰＥＯ本部のあるニューアーク空港から	home of UPEO HQ, at 1 p.m. today
+c.08	クラークソン代表を乗せ離陸、	with Director Clarkson aboard,
+c.09	メリトン地域緊張緩和協議会が開催される	bound for Cape Rainey airport, where
+c.10	ケイプ・レイニー空港に向かう途中でした。	the Meriton détente talks are held.
+c.11	墜落の原因について、ＵＰＥＯでは、	As to the cause, UPEO

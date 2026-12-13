@@ -1,0 +1,17 @@
+# 015/015.u/001.tim — Erich and Rena, high-altitude attack plane
+3.00	何の為に俺、こんな事やって……。	What am I even doing this for...
+3.01	ただ、飛ぶ為。	Just to fly.
+3.02	決まってるじゃない。	Isn't that obvious?
+3.03	高々度攻撃機より	Fighters appear to have launched
+3.04	搭載機が発進した模様。	from the high-altitude attacker.
+3.05	ただちに捕捉し、迎撃せよ。	Lock on and intercept at once.
+3.06	空を目指す翼があれば、	As long as I have wings for the sky,
+3.07	いつまでも……こうして、	forever... like this...
+3.08	ここで生きる為なら、何でもしてやる。	I'll do anything to live up here.
+3.09	その為なら、仲間でも撃ち落とすのかよ！	Even shoot down your friends?!
+3.10	その通りだわ……いい？	That's right... listen.
+3.11	わたしたちにもともと翼なんてない。	We never had wings to begin with.
+3.12	この空が嫌なら、	If you hate this sky,
+3.13	その羽、自分で今すぐもげばいい！	tear off those wings yourself, now!
+3.14	レ、レナ……。	R-Rena...
+3.15	泣いてるのか？	Are you crying?

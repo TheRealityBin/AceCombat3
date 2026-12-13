@@ -1,0 +1,13 @@
+# 347/001/000.u.tim
+3.00	ねぇ、ニューコムの次はゼネラル……。	Hey, after Neucom it's General...
+3.01	誰が私たちにとって本当の敵？	Who's our real enemy?
+3.02	そうやって、どっちも自分が可愛いから	Both just look out for themselves,
+3.03	こっそり色々やるのに、	doing all sorts of things in secret,
+3.04	外面の平和を守ってる	and that's why they need groups like us
+3.05	俺達みたいな組織が必要だって事。	to keep up a peaceful front.
+3.06	そうそう、世間が言うように	Yeah, like people say,
+3.07	ＵＰＥＯはハリボテの虎なんだろ。	UPEO is a paper tiger.
+3.08	理想だけの治安維持なんて	Who wants peacekeeping
+3.09	誰がほしいと思う？	that's nothing but ideals?
+3.10	さぁね。	Who knows.
+3.11	ほんと、考えても無駄ね。	Really, it's no use thinking about it.

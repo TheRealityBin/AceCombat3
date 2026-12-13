@@ -1,0 +1,7 @@
+# 138/003/000.u.tim
+3.00	緊急連絡！	Urgent message!
+3.01	我が軍が保管していた極秘研究ユニットが	A top-secret research unit in our
+3.02	何者かによって奪取された。	custody has been stolen by someone.
+3.03	現在その極秘研究ユニットは解体され、	The unit has been dismantled and is
+3.04	廃線上を装甲列車で運搬されている。	moving by armored train on a disused line.
+3.05	全力で、この極秘研究ユニットを奪回せよ！	Recover the research unit at all costs!

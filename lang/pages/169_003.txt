@@ -1,0 +1,8 @@
+# 169/003/000.u.tim
+3.00	我々の偵察衛星が海上に落下したとの連絡が	We've received word that our recon
+3.01	入りました。	satellite has fallen into the sea.
+3.02	すでに回収部隊が向かいましたが、	A recovery team is on its way, but
+3.03	事態をゼネラルリソースがキャッチし、	General Resource has caught wind of it
+3.04	衛星の持つ情報を奪取しようとしています。	and aims to steal the satellite's data.
+3.05	回収部隊を援護し、ゼネラルリソースへの機密漏洩を	Cover the recovery team and keep the
+3.06	防いでください。	secrets out of General's hands.

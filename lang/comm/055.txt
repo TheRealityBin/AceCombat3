@@ -1,0 +1,21 @@
+# 055/015.u/001.tim — Fi chases Cynthia: Sphyrna
+3.00	お願い……姉さんを見つけて。	Please... find my sister.
+3.01	行きます！	Here I go!
+3.02	ウロボロスの中枢である	The air carrier Sphyrna, the heart
+3.03	空中空母スフィルナが出現。	of Ouroboros, has appeared.
+3.04	全力でこれを破壊してください！	Destroy it with everything you have!
+3.05	あれがスフィルナ……。	So that's the Sphyrna...
+3.06	なんて大きさ！	It's enormous!
+3.07	……くっ、歯が立たない！	...Ugh, we can't touch it!
+3.08	姉さん……お願いっ！	Sis... please!
+3.09	戻ってきて！	Come back!
+3.10	くっ……待って！　姉さんっ！	Ugh... wait! Sis!
+3.11	もう一息かもしれないのに……逃げられた！	We were so close... she got away!
+3.12	あそこに……姉さんが！	There... it's my sister!
+3.13	電脳化の希望者リストに姉さんの名前、	Ever since I found your name on the
+3.14	見つけちゃった時から、	list of cyberization volunteers,
+3.15	何がいけなかったんだろうって、ずっと考えている。	I keep asking what went wrong.
+3.16	もう……止められないのかな？	Is it... too late to stop you?
+3.17	でも、姉さんにもう一度会って、ちゃんと伝えたい。	But I want to see you once more and tell you
+3.18	……自分の気持ち。	...how I really feel.
+3.19	もう止められなくてもいい。ただ、もう一度！	Even if I can't stop you. Just once more!

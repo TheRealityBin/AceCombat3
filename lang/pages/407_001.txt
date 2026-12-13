@@ -1,0 +1,6 @@
+# 407/001/000.u.tim
+3.00	我がゼネラルグループへの入社を心から歓迎する。	We warmly welcome you to the General Group.
+3.01	これからの君には、この地球で最も巨大な	From now on, carry with pride your place in
+3.02	多国籍複合企業体ゼネラルグループの一員としての	the General Group, the largest multinational
+3.03	誇りを胸に刻み、これまで以上の活躍をしてほしい。	conglomerate on Earth, and do better than ever.
+3.04	我々のグループは……。	Our group...

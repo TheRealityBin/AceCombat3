@@ -1,0 +1,35 @@
+# 053/015.u/001.tim — Neucom route finale: Simon helps
+3.00	見つけた！　追いかけるっ！	Found him! Going after him!
+3.01	シンシア……聞こえるか？	Cynthia... can you hear me?
+3.02	私だ、ニューコムのサイモンだ。	It's me, Simon of Neucom.
+3.03	その化け物を止めるつもりなら答えろ。	Answer me if you'll stop that monster.
+3.04	……協力するぞ。	...I'll help you.
+3.05	何で今頃?!	Why now?!
+3.06	私もこの件には責任を感じてるんでね。	I feel responsible for this too.
+3.07	オマエ達、早く倒せ。	Hurry and bring it down,
+3.08	ナイトレーベンを。	the Night Raven.
+3.09	チョロチョロとっ！	Scurrying around!
+3.10	あれは都市のイーオン・ジェネレーターで	It draws its agility from the city's
+3.11	機動性を得ている。	ion generators.
+3.12	それを全て破壊すれば、あれは羽を毟られた	Destroy them all and it's a crow
+3.13	カラス同然だ。	with its feathers plucked.
+3.14	情報は確認した。	Information confirmed.
+3.15	早くやれ！	Do it, quick!
+3.16	また逃げるぞ……。	It's getting away again...
+3.17	よし！　動きが止まった！	Yes! It's stopped moving!
+3.18	一気に叩く！	Hit it all at once!
+3.19	……サイモン。	...Simon.
+3.20	どういうつもりか知らないけど	I don't know what you're after,
+3.21	感謝してる。	but thank you.
+3.22	いや、私は大事な実験の被験者を	No, I just don't want to lose
+3.23	失いたくはないからな。	an important test subject.
+3.24	オマエ達、ニューコムに戻れ。	You two, come back to Neucom.
+c.00	手は打っておいた。	I've taken care of things.
+c.01	じゃあな。	So long.
+c.02	シンシア、実験室で待っている。	Cynthia, I'll be waiting in the lab.
+c.03	ねぇ、聞こえてる？	Hey, can you hear me?
+c.04	最後までつきあってくれて、ありがとう。	Thanks for sticking with me to the end.
+c.05	……ね、今度は、私があなたに付き合うから	...Hey, this time I'll go with you,
+c.06	行き先を決めてくれる？	so will you pick where we go?
+c.07	ニューコムに戻っても、どこか知らない国でもいい。	Back to Neucom, or some unknown land.
+c.08	ね、答えて……聞こえてないの？	Hey, answer me... can't you hear me?

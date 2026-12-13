@@ -1,0 +1,23 @@
+# 342/001/000.u.tim
+3.00	聞いたか!?	You hear?!
+3.01	今さっきフランカーと	Just now, the Flanker
+3.02	彼女のＥＩＮＳＩシステムが、	and her EINSI system
+3.03	ぶち壊れたらしい。	apparently got wrecked.
+3.04	しかも、それが整備不良の	And it was a mistake made
+3.05	チェックやってた時のミスでだ。	while checking for maintenance faults.
+3.06	お前も整備には、気を使った方がいい。	You'd better watch your maintenance too.
+3.07	全く！　いくら最近、出撃が増えたからって	Geez! Even with all the sorties lately,
+3.08	そりゃない話だろ。	that's just ridiculous.
+3.09	こんな事だから、	This is exactly why people call UPEO
+3.10	ＵＰＥＯは張り子の虎だとか、	a paper tiger
+3.11	軍隊ゴッコとか言われるんだよ。	or playing soldiers.
+c.00	当分出撃出来ない事になるだろうな。	She won't be flying for a while.
+c.01	こんな時！	At a time like this!
+c.02	割り込んでごめん……出撃命令です！	Sorry to cut in... we have sortie orders!
+c.03	いよいよニューコムの連中、	Looks like Neucom is finally
+c.04	本気で歴史を変える気みたいね。	serious about changing history.
+c.05	タイミング悪いけど、	Bad timing, but
+c.06	ＵＰＥＯの大スターは欠席。	UPEO's big star is absent.
+c.07	私たちだけで何とかしましょ！	Let's handle it ourselves!
+c.08	じゃ、あとは上空で。	See you up there.
+c.09	この状態じゃ、レナのやつ……	In this state, Rena...

@@ -1,0 +1,16 @@
+# 380/001/000.u.tim
+3.00	はい、空港です。	Yes, this is the airport.
+3.01	こちらでは、各地区を結ぶエア・ラインが	Here, all flights on the air lines
+3.02	全便欠航となっています。	linking each district are canceled.
+3.03	その理由についての発表はまだありません。	No reason has been announced yet.
+3.04	一部地区でゼネラルリソースの制空権が	There are rumors General Resource has
+3.05	完全に略奪されたとの噂もあり、	totally lost air control in some areas,
+3.06	空港は混乱の極みを見せています。	and the airport is in utter chaos.
+3.07	みなさん。	Everyone,
+3.08	私はジオフロントから	I'm reporting from about
+3.09	５０キロほど離れた場所から	50 km away from
+3.10	お送りしています。	the Geofront.
+3.11	ご覧いただけるでしょうか？	Can you see?
+c.00	私の上空では、多数の戦闘機の編隊が、	Above me, the camera has caught many
+c.01	ジオフロント方面に向かっていく姿を	fighter formations heading
+c.02	何度もカメラで捉えています。	toward the Geofront.

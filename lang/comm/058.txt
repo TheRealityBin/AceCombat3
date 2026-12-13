@@ -1,0 +1,37 @@
+# 058/015.u/001.tim — Fi route finale: hacking the ion generators
+3.00	見つけた！　……速い！	Found it! ...It's fast!
+3.01	例の機体はジオフロント内の	We've learned that aircraft draws
+3.02	イーオン・ジェネレーターによって	its performance from the ion
+3.03	性能を高めている事が判明しました。	generators inside the Geofront.
+3.04	そこで、研究員サイモンの提案により	So, at researcher Simon's suggestion,
+3.05	イーオン・ジェネレーターにハッキングを仕掛けます。	we will hack the ion generators.
+3.06	このタイミングで例の機体を破壊……	Destroy the aircraft at that moment...
+3.07	タイミングはＨＵＤにて指示を出します。	The timing will be shown on your HUD.
+3.08	これが成功すれば、ウロボロスは鎮圧できると	If this works, we are certain
+3.09	確信しています。	Ouroboros can be put down.
+3.10	貴君の戦果に期待します。	We're counting on you.
+3.11	まだ？　ハッキングっ！	Not yet? The hacking!
+3.12	準備完了。	Ready.
+3.13	カウントダウンする。	Starting the countdown.
+3.14	ジオフロント内に逃げたもう一機は	The other craft that fled into the
+3.15	ディジョン機と判明。	Geofront is Dision's.
+3.16	追撃してください！	Pursue it!
+3.17	了解っ！　ディジョン！　……悪夢!!	Roger! Dision! ...A nightmare!!
+3.18	死になさい……さっさと！	Just die... already!
+3.19	どうせもう体もないくせに！	You don't even have a body anymore!
+3.20	確実に息の根を止めろ！	Make sure you finish him!
+3.21	奴が電脳空間に逃げ込む前に！	Before he escapes into cyberspace!
+3.22	オマエら雑魚どもに	What would you small fry
+3.23	わたしの何がわかる！	know about me?!
+3.24	助けてぇぇぇ……	Heeelp meee...
+c.00	ヨーコぉぉぉぉぉ！	Yokooooo!
+c.01	……帰ろう。もう、ここには何もない。	...Let's go home. Nothing's left here.
+c.02	この空には。	Not in this sky.
+c.03	私達ずっと一緒だったね。今までありがとう。	We were always together. Thank you.
+c.04	こんな私の事、何度も助けてくれて。	You saved me so many times.
+c.05	私、ニューコム辞める。	I'm quitting Neucom.
+c.06	だから、このランデブーが最後のフライト。	So this rendezvous is my last flight.
+c.07	この空とキミを忘れない。	I won't forget this sky, or you.
+c.08	それから、シンシアのいた空……。	Or the sky where Cynthia was...
+c.09	ハッキング再開。	Resuming the hack.
+c.10	カウントダウンを開始する。	Starting the countdown.

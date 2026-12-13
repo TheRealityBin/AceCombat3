@@ -1,0 +1,3 @@
+# 131/004/000.u.tim
+3.00	ニューコムの機動艦隊は停戦協定により撤退した。	The Neucom fleet withdrew under the ceasefire.
+3.01	この協定により当分の間、戦闘は行われないだろう。	Under this accord, there should be no fighting for now.

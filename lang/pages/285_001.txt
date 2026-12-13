@@ -1,0 +1,12 @@
+# 285/001/000.u.tim
+3.00	なんだ……まだ戻ってないのか。	What... not back yet?
+3.01	オマエは、戦いの基本が	Seems you at least know
+3.02	スピードにある事ぐらいは	that speed is
+3.03	知っているらしいな。	the basis of combat.
+3.04	どうやら俺は、誤解していたようだ。	Looks like I misjudged you.
+3.05	俺は実力のある奴を	I like to think I'm big enough
+3.06	素直に認めるだけの度量は	to give credit to someone
+3.07	あるつもりでいる。	who has real skill.
+3.08	今後もオマエの実力を	Keep showing us
+3.09	俺たちに見せてくれ。	what you can do.
+3.10	じゃあな……また連絡する。	See you... I'll be in touch.

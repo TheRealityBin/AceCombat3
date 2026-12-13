@@ -1,0 +1,3 @@
+# 155/005/000.u.tim
+3.00	ニューコムのミサイル基地の破壊に成功した。	The Neucom missile base was destroyed.
+3.01	困難な作戦をよく遂行した。	You carried out a hard mission well.

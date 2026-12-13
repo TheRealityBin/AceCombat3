@@ -1,0 +1,17 @@
+# 282/001/000.u.tim
+3.00	もう、キースからのメールは見ただろう。	You've seen Keith's mail by now.
+3.01	奴の事は気にしなくていい。	Don't mind him.
+3.02	奴と私は、これまでずっと二人で	He and I have been a team,
+3.03	チームを組んできた間柄だ。	just the two of us, all along.
+3.04	まあ、いい腕を持っているし、	He's good, and one of General's
+3.05	ゼネラルでは屈指の実戦経験者ではある。	most combat-experienced pilots.
+3.06	ただその分……思い込みの激しい奴で、	But for that... he gets fixated,
+3.07	今回のキミをこちらに入れた件では、	and there was some trouble over
+3.08	ちょっとあった。	my bringing you on board.
+3.09	気分屋のところもあるが、	He can be moody, but no pilot
+3.10	戦場では奴ほどの度胸がある	has his nerve
+3.11	パイロットはいない。	on the battlefield.
+c.00	奴と飛ぶのは	Flying with him will be
+c.01	キミにとっていい経験になるだろう。	a good experience for you.
+c.02	それでは、また上空で会うのを	Well then, I look forward
+c.03	楽しみにしている。	to seeing you in the sky.

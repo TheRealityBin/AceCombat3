@@ -1,0 +1,3 @@
+Electrosphere: a coined word from electro and sphere (a sphere where particles gather), naming the space one imagines on a computer network.
+
+Accessing data stored at each address on a network calls to mind moving freely through space to reach the information you want, hence the name.

@@ -1,0 +1,9 @@
+# 397/001/001.u.tim
+3.00	え一、ニュースの途中ですが、	Um, we interrupt the news:
+3.01	たった今、先程まで不通だった	the satellite link that was down
+3.02	衛星回線が繋がったようです。	seems to be back just now.
+3.03	それでは、	So now, please watch the live feed
+3.04	軍事クーデターが発生したと見られる	from a correspondent sent near the scene
+3.05	現地近くの空港からと、	and from an airport close to where
+3.06	現場周辺に向かった特派員からの	a military coup appears
+3.07	中継をご覧ください。	to have broken out.

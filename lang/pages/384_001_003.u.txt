@@ -1,0 +1,19 @@
+# 384/001/003.u.tim
+3.00	関係者からの話によると、	According to insiders,
+3.01	着陸した戦闘機の搭乗員は	the pilot of the fighter that landed
+3.02	とても優秀な人材のようですね？	is very talented, it seems?
+3.03	しかし、同じゼネラルリソースの	But hearing from Keith Bryan,
+3.04	エース・パイロットであり、	also a General Resource ace
+3.05	ディジョン氏とは長年チームを組んでいる	who has teamed with Mr. Dision
+3.06	キース・ブライアン氏の意見を聞くと、	for years, there seems to be
+3.07	どうやら微妙なズレがあるようです。	a slight difference of opinion.
+3.08	あ？　例の戦闘機──？	Huh? That fighter --?
+3.09	いいか、大体がな……	Listen, basically...
+3.10	ＵＰＥＯの腰抜けん中で	could someone who's only good
+3.11	出来るってだけのヤツが、	among UPEO's cowards
+c.00	我らがゼネラルのメンバーとして	cut it as a member
+c.01	通用するか！	of our General?!
+c.02	ま、とりあえず……	Well, for now...
+c.03	お手なみ拝見ってトコだな。	let's see what they can do.
+c.04	──で、	-- And
+c.05	お前らちゃんと取材許可とってんのか？	do you guys even have a press permit?

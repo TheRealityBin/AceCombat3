@@ -1,0 +1,3 @@
+Nano-bite: the product name of a tiny particle-sized robot made with Neucom's nanotechnology. Its built-in program lets it adapt to many environments and evolve as it multiplies.
+
+The name puns on a bug's "bite" and the computer unit "byte".

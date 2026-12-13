@@ -1,0 +1,49 @@
+# 121/000/NNN.u.tim — Data Swallow encyclopedia keyword list (256x18)
+000	ゼネラルリソース社	General Resource
+002	ゼネラルリソース社の事業展開	General Resource's Business
+003	ニューコム社	Neucom
+004	ニューコム社の歴史と現在	Neucom: Past and Present
+009	戦争	War
+010	グローバルウェイ	Global Way
+013	ナイトレーベン	Night Raven
+014	DOE計画	DOE Program
+016	イーオン・ジェネレーター	Ion Generator
+018	ENSI規格	ENSI Standard
+019	オプトニューロン	Opto-Neuron
+020	複製（デッドコピー）	Copy (Dead-Copy)
+021	電脳化（サブリメーション）	Cyberization (Sublimation)
+022	ウロボロス	Ouroboros
+023	ナノバイト	Nano-bite
+024	アントリオン	Antlion
+025	電脳空間（エレクトロスフィア）	Cyberspace (Electrosphere)
+026	スフィア	Sphere
+027	インサネット	In-sa-net
+028	ジャミング	Jamming
+029	データースワロー	Data-swallow
+031	コフィン	Coffin
+032	エアロコフィン	Aero-Coffin
+033	テレイグジスタンス	Tele-existence
+034	ペイトン紛争	Peyton Conflict
+035	DOE極秘開発施設	DOE Secret Lab
+036	DOE軍事研究所	DOE Military Lab
+037	シルバーストーン病	Silverstone Disease
+038	スナイダーズ・トップ	Snyders Top
+040	メリトン地域	Meriton Region
+041	サンドバリー砂漠	Sandbury Desert
+042	紘瀬　玲名	Rena Hirose
+043	フィオナ・フィッツジェラルド	Fiona Fitzgerald
+044	アビサル・ディジョン	Abyssal Dision
+045	キース・ブライアン	Keith Bryan
+046	エーリッヒ・イェーガー	Erich Jaeger
+047	サイモン・コーエン	Simon Cohen
+048	ヨーコ・イノウエ	Yoko Inoue
+049	ギルバート・パーク	Gilbert Park
+050	ガブリエル・W・クラークソン	Gabriel W. Clarkson
+051	アルデア・ナシメント	Aldair Nascimento
+052	Rナンバー	R-number
+056	文字放送	Text Broadcast
+057	情報つばめ会議	Swallow Forum
+058	ナノ・テクノロジー	Nanotechnology
+059	フェイス・パーク紛争	Faith Park Conflict
+060	シンシア・フィッツジェラルド	Cynthia Fitzgerald
+061	ITTC社	ITTC

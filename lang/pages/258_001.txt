@@ -1,0 +1,10 @@
+# 258/001/000.u.tim
+3.00	おいおい……ニュース見たぜ？	Hey, hey... did you see the news?
+3.01	ゼネラルのカタブツ連中、	The stiffs at General are all
+3.02	ニューコム叩きで浮かれてるらしいな。	giddy about beating up on Neucom.
+3.03	これだから軍隊かぶれは困るよな。	That's the trouble with army wannabes.
+3.04	ま……俺達はさ、	Well... the point is,
+3.05	アイツらと違って戦争屋じゃないんだから	we're not warmongers like them,
+3.06	気にする事はないって事。	so don't let it get to you.
+3.07	今のままで十分。	We're fine as we are.
+3.08	ＵＰＥＯじゃいい腕なんだから。	You're one of UPEO's best.

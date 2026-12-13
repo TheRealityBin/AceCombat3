@@ -1,0 +1,19 @@
+# 266/001/000.u.tim
+3.00	あの……実は、どうしても	Um... the truth is, there's something
+3.01	言いたい事があって連絡しました。	I really need to tell you.
+3.02	居ないようなので、伝言だけでも、	You don't seem to be in, so I'll
+3.03	ここに残して置く事にします。	just leave a message here.
+3.04	で、相談というのは、	What I want to talk about
+3.05	私の個人的な事についてなんだけど……。	is something personal...
+3.06	ただ、ここで短く言葉にして	but putting it into a few
+3.07	あなたに伝えるのって、	short words for you
+3.08	私のような奴には難しくて──。	is hard for someone like me --.
+3.09	でも、いつか伝えなければ、	But if I don't tell you someday,
+3.10	きっと後悔してしまうはずだから、	I know I'll regret it,
+3.11	言いたいんです。	so I want to say it.
+c.00	でも、もしかしたら、	But maybe
+c.01	誤解されてしまうかもしれない。	you'll take it the wrong way.
+c.02	でも、このままの状態が続くのはイヤで……	Still, I can't stand things as they are...
+c.03	あ、誰か来たみたい。	Oh, someone's coming.
+c.04	また連絡します。	I'll contact you again.
+c.05	その時は……きっと。	Next time... for sure.

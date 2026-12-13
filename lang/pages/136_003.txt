@@ -1,0 +1,8 @@
+# 136/003/000.u.tim
+3.00	ゼネラルリソース所有の	A Neucom high-altitude attacker has
+3.01	ホワイト・バレー空軍基地に向けて	sortied toward White Valley Air Base,
+3.02	ニューコムの高々度攻撃機の出撃が確認された。	owned by General Resource.
+3.03	クラークソン代表のいない現在、	With Director Clarkson gone, there is
+3.04	両社の戦闘は歯止めが効かない状況だ。	no brake on the fighting.
+3.05	これ以上のエスカレートを招かぬよう	To prevent further escalation,
+3.06	早急に両社の武力衝突を鎮圧せよ！	quickly put down the clash!

@@ -1,0 +1,27 @@
+# 034/015.u/001.tim — General route: Dision defects, Sphyrna
+3.00	先程の返事、答えを考えておけよ。	Have your answer to my offer ready.
+3.01	あ?!　ディジョン！	Huh?! Dision!
+3.02	何、わけのわからない事言ってんだ。	What nonsense are you talking?
+3.03	いいから戦闘に集中しろ！	Just focus on the fight!
+3.04	すぐフィヨルドだ。	The fjord is just ahead.
+3.05	ドックから、潜水艦を含め	A fleet, submarines included,
+3.06	機動艦隊が出撃した。	has sortied from the dock.
+3.07	早急に目標を撃沈せよ！	Sink the targets quickly!
+3.08	例の答えをここで聞かせてもらう。	I'll have your answer now.
+3.09	いいか、よく聞いてくれ。	Listen carefully.
+3.10	これより私は、この戦線から一気に離脱する。	I am leaving this front, right now.
+3.11	もしも私を信じるのなら、このまま後についてこい。	If you trust me, follow me.
+3.12	何だと……ふざけるなっ！	What... are you kidding me?!
+3.13	貴様、本気でおかしいんじゃないか！	Have you really lost it?!
+3.14	敵前逃亡だぞ……いいのか?!	That's desertion... you sure?!
+3.15	もし離脱するなら、この俺が貴様を墜とすぞっ。	Leave, and I'll shoot you down myself.
+3.16	キース、すまない。	Keith, I'm sorry.
+3.17	だが、私は、自分が進むべき道を行く。	But I must walk my own path.
+3.18	ここでお前とのチームは解散だ。	Our team ends here.
+3.19	昔は楽しかった。	It was fun, back then.
+3.20	じゃあな……行くぞ。	So long... let's go.
+3.21	ディジョンのヤツ……ふざけやがって！	Damn you, Dision...!
+3.22	着艦するぞ！	Landing on deck!
+3.23	ありがとう。	Thank you.
+3.24	だが、必ず来てくれると信じていた。	But I knew you would come.
+c.00	あれが我らが母艦、空中空母スフィルナ。	Our mothership, the air carrier Sphyrna.

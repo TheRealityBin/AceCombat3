@@ -1,0 +1,21 @@
+# 375/001/000.u.tim
+3.00	続きまして、	Next,
+3.01	本日の午後３時５６分、	at 3:56 this afternoon,
+3.02	ゼネラルリソースの	General Resource executive
+3.03	アルデア・カルロス・ナシメント常務が、	Aldair Carlos Nascimento
+3.04	急性心不全の為、亡くなりました。	died of acute heart failure.
+3.05	──７５歳でした。	-- He was 75.
+3.06	ナシメント常務は、ここ数年に渡って	Mr. Nascimento reportedly had
+3.07	数回の心臓移植を受けていたそうです。	several heart transplants in recent years.
+3.08	つい最近も同社が開発した人工心臓を	Only recently, at his own request, he had
+3.09	自らの希望で移植していたとの事。	an artificial heart made by his company.
+3.10	死因も……どうやら人工心臓の	The cause of death... appears to be that
+3.11	ネットワークに接続されていた	the auto-control program on the network
+c.00	自動制御プログラムが、何らかの原因で	linked to the artificial heart
+c.01	暴走した事によるものと見られ、	ran wild for some reason,
+c.02	関係者の間でも大きな波紋を呼んでいます。	causing a big stir among those involved.
+c.03	事故の他にテロの可能性も含め、	The company is now conducting
+c.04	同社では大規模な調査が	a large-scale inquiry, including
+c.05	現在も行われています。	the possibility of terrorism.
+c.06	繰り返しお伝えします。	Repeating the news.
+c.07	たった今入った情報によりますと……。	According to information just in...

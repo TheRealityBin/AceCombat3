@@ -1,0 +1,17 @@
+# 316/001/000.u.tim
+3.00	どうやら奴の空母は、	Looks like his carrier
+3.01	メガフロートに向かっているらしい。	is heading for the Megafloat.
+3.02	ただ、今やうちの会社も	But now even our company's
+3.03	指揮系統はまったく機能していない。	chain of command is completely broken.
+3.04	これからは俺の独断で	From here on, on my own call,
+3.05	奴らの空母へ向かうつもりでいる。	I'm going after their carrier.
+3.06	この目でしっかり、	To see with my own eyes
+3.07	奴らがこれから何をする気なのか……	what they're planning to do...
+3.08	そして、ケリをつける為に。	and to settle this.
+3.09	オマエに無理に来いとは言わない。	I won't force you to come.
+3.10	だが、いつの間にか	But for us, who got dragged into
+3.11	こんなものに巻き込まれた俺たちにとっての	all this before we knew it,
+c.00	ケジメだけは、しっかりつけにいこう。	let's at least go and settle our account.
+c.01	これが最後のメールになるかもしれない。	This may be my last mail.
+c.02	──だから、相棒。	-- So, partner.
+c.03	俺はあっちで待ってるからな！	I'll be waiting out there!

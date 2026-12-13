@@ -1,0 +1,7 @@
+# 401/001/000.u.tim
+3.00	これが、Ｒナンバー…。	So this is an R-number...
+3.01	もう、ＵＰＥＯのロゴいれたのか。	They already put the UPEO logo on?
+3.02	ニューコムも必死なのさ。停戦も終わったな。	Neucom's desperate. The ceasefire's over.
+c.00	これが、Ｒナンバー…。	So this is an R-number...
+c.01	もう、ＵＰＥＯのロゴいれたのか。	They already put the UPEO logo on?
+c.02	ニューコムも必死なのさ。停戦も終わったな。	Neucom's desperate. The ceasefire's over.

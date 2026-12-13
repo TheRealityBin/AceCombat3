@@ -1,0 +1,20 @@
+# 278/001/000.u.tim
+3.00	まず、私の言葉を信じ、	First, I am truly grateful that you
+3.01	強引な誘いに応じてくれた事を	believed my words and accepted
+3.02	心から感謝している。	my forceful invitation.
+3.03	キミが見せたこれまでの活躍は、	The skill you have shown so far
+3.04	堕落したＵＰＥＯの駒にしておくには、	is far too precious to leave as
+3.05	あまりに惜しい腕だ。	a pawn of the corrupt UPEO.
+3.06	我々は、今こそ変革の時を	We are now at the threshold
+3.07	迎えようとしている。	of an age of change.
+3.08	胸に大いなる理想を秘めて	It is time to fight with a great
+3.09	戦うべき時である。	ideal held in our hearts.
+3.10	世界は、時に血を持って	At times the world will not move
+3.11	変えなくては動かないものだ。	unless it is changed with blood.
+c.00	──私を信じてほしい。	-- I want you to trust me.
+c.01	さて、今後、君は	From now on, you will be
+c.02	私の直属部隊に配属される。	assigned to my own unit.
+c.03	キミには『イーグルプラス』と	I have prepared the "Eagle+"
+c.04	『セイカーファルコン』を用意してある。	and the "Sakerfalcon" for you.
+c.05	その腕を存分に生かしてもらおう。	Put your skills to full use.
+c.06	期待している。	I expect great things.

@@ -1,0 +1,151 @@
+# 122/000/NNN.u.tim — mail / news subject lines (128x18, one line)
+000	ゼネラルグループ	General Group
+001	蘇った少女の翼	A Girl's Wings Restored
+002	科学の新時代	A New Age of Science
+003	紘瀬　玲名	Rena Hirose
+004	緊急速報　GN紛争突入	Breaking: G-N War
+005	激論！UPEOの立場	Debate! UPEO's Stance
+006	スナイダーズ会談開催	Snyders Talks Open
+007	G戦闘機UPEOに配備	G Fighters for UPEO
+008	大空を舞う鋼鉄のエース	Steel Ace of the Skies
+009	紛争の行方	Where the War Goes
+010	停戦協定締結	Ceasefire Signed
+011	進化するニューコム	Neucom Evolves
+012	目を開け	Open Your Eyes
+013	GN会談開催の見通し	G-N Talks Expected
+014	UPEO専用機墜落	UPEO Plane Crashes
+015	UPEOの行方	UPEO's Future
+016	宇宙戦争勃発か?!	Space War Ahead?!
+017	ナシメント常務逝去	Exec. Nascimento Dies
+018	緊張再び！開戦必至か?!	Tension! War Inevitable?!
+019	GN交戦状態に突入	G and N Now at War
+020	テロ勃発	Terror Attack
+021	目覚めよ	Awaken
+022	テロ被害続報	Terror Damage Update
+023	革命の真意	The Revolution's Aim
+024	無検閲情報	Uncensored Report
+025	電脳化せよ	Be Cyberized
+026	UPEO隊員移籍	UPEO Pilot Defects
+027	暴走する科学の脅威	Science Run Wild
+028	GN関係改善への模索	Seeking G-N Ties
+029	非道！人体実験の事実	Human Tests Exposed!
+030	近代史への招待　第三回	Modern History, Pt. 3
+031	テロ事件の解明困難に	Terror Probe Stalls
+032	UPEO代表緊急記者会見	UPEO Chief Speaks
+033	ウロボロスの指導者	Ouroboros's Leader
+034	速報　クーデター勃発！	Flash: Coup Erupts!
+035	クーデター終結か?!	Coup Over?!
+036	クラークソン氏、亡命！	Clarkson Defects!
+037	電脳世界の可能性	Cyberworld Potential
+038	GN情勢速報	G-N Situation Flash
+039	ニューコム基地事故続報	Neucom Base Blast Update
+040	（チャンネル未設定）	(No channel set)
+041	クーデター速報	Coup Flash
+042	今月の「情報つばめ会議」	Monthly Swallow Forum
+043	おとなしくしとけよ！	Keep Your Head Down!
+044	いい感じだったよ	That Looked Good
+045	始めまして、レナです。	Hello, I'm Rena.
+046	これから……よろしく	Let's Work Together
+047	すごい騒ぎだな！	What a Commotion!
+048	すごい……ね	Amazing... huh
+049	思ったんです。	I Was Thinking.
+050	今のままで充分	You're Fine as You Are
+051	SARF各員へ	To All SARF Members
+052	SARFって……	About SARF...
+053	今日の事……です。	About Today...
+054	お礼を言いたくて……。	I Wanted to Thank You...
+055	相談したい事があって。	I Need to Talk.
+056	責任は私が取ります。	I'll Take Responsibility.
+057	ご苦労だった	Good Work
+058	聞いてもらえないかな	Will You Hear Me Out?
+059	お疲れ	Nice Work
+060	私事で申し訳ないけど	Sorry, It's Personal
+061	出撃に関する確認	Re: Sortie
+062	事後処理関連の通達	Re: Aftermath
+063	これは、私の罪……。	This Is My Sin...
+064	反省……した。	I Thought It Over.
+065	俺、思うんだが	I've Been Thinking
+066	今日、綺麗だったね。	Today Was Beautiful.
+067	UPEOの行く末	UPEO's Fate
+068	今日も、助けられたね。	You Saved Me Again.
+069	私……強くなる。	I'll... Be Stronger.
+070	今後の君の処遇について	On Your Future Post
+071	初陣、見事だった	Fine First Sortie
+072	今後に期待している	Great Expectations
+073	いい気になるな。	Don't Get Cocky.
+074	キースはどうだ？	How's Keith?
+075	いい活躍を見せてもらった	Good Showing
+076	調子はどうだ？	How Are You Doing?
+077	とりあえず、だ	First Things First
+078	俺達の手を煩わせるな	Don't Make Work for Us
+079	協力してほしい	I Need Your Help
+080	協力に感謝する	Thanks for Your Help
+081	先程の件	About Earlier
+082	相棒と呼ばせてもらうぜ	I'll Call You Partner
+083	まだまだ、だな	Still Green
+084	次の作戦について	Re: Next Mission
+085	新型だとさ	New Models, They Say
+086	正道を進む者に後悔はない	The Just Regret Nothing
+087	最近、おかしくないか？	Isn't Something Off?
+088	特殊任務	Special Mission
+089	無茶な作戦だな	Crazy Mission
+090	借りができたな	I Owe You One
+091	今回の君の判断について	On Your Decision
+092	今後の展望は明るい	The Outlook Is Bright
+093	聞いてくれ	Listen
+094	気分はどうだ？	How Do You Feel?
+095	飲もう！	Let's Drink!
+096	崇高なる目的のために	For a Noble Purpose
+097	時は満ちた	The Time Has Come
+098	起きているか？	Are You Awake?
+099	さすがだな、相棒。	Nice One, Partner.
+100	寿命が縮まったぜ	That Took Years off Me
+101	私の真意を伝える	My True Intentions
+102	腑に落ちない事がある	Something Doesn't Add Up
+103	納得できねぇ！	I Don't Buy It!
+104	ようこそ、ウロボロスへ	Welcome to Ouroboros
+105	奴は俺が……	He's Mine...
+106	さっきはどうかしていた	I Wasn't Myself
+107	気持ちの整理がついた	I've Sorted Myself Out
+108	ディジョンの動きを掴んだ	Found Dision's Trail
+109	レナです。覚えてますか？	It's Rena. Remember Me?
+110	我々の力を見せる時が来た	Time to Show Our Power
+111	ニューコムはいかが？	How's Neucom?
+112	そっちは、どう？	How Are Things There?
+113	次に期待しています	Next Time, Then
+114	ちょっと、困ってる	I'm Kind of Stuck
+115	さすが……	Impressive...
+116	あの後の事	About Afterward
+117	まずは、お疲れ様。	First, Good Work.
+118	期待外れだったぞ	You Let Me Down
+119	……思ったんだ	...I Was Thinking
+120	姉さんの事、聞いて	Hear Me Out About Sis
+121	心配させて、ごめんなさい	Sorry I Worried You
+122	ちょっと、迷ってる	I'm a Bit Torn
+123	（無題）	(Untitled)
+124	姉さんの件	About My Sister
+125	どうしてフィーが？	Why Fi?
+126	やはり……来たな	So... You Came
+127	けじめ	Settling Up
+128	ウロボロスって何よ？	What Is Ouroboros?
+129	何がいけなかったんだろう	What Went Wrong?
+130	（無題）	(Untitled)
+131	また会えたな。	We Meet Again.
+132	業務連絡	Business Notice
+133	異動の件	Re: Transfer
+134	レナの事、聞いたか?!	Hear About Rena?!
+135	さっきの件	About Earlier
+136	よっ、エース！	Yo, Ace!
+137	出撃命令です。	Sortie Orders.
+138	結局、戦闘かよ！	Fighting After All!
+139	私達の立場は？	Where Do We Stand?
+140	お久しぶりです。	Long Time No See.
+141	俺達、利用されたのか？	Were We Used?
+142	俺の覚悟を聞いてくれ	Hear My Resolve
+143	罠だ！	It's a Trap!
+144	SARF諸君へ	To All of SARF
+145	信じられない……。	I Can't Believe It...
+146	ディジョンの件	About Dision
+147	助けてくれて、ありがとう	Thanks for Saving Me
+148	出動要請	Call to Sortie
+149	ようやく見つけたよ	Found You at Last

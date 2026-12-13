@@ -1,0 +1,169 @@
+97		空母に着艦するわよ。	Landing on the carrier.
+98		空港に着陸するぞ。	Touching down at the airfield.
+99		では、行きます。	All right, here I go.
+100		着陸します！	Landing now!
+101	Tanker	給油機の接続準備は整いました。適正位置まで前進願います。	Refueling boom is ready. Please move up to the contact position.
+102	Tanker	空中給油を受けてください。	Begin aerial refueling.
+103	Tanker	機体を適正な位置に合わせ、安定させてください。	Hold your aircraft in position and keep it steady.
+104		着陸します。	Landing.
+105	HQ	作戦任務終了だ。	Mission complete.
+106	HQ	空中給油を許可する。	You're cleared for aerial refueling.
+107	Tanker	給油ブーム接続位置まで前進してください。	Move forward to the boom contact position.
+108		では、着陸する。	Okay, bringing it down.
+109		着艦するぞ！	Landing on deck!
+110		あれが我らが母艦、空中空母スフィルナだ。	That's our mothership — the aerial carrier Sphyrna.
+111	Erich	相棒。	Hey, partner.
+112	Erich	やっぱり現れたな。	Knew it'd show up.
+113	Erich	さあ、あの馬鹿でかいフロートを一撃で沈めた化け物でも見物に行こうぜ。	Let's go get a look at the monster that sank that giant float in one hit.
+114	HQ	緊急事態発生。出撃願います。	Emergency situation. Please scramble.
+115	Rena	シャトルには当然武器がないので、我々が盾になるつもりで出ます。	The shuttle's unarmed, so we're going out there to be its shield.
+116	Rena	横にだけじゃなくて、縦にも展開して護衛しましょう。行きます！	Spread out vertically as well as horizontally to cover it. Let's go!
+117		シャトルについて着陸。	Following the shuttle in to land.
+118	HQ	大気圏に再突入します。機首を上げた状態で機体を安定させてください。	Re-entering the atmosphere. Keep your nose up and hold the aircraft steady.
+119		あれが空中空母スフィルナ。	So that's the aerial carrier Sphyrna...
+120		なんて大きさ…	It's enormous...
+121		空母に着艦します。	Landing on the carrier.
+122	Rena	お願い、姉さんを見つけて…行きます。	Please, help me find my sister... I'm going in.
+123	Erich	レナはフランカーに乗れていいよな。—おしゃべりしない！	Lucky you, Rena, getting to fly a Flanker. —Cut the chatter!
+124		攻撃を開始します。	Commencing attack.
+125	HQ	作戦の成功を確認。	Mission success confirmed.
+126	HQ	引き続き、工場周辺の施設を掃討せよ。[?]	Continue sweeping the facilities around the plant. [?]
+127	Keith	さて、UPEOの若造、ゼネラルのエースについて来られるか、まあ見せてくれ。	So, UPEO rookie. Let's see if you can keep up with General's ace.
+128		逃がさせるな。[?]	Don't let them get away! [?]
+129	Keith	この手際がUPEOの限界だな。	So this is the best UPEO can do.
+130	Keith	SARFのエース、また会ったな。	We meet again, SARF ace.
+131	HQ	目標の沈黙を確認。引き続き、残存戦力の掃討に移れ。	Target neutralized. Move on to mopping up the remaining forces.
+132	HQ	軌道艦隊はドックに収容された。	The orbital fleet has been taken into the dock.
+133	HQ	ドックへの攻撃を許可する。直ちに追撃せよ。	You're cleared to attack the dock. Pursue immediately.
+134	Keith	SARFのエース、どうする？ゼネラルに来るか？	What'll it be, SARF ace? Want to come over to General?
+135	Rena	言ってはダメ。あなたはUPEOのパイロットなんだから。	Don't answer that. You're an UPEO pilot.
+136	Keith	そうか、残念だ。SARFのエース。	I see. A shame, SARF ace.
+137	Erich	ちっ、冗談、何言ってんだか。	Tch. As if. What's he even saying?
+138		よし、このままついてこい。	Good. Stay on me.
+139	HQ	航空基地と飛行部隊の防衛はほぼ完了した。しかし、増援部隊の接近を確認している。	The air base and flight units are nearly secured. However, enemy reinforcements are inbound.
+140	HQ	作戦を変更し、この増援部隊の侵攻を阻止せよ。	Change of plan: stop those reinforcements from advancing.
+141		低空飛行で追跡します。	Pursuing at low altitude.
+142		デッキを見失わないよう、高度に気をつけて。	Watch your altitude so you don't lose sight of the deck.
+143	HQ	レーダー網にキャッチされた。これ以上の追跡は危険だ。帰還せよ。	You've been picked up on radar. Further pursuit is too dangerous. Return to base.
+144	HQ	その場所はゼネラルリソースの極秘開発施設と判明した。	That location has been identified as a secret General Resource development site.
+145	HQ	攻撃してくるようなら反撃し、制圧せよ。	If they attack, return fire and take the facility.
+146	Fiona	あの場所には、私の…	In that place... my...
+147	Fiona	私のとても大きな黒い翼。	My great black wings.
+148	Fiona	ナイトレーベン。	Night Raven.
+149	Fiona	ごめんなさい。でも、あの場所には…	I'm sorry. But in that place...
+150	Fiona	不思議な…	Something strange...
+151	Fiona	何かがあった気が…	I feel like something was there...
+152	Fiona	ついてきてくれるの？ありがとう。	You'll come with me? Thank you.
+153		データでは、この地点に…	According to the data, at this point...
+154	Rena	こんな時、こんなところで、どうしてゼネラルが出てくるの。	Why is General showing up here, of all places, at a time like this?
+155	Dision	邪魔、邪魔、邪魔…待て！	In my way, in my way... Wait!
+156	Dision	やはりお前か…まさか。[?]	So it is you... It can't be. [?]
+157	Fiona	どうしてここに今、あなたなんかがいるの。	Why are you here, of all people, now?
+158	Dision	翼を取り戻しに来た。—あれは私の…	I came to take back the wings. —Those are mine...
+159	Fiona	あなたのものじゃない。—またそうやって…	They're not yours. —There you go again...
+160	Fiona	あなたはいつもそうやって。	You always do this.
+161	Fiona	絶対渡さない。もう…	I'll never hand them over. Never again...
+162	Fiona	誰にもナイトレーベンは渡さない。	I won't give Night Raven to anyone.
+163	HQ	偵察機の撃退を確認。直ちに帰還せよ。	Recon aircraft repelled. Return to base immediately.
+164	HQ	飛行船から小型艇が発進した。追跡捕捉し、これを破壊せよ。	A small craft has launched from the airship. Track it down and destroy it.
+165	Erich	な、なんか変じゃないか。	H-hey, doesn't this seem weird?
+166	Erich	なんで俺たちだけしか護衛がいないんだ。いくら極秘でもおかしいと思うだろう。	Why are we the only escort? Even for a secret op, that's strange, right?
+167	Rena	しっかりしなさい。	Get a grip.
+168	Rena	クラクソン代表はしっかりガードするから、二人は空を頼むわよ。[?]	I'll keep Representative Claxon safe. You two handle the skies. [?]
+169	HQ	情報が漏洩したようだ。ゼネラル機が複数接近しつつある。直ちに迎撃態勢を取れ。	It looks like there's been a leak. Multiple General aircraft are closing in. Take up intercept positions now.
+170		目標に攻撃を開始します。	Beginning attack on the target.
+171		目標消滅確認、これより帰還します。	Target destroyed. Returning to base.
+172	HQ	了解。空中給油を受け、帰還せよ。	Roger. Take on fuel from the tanker and return.
+173	HQ	ナノバイトの位置を送る。	Sending you the nanobyte coordinates.
+174	HQ	ポイントに向かってENBを撃ち込め。[?]	Head to the point and fire the ENB. [?]
+175		ありがとう。	Thank you.
+176		やっぱりニューコムの機体は違う。でも…	Neucom's aircraft really are something else. But...
+177		ニューコムのカラーリングのままで飛んでいいの？	Is it okay to fly it in Neucom colors?
+178	HQ	作戦終了。直ちにUPEO本部へ帰還せよ。	Operation complete. Return to UPEO headquarters immediately.
+179	Erich	こりゃ本物の戦争だ。でも戦うしか…	This is a real war now. But we've got no choice but to fight...
+180	Erich	何がUPEOだ。人殺し以外に何ができるって言うんだ。	What good is UPEO? What can it do besides kill people?
+181	Erich	こうなったらクーデターに合流して、レナを連れ戻すしかない。	Then there's only one thing left: join the coup and bring Rena back.
+182	Erich	俺たちSARFには、もう一人借りを返すべき奴が…	We at SARF still have one more debt to repay...
+183	Erich	このままUPEOへ戻ろう。	Let's head back to UPEO.
+184	Erich	さあ、ニューコムの派手野郎を見に行こうか。[?]	Come on, let's go see Neucom's flashy hotshot. [?]
+185	HQ	ニューコム戦闘部隊の離陸を確認。	Neucom combat units confirmed taking off.
+186	HQ	施設を含め、これら全てを破壊せよ。	Destroy all of them, the facility included.
+187	HQ	メガフロートから船舶が発進した。	Ships have set out from the Megafloat.
+188	HQ	直ちにこれを全滅せよ。	Wipe them out immediately.
+189		よし、フロートから逃げた高速艇を沈める。	Okay, sinking the speedboats that fled the float.
+190		ちょろちょろと出てきたな。	Scurrying out one by one, huh.
+191		この辺りにUPEOの非公式施設があるはずだ。	There's supposed to be an unofficial UPEO facility around here.
+192		偵察ポッドで可能な限りデータ収集する。	Collect as much data as possible with the recon pod.
+193		低空で近づき、ターゲットを捕捉、ポイントを確認しろ。	Get in low, lock onto the targets, and confirm the points.
+194		気づかれたか。	Did they spot us?
+195		UPEOから増援部隊が出たようだ。急げ。[?]	Looks like UPEO sent reinforcements. Hurry. [?]
+196	Dision	ゼネラル…忌わしき過去。ここか、こんな場所で…	General... that accursed past. Here, of all places...
+197	Dision	ゼネラルまで…まさか、レナか？誰だ？	Even General... Could it be — Rena? Who's there?
+198	Rena	どうしてここにあなたがいるの。	Why are you here?
+199	Dision	翼がまだ眠っているのを確かめに来た。—え、まだ…	I came to make sure the wings are still sleeping. —What? Still...
+200	Rena	翼があるの？	The wings are here?
+201	Dision	まだわからん。しかし、もしそれが事実なら…	I don't know yet. But if that's true...
+202	Dision	時が来たらお前に届けるつもりだ。—あなた…	When the time comes, I intend to deliver them to you. —You...
+203	Dision	お前は消えろ。	You — get lost.
+204	Dision	これ以上の接触は危険だ。—はい。	Further contact is dangerous. —Yes.
+205		やはりディジョンは参加しない…[?]	So Dision isn't joining in after all... [?]
+206		よう、いい出来じゃないか。	Hey, nice work.
+207		帰ったら報道官に質問してくれ。[?]	Ask the press officer when you get back. [?]
+208		ゼネラルリソース機に告ぐ。	Attention, General Resource aircraft.
+209		これ以上接近すれば攻撃する。退去せよ！	Come any closer and we will open fire. Withdraw!
+210		やはり落とすしかないか。	Guess we'll have to shoot them down after all.
+211		敵の護衛は少数だ。手短に決める。	Their escort is thin. We'll make this quick.
+212		寝首を掻くようで気が乗らないがな。	Feels like stabbing someone in their sleep, though.
+213		その甘さが破滅を招く。	That softness will be your undoing.
+214	HQ	高機動攻撃機から子機が発射された。	The high-mobility attacker has launched drones.
+215	HQ	これらに十分注意し、迎撃態勢を取れ。	Watch out for them and take up intercept positions.
+216	HQ	シャトルの着陸を確認。積荷が降ろされる前に施設もろとも殲滅せよ。	Shuttle landing confirmed. Annihilate it along with the facility before the cargo is unloaded.
+217	Erich	姫がお帰りになっちまったら…[?]	If the princess goes home... [?]
+218	Erich	仕方ねえ、吹き飛ばすぞ！	No choice — blow it away!
+219	HQ	アントリオンの基地殲滅はほぼ完了した。	The Antlion base is almost wiped out.
+220	HQ	緊急事態だ。あのロケットが軌道に乗ると、我々は多大なダメージを受ける。	Emergency. If that rocket reaches orbit, we'll take massive damage.
+221	HQ	直ちに撃墜せよ。	Shoot it down immediately.
+222		迷うな、撃ち落とせ。	Don't hesitate — shoot it down.
+223	Erich	くそ、こっちは俺に任せろ。	Damn it — leave this side to me.
+224	Erich	お前はミサイルを追ってくれ！	You go after the missile!
+225	Erich	おいマジか、やべ…	Hey, seriously? Oh crap...
+226	HQ	ドックから潜水艦を含め、軌道艦隊が出撃した。	The orbital fleet, submarines included, has sortied from the dock.
+227	HQ	早急に目標を撃沈せよ。	Sink the targets at once.
+228	Erich	ディジョンの奴、ふざけやがって。	That bastard Dision, messing with us.
+229	Erich	なんとしてでも奴は俺がやるからな。	I'm taking him out no matter what.
+230	Erich	くそ、こんな雑魚だらけじゃ奴にたどり着けん。	Damn, with all these small fry I can't get to him.
+231		こうなりゃ…	Well then...
+232		撃墜数を競うしかないな。	Guess we'll just have to compete on kill count.
+233		いいか、俺より先に落ちるなよ。	Listen — don't you go down before me.
+234		おはよう。—終わったのか。[?]	Good morning. —Is it over? [?]
+235		誰が何のために作ったものなのか…	Who made it, and for what purpose...
+236		巻き添えはあの男だけで十分ね。—もういいわよ。—お前は誰だ？	That man is enough collateral. —That's enough. —Who are you?
+237		おはよう。さあ…	Good morning. Now then...
+238		この世界を知りなさい。[?]	Learn about this world. [?]
+239		俺に何をした？—ほら、見て。こっちを見てる。	What did you do to me? —Look. It's looking at us.
+240		あと30秒。—なぜ俺はまだ死んでいないんだ。	Thirty seconds left. —Why am I not dead yet?
+241		君のコピーはあっちで起動してる。もう終わったんだろう？—私が見える？	Your copy is running over there. It's over, isn't it? —Can you see me?
+242		俺と違う…	That's not me...
+243		お前は誰だ？—私が見える？—やめろ、やめろ。	Who are you? —Can you see me? —Stop it, stop it!
+244		うん。	Mm.
+245		私が見える？	Can you see me?
+246		[?]	[?]
+247		私が見える？—まだ死んでいないんだ。	Can you see me? —I'm still not dead.
+248		私が見える？	Can you see me?
+249		まだいた。	It's still here.
+250	HQ	メガフロートにニューコム艦隊が集結した。[?]	The Neucom fleet has gathered at the Megafloat. [?]
+251	HQ	これらの軌道艦隊を攻撃せよ。	Attack the orbital fleet.
+252		そう、まずは挨拶代わりだ。[?]	Right — consider this a greeting. [?]
+253		ディジョン、さあ、そこから出てこい。	Dision. Come on out of there.
+254		これで降伏しやがれ。[?]	Now surrender! [?]
+256	HQ	ナイトレーベンと一緒に脱出したと思われるディジョンの戦闘機を確認した。	We've spotted Dision's fighter, believed to have escaped along with Night Raven.
+257	HQ	この事件の結末は、諸君の双肩にかかっている。	How this ends rests on your shoulders.
+258	HQ	なんとしてでも、あの悪魔に魂を売った男を仕留めろ。	Whatever it takes, bring down the man who sold his soul to the devil.
+259	HQ	ディジョンの撃墜を確認。	Dision shot down. Confirmed.
+260	HQ	困難な作戦をよくぞ遂行してくれた。	You carried out a difficult operation admirably.
+261	HQ	諸君の健闘に対して栄誉を讃える。	We honor you for your valiant efforts.
+262		これから破壊するべき目標をこちらから指定する。	We will now designate the targets you are to destroy.
+263		速やかにこの世界から抹殺せよ。健闘を祈る！	Erase them from this world without delay. Good luck!
+264		ご一行も上がってきたか。奴らも必死だな。[?]	So the whole party's come up too. They're desperate. [?]
+265		これで欲に溺れた偽りの科学者どもも終わりだな。[?]	That's the end of those fake scientists drowning in greed. [?]
+266		さあ、行くか。	Well, let's go.

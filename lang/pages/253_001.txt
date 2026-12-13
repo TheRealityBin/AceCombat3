@@ -1,0 +1,12 @@
+# 253/001/000.u.tim
+3.00	あ……どうも。	Oh... hello.
+3.01	これは、あなたに出す	This is the first mail
+3.02	最初のメールになります。	I'm sending you.
+3.03	この戦いが続くのなら、	If this fighting goes on,
+3.04	きっとこれからは、	I may well be flying with you
+3.05	あなたと一緒に飛ぶ事が	more and more
+3.06	増えるのかもしれない。	from now on.
+3.07	今日のような飛び方なら、	If you fly like you did today,
+3.08	見える敵を……	I think you should strike down...
+3.09	あなたが思うように叩けばいいと思う。	the enemies you see, as you see fit.
+3.10	それでは……また。	Well then... until next time.

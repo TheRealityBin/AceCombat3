@@ -1,0 +1,4 @@
+# 387/001/001.u.tim
+3.00	この『Ｓ．Ｏ．Ｃ．文書』には、	This "S.O.C. Document" contains passages
+3.01	確かに人体実験が行われていたと	that can certainly be read to mean
+3.02	取れる記述が存在します。	human experiments took place.

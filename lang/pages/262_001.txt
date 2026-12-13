@@ -1,0 +1,7 @@
+# 262/001/000.u.tim
+3.00	あ……いませんか。	Oh... you're not there.
+3.01	今日はありがとう。	Thanks for today.
+3.02	きっと、まだ、わたし……	I guess I'm... still
+3.03	どこか調子が悪いみたいで。	not quite myself.
+3.04	ごめんなさい。	I'm sorry.
+3.05	それだけ伝えたくて。	I just wanted to tell you that.

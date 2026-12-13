@@ -1,0 +1,16 @@
+# 386/001/001.u.tim
+3.00	常に続けられています。	have continued all along.
+3.01	国家レベルでの政治が意味をなさない	Today, when politics at the
+3.02	現在において、	national level means nothing,
+3.03	ゼネラルリソースとニューコムが、	if General Resource and Neucom
+3.04	全面的に戦っていれば、経済も含め、	were in all-out war, the economy too
+3.05	とっくに大恐慌になっているでしょう。	would long since be in a great depression.
+3.06	まだ……はっきりした事を言える	It's not yet... a stage where
+3.07	段階ではないので、	I can say anything definite,
+3.08	明言は控えさせてもらいます。	so I'll refrain from saying more.
+3.09	が……ごく近い将来に両社のトップが	But... I can promise that the heads of
+3.10	同じテーブルにつく可能性のある事だけは、	both companies may well sit at the same
+3.11	お約束しましょう。	table in the very near future.
+c.00	なるほど。	I see.
+c.01	今後もＵＰＥＯの尽力に期待しています。	We look forward to UPEO's further efforts.
+c.02	今日は本当にありがとうございました。	Thank you very much for today.

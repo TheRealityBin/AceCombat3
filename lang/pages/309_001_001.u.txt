@@ -1,0 +1,25 @@
+# 309/001/001.u.tim
+3.00	──巨大な富の上で	-- General, sleeping idly
+3.01	惰眠を貪り続けるゼネラル。	on its vast wealth.
+3.02	──そのおこぼれで	-- UPEO, desperate to survive
+3.03	生き残ろうと必死なＵＰＥＯ。	on its scraps.
+3.04	──科学という名の欲で	-- Neucom, trying to seize new wealth
+3.05	新たな富を掴もうとするニューコム。	through a greed called science.
+3.06	ヤツらの握る経済力という権力を前にして、	And the old-age rules - politics and law -
+3.07	闘いを放棄した政治や司法といった	that gave up the fight before the power
+3.08	前時代のルールども。	of the economic might they hold.
+3.09	そして、いつの時代でも	And are humans, in every age,
+3.10	人間は欲の為にしか生きる術を学べない	nothing but foolish creatures that can
+3.11	愚かな生き物でしかないのか。	only learn to live for greed?
+c.00	どんな人間でも、夢が希望となり	In anyone, when a dream becomes hope
+c.01	理想が現実として叶うと……欲が生まれる。	and an ideal comes true... greed is born.
+c.02	その欲を目の前にしたら夢などは、	Faced with that greed, dreams are nothing
+c.03	捨てられた猫のように同情と慈悲から来る	but self-satisfaction born of pity and mercy,
+c.04	自己満足でしかない。	like for an abandoned cat.
+c.05	しかし、この人間が	But only I know the one way
+c.06	全ての欲を捨てる事の出来る	humans can cast off
+c.07	唯一の手段を、私だけが知っている。	all their greed.
+c.08	──そう、本当の私には	-- Yes, the real me
+c.09	既に肉体など存在していない。	no longer has a body.
+c.10	今、君が見ている私の姿は、	The me you see now only replays
+c.11	かつて私自身のデータが構築された頃の	a record from the time when

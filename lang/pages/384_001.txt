@@ -1,0 +1,25 @@
+# 384/001/000.u.tim
+3.00	こんばんは。	Good evening.
+3.01	ゼネラルニュース・トゥデイの時間	It's time for General News Today.
+3.02	──カール・ラーソンです。	-- I'm Carl Larson.
+3.03	こんばんは。	Good evening.
+3.04	セリース・クリスティです。	I'm Celise Christie.
+3.05	まず最初は、	First up, the story
+3.06	フォート・グレイス空港に緊急着陸した	of the fighter that made an emergency
+3.07	戦闘機についての話題から……。	landing at Fort Grace Airport...
+3.08	はい、お伝えします。	Yes, here is the report.
+3.09	昨日未明、ゼネラルリソースの	Early yesterday, a single fighter
+3.10	フォート・グレイス空港上空に	suddenly appeared over General Resource's
+3.11	一機の戦闘機が突然あらわれ、	Fort Grace Airport,
+c.00	数分後、第三滑走路に緊急着陸しました。	and minutes later landed on runway 3.
+c.01	当初は所属不明とも伝えられていた同機は、	The plane, at first reported as unidentified,
+c.02	ゼネラルリソース航空警備保障による	turned out, on questioning by
+c.03	取り調べの結果、	General Resource Air Security,
+c.04	ＵＰＥＯ治安維持部隊所属の戦闘機と判明。	to belong to UPEO's peacekeeping force.
+c.05	この着陸の目的は、	The landing is believed to be
+c.06	同機搭乗員のゼネラルリソースへの	the pilot's defection
+c.07	移籍と見られており、	to General Resource,
+c.08	ゼネラルリソース航空警備保障では	and General Resource Air Security
+c.09	現在も搭乗員から	is still questioning
+c.10	詳しい事情を聞いています。	the pilot about the details.
+c.11	さて、皆さんの中にはこのニュースを聞き、	Now, some of you hearing this news

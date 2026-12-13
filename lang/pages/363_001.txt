@@ -1,0 +1,19 @@
+# 363/001/000.u.tim
+3.00	ニューコムとＵＰＥＯ間の対話に対して	Many seem to fear that General Resource's
+3.01	ゼネラルリソース側からの反発が、	backlash against talks between
+3.02	混乱の火種となる事を	Neucom and UPEO could
+3.03	危惧する声も多いようですが？	spark chaos. Your view?
+3.04	はい……ＵＰＥＯの	Yes... a leader like
+3.05	クラークソン代表のような指導者は、	UPEO's Director Clarkson is,
+3.06	前時代的な政治家タイプと言えるでしょう。	you could say, an old-style politician.
+3.07	ゼネラルリソースによる	Since General Resource unified USEA,
+3.08	ＵＳＥＡ統一以降はですよ、	in this age when economic power
+3.09	経済の力が政治や司法を駆逐したこの時代で	has driven out politics and law,
+3.10	彼の行動は私にとっては……	his actions, to me...
+3.11	時代錯誤としか言いようがない。	can only be called anachronistic.
+c.00	それでは、ニューコムと	So you think fighting between
+c.01	ゼネラルリソースの戦闘は、	Neucom and General Resource
+c.02	これからも避けられないと？	will remain unavoidable?
+c.03	ええ、ただ、私が言いたいのは……。	Yes, but what I mean to say is...
+c.04	あ……すいません。	Oh... excuse me.
+c.05	ここでＣＭです。	We'll take a break here.

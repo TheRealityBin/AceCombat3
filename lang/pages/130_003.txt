@@ -1,0 +1,9 @@
+# 130/003/000.u.tim
+3.00	海上移動都市メガフロートに	A Neucom fleet is gathering at
+3.01	ニューコムの機動艦隊が集結しつつある。	the mobile sea city Megafloat.
+3.02	ニューコムの艦勢が整う前にこれを叩く！	Hit it before Neucom's fleet is ready!
+3.03	なお、メガフロートには	Note that the Megafloat holds
+3.04	多数の民間施設が、	many civilian facilities,
+3.05	また、港湾区画には民間船舶が存在する。	and civilian ships are in the harbor.
+3.06	作戦遂行にあたり、	In carrying out the mission,
+3.07	これらへの被害を極力避ける事！	avoid damaging them at all costs!

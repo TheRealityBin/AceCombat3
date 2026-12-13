@@ -1,0 +1,24 @@
+# 011/015.u/001.tim — Rena follows the enemy to General's secret facility
+3.00	低空飛行で追跡します。	Pursuing at low altitude.
+3.01	敵機を見失わないよう、	Don't lose sight of the enemy,
+3.02	高度に気をつけて。	and watch your altitude.
+3.03	レーダー網にキャッチされた。	We've been caught on radar.
+3.04	これ以上の追跡は危険だ。帰還せよ。	Pursuit is too dangerous. Return.
+3.05	彼ら、どこに？	Where are they going?
+3.06	待って！	Wait!
+3.07	ここ……ワタシ、見た事が。	This place... I've seen it.
+3.08	ずっと、前に……誰かと。	Long, long ago... with someone.
+3.09	その場所はゼネラルリソースの	That site has been identified as
+3.10	極秘開発施設と判明した。	a top-secret General Resource lab.
+3.11	攻撃してくるようなら反撃し、	If they attack, return fire
+3.12	制圧せよ！	and take it!
+3.13	わたし、むかし、	Me... a long time ago...
+3.14	あの人、ディジョン！	that man, Dision!
+3.15	あ……	Ah...
+3.16	そこには、ワタシのディジョン。	There was my Dision.
+3.17	ワタシの、とても大きな黒い翼。	My great, big black wings.
+3.18	ないとれーべん……。	Night Raven...
+3.19	ごめんなさい。	I'm sorry.
+3.20	でも、あの場所には、	But in that place,
+3.21	不思議な、何かがあった気が……。	I feel something strange was there...
+3.22	あの場所には、ワタシのディジョン。	In that place was my Dision.

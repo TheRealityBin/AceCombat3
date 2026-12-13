@@ -1,0 +1,8 @@
+# 305/001/000.u.tim
+3.00	準備はこれで全てが完了した。	All preparations are now complete.
+3.01	それもキミの力があってこそのものだ。	None of it would be possible without you.
+3.02	これまでの活躍、心から感謝している。	I'm truly grateful for all you've done.
+3.03	すでに時は近い。	The time is near.
+3.04	この私が秘めたる目的に関しての詳細は、	I will tell you the details of my
+3.05	追って伝える。	hidden purpose later.
+3.06	今は、短い休息をとってほしい。	For now, take a short rest.

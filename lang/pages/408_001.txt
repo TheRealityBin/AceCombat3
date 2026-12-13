@@ -1,0 +1,12 @@
+# 408/001/000.u.tim
+3.00	ようこそ、ニューコムへ。	Welcome to Neucom.
+3.01	我々は明日の世界を創造するソフトウェアの供給を	We are a conglomerate working to supply
+3.02	目的に活動を続ける複合企業です。	software to create tomorrow's world.
+3.03	ニューコムグループは、コンピュータ関連での	The Neucom Group, focused on computer-related
+3.04	環境開発を中心とした	environment development,
+3.05	情報環境開発事業部「ニューコム・インフォ」を軸に、	is built around "Neucom Info" (information),
+3.06	宇宙環境開発事業部「ニューコム・スペース」	"Neucom Space" (space environments),
+3.07	生命環境開発事業部「ニューコム・バイオ」	"Neucom Bio" (life environments),
+3.08	通信環境開発事業部「ニューコム・スフィア」	"Neucom Sphere" (communications),
+3.09	広報外務部「ニューコム・パブリッシング」	and "Neucom Publishing" (PR),
+3.10	という大きな五つのセクションに分かれ……。	five major sections...

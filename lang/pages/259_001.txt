@@ -1,0 +1,13 @@
+# 259/001/000.u.tim
+3.00	このメールは、ＳＡＲＦのメンバーにのみ	This mail is being sent only
+3.01	送信されている。	to members of SARF.
+3.02	注意して聞いてほしい。	Listen carefully.
+3.03	昨日の協定は、現時点で破棄された。	As of now, yesterday's accord is void.
+3.04	我々の得た情報によると	According to our information,
+3.05	すでにゼネラルは、協定の隙をつき、	General has used the accord as cover
+3.06	ニューコムを一気に攻めるようだ。	to launch an all-out attack on Neucom.
+3.07	クラークソン代表が心血を注いだ	UPEO cannot overlook such outrage
+3.08	協定をこのように無視した暴挙は、	that ignores the accord the Director
+3.09	ＵＰＥＯとして見逃すわけにはいかない。	poured his heart and soul into.
+3.10	そこでＳＡＲＦの出番となる。	This is where SARF comes in.
+3.11	今まで以上の活躍に期待する。	I expect more from you than ever.

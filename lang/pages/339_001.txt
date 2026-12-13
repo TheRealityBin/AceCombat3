@@ -1,0 +1,25 @@
+# 339/001/000.u.tim
+3.00	やっと、また会えたな。	So we meet again at last.
+3.01	……どうだ。	...Well?
+3.02	もう、気がついているのかもしれないが、	You may have noticed already, but
+3.03	オマエは私によって造られた	you are a program
+3.04	プログラムだったのだ。	that I created.
+3.05	そして、これまで、オマエが見てきた	And everything you have
+3.06	全ての出来事。	seen so far -
+3.07	この私が、オマエをＡＩとして	every possibility I programmed
+3.08	プログラムした全ての可能性、	you, as an AI, to explore -
+3.09	それが私に答えを教えてくれた。	gave me the answer.
+3.10	ここまで辿りついたオマエは、	You, having come this far,
+3.11	多くのパターンによって	should have been able to
+c.00	変化し続ける全ての世界で	utterly erase that man in every world,
+c.01	あの男を完璧に抹殺することが	each one changing
+c.02	出来たはずだ。	through many patterns.
+c.03	私からヨーコを奪ったあの男、	That man who stole Yoko from me,
+c.04	複製として自分だけは抜け抜けと生き残った	who brazenly survived alone as a copy -
+c.05	あの男、ディジョン！	that man, Dision!
+c.06	奴の思考を複製した	I have completely erased
+c.07	プログラムの端てを完全に消去してやった。	every last scrap of his copied mind.
+c.08	可能性は、全て見せてもらった。	I have seen every possibility.
+c.09	それでは、これから真実の世界へ	Now I shall release you
+c.10	オマエを放つ事にしよう。	into the true world.
+c.11	さぁ、今までの出来事、記憶を全て忘れ、	Now, forget all that happened, every memory,

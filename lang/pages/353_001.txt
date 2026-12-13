@@ -1,0 +1,7 @@
+# 353/001/000.u.tim
+3.00	嘘……。	No way...
+3.01	あの男がクーデターの指導者ですって!?	That man is the leader of the coup?!
+3.02	嘘でしょ？	You're lying, right?
+3.03	この戦い、すべての元凶が……ディジョン。	The root of this whole war... is Dision.
+3.04	みんな……ごめん。	Everyone... I'm sorry.
+3.05	わたし、この目で確かめてくる。	I'm going to see for myself.

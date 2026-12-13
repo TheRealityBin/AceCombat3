@@ -1,0 +1,16 @@
+# 302/001/000.u.tim
+3.00	よっ……元気か？	Yo... how've you been?
+3.01	それにしても、あいも変わらずいい腕だな。	You're as good as ever, I see.
+3.02	これならディジョンの出番が	At this rate, the day Dision
+3.03	なくなる日も近いって。	isn't needed is coming soon.
+3.04	なんか最近……オマエと組んでると、	Lately... flying with you, it's weird,
+3.05	不思議なんだが奴とチーム組んだ頃を	but it reminds me of when
+3.06	思い出す事がある。	he and I first teamed up.
+3.07	最初はやっぱりオマエの時と一緒で	At first, same as with you,
+3.08	嫌な奴で……何かっていうと喧嘩してた。	he got on my nerves... we fought all the time.
+3.09	でも、俺にしてみると、	But to me,
+3.10	それが良かったんだ。	that was a good thing.
+3.11	最近は、奴と喧嘩どころか	Lately we don't even fight -
+c.00	話すらもしなくなったからな。	we don't even talk.
+c.01	──すまん、なんかジジくさい愚痴だった。	-- Sorry, that was an old man's griping.
+c.02	忘れてくれ……。	Forget it...

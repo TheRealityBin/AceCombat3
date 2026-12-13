@@ -1,0 +1,10 @@
+# 295/001/000.u.tim
+3.00	おい……気がついているか？	Hey... have you noticed?
+3.01	最近の命令内容、どうやらディジョンが	Word is Dision is somehow involved
+3.02	関わってるらしいって話なんだ……。	in our recent orders...
+3.03	なんか、雲行きが怪しいと思わないか？	Don't you think things look shady?
+3.04	俺も少し、奴の近辺を調べてみるが、	I'll look around him a little,
+3.05	オマエも気がついた事があったら	and if you notice anything,
+3.06	俺に教えてくれ。	let me know.
+3.07	──頼んだ。	-- I'm counting on you.
+3.08	それじゃあ……またな。	Well then... see you.

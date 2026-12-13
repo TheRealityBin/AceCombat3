@@ -1,0 +1,7 @@
+# Widescreen: terrain/visibility footprint (0x8005fa30) builds its view rays from half-width*32767/H.
+# Widen the half-width by the widescreen factor so cells at the new screen edges are kept.
+8005fad0 { s64 v_=((s64)(s32)R[17]*65536)/gte_ws_scale; R[17]=(u32)(s32)(v_>0x7fff?0x7fff:v_); }
+# Widescreen: HUD target records (s7: +6 radius, +8 screen x, +0xa screen y) hold squeezed GTE x.
+# Un-squeeze around the centre where the target-box/label pass (0x8003f5b0) reads them.
+8003f6bc R[4]=(u32)(u16)WS_X((s16)R[4]);
+8003f6ec R[2]=(u32)(u16)WS_X((s16)R[2]);

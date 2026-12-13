@@ -1,0 +1,3 @@
+# 170/005/000.u.tim
+3.00	回収作戦成功！	Recovery operation successful!
+3.01	偵察衛星の機密漏洩は無事、回避されました。	The recon satellite's secrets did not leak.

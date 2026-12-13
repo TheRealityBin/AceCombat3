@@ -1,0 +1,7 @@
+# 167/003/000.u.tim
+3.00	我々ニューコムが進めている	The space shuttle for our Neucom
+3.01	宇宙開発計画用のスペースシャトルが帰還します。	space program is returning.
+3.02	しかし、これをゼネラルリソースが	But we have learned that General
+3.03	妨害しようとしている情報をキャッチしました。	Resource intends to interfere.
+3.04	無事にスペースシャトルが着陸できるように、	Escort the shuttle so that
+3.05	護衛してください。	it can land safely.

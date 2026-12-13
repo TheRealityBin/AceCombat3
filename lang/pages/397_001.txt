@@ -1,0 +1,25 @@
+# 397/001/000.u.tim
+3.00	続いて、本日の未明に	Next, an update on the explosion
+3.01	ワイアポロ山脈にある	early this morning at a Neucom
+3.02	ニューコム航空基地で起きた	air base in the
+3.03	爆発事故の続報です。	Waiapolo Mountains.
+3.04	原因については、	The cause is still under
+3.05	現在もニューコム・インフォと	joint investigation by
+3.06	現地警察による共同調査が	Neucom Info and
+3.07	続いている状況です。	local police.
+3.08	死亡が確認された方の氏名が、	Neucom Info has released
+3.09	ニューコム・インフォから	the names of those
+3.10	発表になっています。	confirmed dead.
+3.11	その氏名は次のとおり。	They are as follows.
+c.00	──ＮＥＵ所属	-- From NEU:
+c.01	整備士、ロバート・サンダーソンさん、	mechanics Robert Sanderson
+c.02	ジョージ・トムソンさん。	and George Thomson.
+c.03	コム運送のタドコロさん	Mr. Tadokoro of Com Transport
+c.04	……まだ名前がわかっていません。	...first name not yet known.
+c.05	同じく、コム運送のスタークさん	Also Mr. Stark of Com Transport
+c.06	……まだ名前がわかっていません。	...first name not yet known.
+c.07	ＮＥＵ所属パイロット、	NEU pilot
+c.08	フィオナ・Ｃ・フィッツジェラルドさん。	Fiona C. Fitzgerald.
+c.09	同じくパイロット、	Also pilot
+c.10	ケヴィン・ジョーンズさん。	Kevin Jones.
+c.11	え……あ、あ……はい、はい、そうですか。	Uh... oh, oh... yes, yes, I see.

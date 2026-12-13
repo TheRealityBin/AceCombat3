@@ -1,0 +1,15 @@
+# 260/001/000.u.tim
+3.00	こんな事って……	Maybe I really
+3.01	ほんとはあなたに言うべきじゃ	shouldn't be telling you
+3.02	ないのかもしれない。	something like this.
+3.03	でも、聞いて欲しかったから。	But I wanted you to hear it.
+3.04	私、今ＳＡＲＦがやっている事は、	I think what SARF is doing now
+3.05	どこかおかしいと思う。	is wrong somehow.
+3.06	私たちが維持するべき治安は、	The peace we're meant to keep
+3.07	こんな表面的な戦いだけで	can't be settled by these
+3.08	解決なんて出来ない。	surface-level fights.
+3.09	もっと、ずっと大きな、	Something much, much bigger,
+3.10	まだ見えてはこない……	something we can't see yet...
+3.11	うまく説明出来ないんだけど、	I can't explain it well, but
+c.00	誰か別の──。	someone else --.
+c.01	いい……忘れて。	Never mind... forget it.

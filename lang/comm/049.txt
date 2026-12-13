@@ -1,0 +1,42 @@
+# 049/015.u/001.tim — Neucom route: Cynthia joins the coup
+3.00	いよいよ向こうさんも	Looks like the other side
+3.01	本気になってきた！	is getting serious!
+3.02	姉さん……熱くなりすぎないで。	Sis... don't get too heated.
+3.03	作戦中は姉さんと呼ばないっ！	Don't call me sis on a mission!
+3.04	いつも言ってるはず！	I've told you so many times!
+3.05	すいません。	Sorry.
+3.06	甘い！　高度には気をつけるっ！	Sloppy! Watch your altitude!
+3.07	正体不明の空中空母が出現し、	An unknown air carrier has appeared
+3.08	軍事クーデターが勃発しました！	and a military coup has broken out!
+3.09	ただちに帰還してください。	Return at once.
+3.10	まさか?!　予定よりずっと早いじゃない！	What?! That's way ahead of schedule!
+3.11	なんでこんなタイミング！	Why right now?!
+3.12	何、どうしたの？	What is it? What's wrong?
+3.13	ごめん、フィー。	Sorry, Fi.
+3.14	私、やっぱり自分の信じる道を行く。	I'm taking the path I believe in.
+3.15	……どういう意味？　何が?!	...What do you mean? What?!
+3.16	ごめん……説明する時間がなかったけど、	Sorry... I had no time to explain,
+3.17	私はクーデターに参加する。	but I'm joining the coup.
+3.18	反対するならば、ニューコムへ戻りなさい！	If you're against it, go back to Neucom!
+3.19	もしも、私を信じる気があるのなら、	If you're willing to trust me,
+3.20	キミにはこのままついて来てほしい。	I want you to come with me.
+3.21	事情は後で説明します！	I'll explain later!
+3.22	ふざけないで姉さん！	Don't be ridiculous, sis!
+3.23	彼女についていっては駄目！	Don't follow her!
+3.24	戻りなさい……戻って！	Come back... come back!
+c.00	……来てくれた！	...You came!
+c.01	これより、ウロボロスに合流します。	Joining up with Ouroboros.
+c.02	フィー、帰りなさい！	Fi, go home!
+c.03	姉さん、ダメ！	Sis, no!
+c.04	ディジョン、約束どおり来た！	Dision, I came as promised!
+c.05	シンシアです！	It's Cynthia!
+c.06	了解。ニューコム機、空母への着艦を許可する。	Roger. Neucom craft, cleared to land.
+c.07	あれが空中空母スフィルナ……	So that's the air carrier Sphyrna...
+c.08	なんて大きさ！	It's enormous!
+c.09	姉さん、何で……?!	Sis, why...?!
+c.10	……空母に、着艦します。	...Landing on the carrier.
+c.11	貴君の活躍により、ゼネラルリソースの妨害を	Thanks to you, General Resource's
+c.12	食い止める事が出来ました。	interference has been stopped.
+c.13	なお、クーデターに関する詳細は不明です。	Details of the coup remain unknown.
+c.14	私を信じてくれてありがとう。	Thank you for trusting me.
+c.15	緊急事態発生。	Emergency.

@@ -1,0 +1,3 @@
+# 402/001/000.u.tim
+3.00	返して！	Give it back!
+c.00	返して！	Give it back!

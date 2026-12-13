@@ -1,0 +1,8 @@
+# 345/001/000.u.tim
+3.00	割り込んでごめん……出撃命令です！	Sorry to cut in... we have sortie orders!
+3.01	いよいよニューコムの連中、	Looks like Neucom is finally
+3.02	本気で歴史を変える気みたいね。	serious about changing history.
+3.03	タイミング悪いけど、	Bad timing, but
+3.04	ＵＰＥＯの大スターは欠席。	UPEO's big star is absent.
+3.05	私たちだけで何とかしましょ！	Let's handle it ourselves!
+3.06	じゃ、あとは上空で。	See you up there.

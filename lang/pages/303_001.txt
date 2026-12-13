@@ -1,0 +1,11 @@
+# 303/001/000.u.tim
+3.00	どうした、相棒。	What's up, partner?
+3.01	──何とか始末したな！	-- We took care of it!
+3.02	この調子ならディジョンも隊長から廃業か？	At this rate Dision's out of a job as leader?
+3.03	ま、こんな時に休暇をとる奴の事は忘れて、	Forget the guy on vacation now;
+3.04	俺達だけでやっていこうや。	let's just do this ourselves.
+3.05	たまにはそっちからも連絡してくれよ。	Get in touch from your end sometimes.
+3.06	飲みにでも行こうぜ。	Let's go for a drink.
+3.07	あ、でも、その時は──	Oh, but when we do --
+3.08	俺の昔話を嫌っていうほど聞かせるから	I'll bore you sick with my old stories,
+3.09	覚悟しといてくれよな。	so brace yourself.

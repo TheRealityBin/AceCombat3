@@ -1,0 +1,21 @@
+# 333/001/000.u.tim
+3.00	ニューコムの事故、ニュースを見た？	See the news about the Neucom accident?
+3.01	あれ、あれ……絶対に陰謀だわ。	That, that... it's a conspiracy, for sure.
+3.02	フィーが……だから言ったのに！	Fi... I told you so!
+3.03	誘ったのに、ウロボロスに……。	I invited you, to Ouroboros...
+3.04	ずっとずっと言ってたのに	I kept telling you, over and over,
+3.05	いつも意地張って、	but you were always stubborn,
+3.06	馬鹿な、馬鹿な事ばっかり！	so stupid, always so stupid!
+3.07	──肉体に固執するから。	-- Because you cling to your body.
+3.08	死んだら何も残らなくなっちゃうのに。	When you die, nothing is left.
+3.09	私と一緒にここで電脳化しようって言った。	I said, get cyberized here with me.
+3.10	私の言う事を聞いてれば、	If you had just listened to me,
+3.11	こんな事にはならなかった！	this would never have happened!
+c.00	ニューコムの奴ら……	Those Neucom people...
+c.01	結局、ゼネラルと変わらない！	in the end, they're no different from General!
+c.02	やはり革命はしなければ、いけない。	We have to have a revolution after all.
+c.03	この世界は駄目になる。	Or this world will be ruined.
+c.04	ねぇ……キミと私の二人で	Hey... let's you and I
+c.05	ディジョンの革命を完成させて、	complete Dision's revolution,
+c.06	肉体を捨てて──電脳空間の海で	cast off our bodies -- and in the sea
+c.07	人の新しい在り方を手に入れましょう。	of cyberspace, find a new way to be human.

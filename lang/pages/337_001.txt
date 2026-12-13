@@ -1,0 +1,14 @@
+# 337/001/000.u.tim
+3.00	こんなに朝早くから、ごめん。	Sorry it's so early.
+3.01	でも、ニュースをスワローで追ってたから、	But I was following the news on Swallow
+3.02	ぜんぜん眠れなくて……。	and couldn't sleep at all...
+3.03	電脳化の希望者のリストに姉さんの名前、	Ever since I found my sister's name
+3.04	見つけちゃったときから、	on the cyberization volunteer list,
+3.05	何がいけなかったんだろうって、	I keep wondering
+3.06	ずっと考えてる。	what went wrong.
+3.07	もう、止められないのかな。	Is it too late to stop her?
+3.08	でも、姉さんにもう一度会って	But I want to see her once more
+3.09	ちゃんと伝えたい。	and tell her properly
+3.10	──自分の気持ち。	-- how I feel.
+3.11	もう止められなくてもいい。	Even if I can't stop her.
+c.00	ただ、もう一度……。	Just once more...

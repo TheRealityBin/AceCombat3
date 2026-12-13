@@ -1,0 +1,12 @@
+# 276/001/000.u.tim
+3.00	いつもいつも、	Every time, every single time
+3.01	何かあるとあなたに助けられて。	something happens, you save me.
+3.02	今度も、あのままナノバイトに	If the nanobytes had taken
+3.03	機体をやられたら、	my plane this time,
+3.04	きっと心が機械になる痛みに	I don't think I could have borne
+3.05	耐えられなかったと思う。	the pain of my heart becoming a machine.
+3.06	でも、子供の頃……	But when I was a child...
+3.07	私、機械になりたかった。	I wanted to be a machine.
+3.08	どんな病気も──	I wanted a body that could
+3.09	死でさえ、修理してしまえる。	repair any sickness --
+3.10	そんな体になりたかった。	even death.

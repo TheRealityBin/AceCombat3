@@ -1,0 +1,10 @@
+# 315/001/000.u.tim
+3.00	どうしたんだ……何かあったのか？	What happened... is something wrong?
+3.01	途中で動きが、ガクッと落ちただろ。	Your flying dropped off sharply midway.
+3.02	ちゃんと見てたんだからな。	I was watching, you know.
+3.03	心配させないでくれ。	Don't make me worry.
+3.04	まったく、オマエのせいで冷静になったよ。	Geez, you're the one who calmed me down.
+3.05	──ディジョン。	-- Dision.
+3.06	奴の息の根は俺が必ず止めてみせる。	I will finish him off, I swear.
+3.07	それが、パートナーとして	Because that's the last thing
+3.08	俺が奴にしてやれる最後の事だからな……。	I can do for him as his partner...

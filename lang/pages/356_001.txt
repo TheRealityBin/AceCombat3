@@ -1,0 +1,7 @@
+# 356/001/000.u.tim
+3.00	割り込みで失礼。	Sorry to cut in.
+3.01	出動要請です。詳しくはブリーフィングで。	We're called out. Details at the briefing.
+3.02	新しいＲナンバーも配備してあります。	New R-numbers have been deployed too.
+3.03	自分にあったコフィンを見つける為にも	Try several to find
+3.04	色々と試して。	the COFFIN that suits you.
+3.05	では、上空で会いましょう。	See you up there.

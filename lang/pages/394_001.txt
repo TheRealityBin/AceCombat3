@@ -1,0 +1,25 @@
+# 394/001/000.u.tim
+3.00	──まず最初に、	-- First of all,
+3.01	今回、私たちの無作法な訪問にもかかわらず	I thank everyone at Neucom, who opened
+3.02	嫌な顔一つせず扉を開け、	their doors without a frown
+3.03	温かく迎えてくれた	and welcomed us warmly
+3.04	ニューコムのみなさんに感謝を。	despite our rude visit.
+3.05	一人のパイロットと	One pilot and
+3.06	あなた達の勇気ある決断が、	your brave decision
+3.07	私たちを救ったのです。	saved us.
+3.08	そして、私は今日の出来事を	And I will never forget
+3.09	忘れることはないでしょう。	what happened today.
+3.10	本日午後３時をもって、	As of 3 p.m. today,
+3.11	ＵＰＥＯ代表議員	I, UPEO representative
+c.00	ガブリエル・Ｗ・クラークソンは、	Gabriel W. Clarkson,
+c.01	私の部下と	together with my staff and
+c.02	私の専用機乗務員３８名と共に、	the 38 crew of my aircraft,
+c.03	ニューコムグループへの移籍を宣言します！	declare our move to the Neucom Group!
+c.04	この決意に至るまで……。	Until I reached this decision...
+c.05	はい……えー、クラークソン代表議員による	Yes... um, we're bringing you the emergency
+c.06	緊急記者会見をお送りしていますが、	press conference by Rep. Clarkson,
+c.07	どうやら中継の音声が途切れた模様です。	but the audio feed seems to have cut out.
+c.08	中継の回線が繋がり次第、	We'll return to the venue
+c.09	会場の映像に戻りますが、	as soon as the line is back;
+c.10	それまで、もう一度今回の移籍劇についての	until then, let's go over again
+c.11	現在までにわかっている情報を	what we know so far about this defection.

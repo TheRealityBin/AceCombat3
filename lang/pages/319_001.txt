@@ -1,0 +1,16 @@
+# 319/001/000.u.tim
+3.00	今日はお疲れさま。	Good work today.
+3.01	新しい環境にもすぐに慣れてほしいと思う。	I hope you get used to your new home soon.
+3.02	キミには期待している。	We have high hopes for you.
+3.03	今回の転職は、	Your transfer this time was,
+3.04	言わば巻き込まれたカタチでの結果だけど	so to speak, something you were dragged into,
+3.05	ここは、ゼネラルやＵＰＥＯと	but this organization thinks in a
+3.06	根本的な考え方の違う組織だから、	very differently from General or UPEO,
+3.07	私たちニューコムが	so I want you to see freely,
+3.08	目指している新しい世界を	with your own eyes, the new world
+3.09	自由に自分の目で確かめてほしい。	we at Neucom are aiming for.
+3.10	そして、早くニューコムの一員に	And I hope you'll soon become
+3.11	なってほしい。	one of us at Neucom.
+c.00	これから一緒に行動する事が増えると思う。	I think we'll be working together more.
+c.01	今日の活躍、今後の力になるはず。	Today's work will serve you well.
+c.02	──では！	-- See you!

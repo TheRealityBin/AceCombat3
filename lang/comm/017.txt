@@ -1,0 +1,4 @@
+# 017/015.u/001.tim — 
+3.00	くそ！　中身は何だって?!	Damn! What's inside it?!
+3.01	こんなところで！	Not here!
+3.02	わたしがやります。	I'll handle it.

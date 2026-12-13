@@ -1,0 +1,15 @@
+# 324/001/000.u.tim
+3.00	今日、あれから	Today, after that,
+3.01	シャトルの人たちと会いました。	I met the people from the shuttle.
+3.02	宇宙から空に降りてくる時の感じって、	They said coming down from space
+3.03	肉体で知る重力の再発見だって	into the sky is rediscovering gravity
+3.04	言ってました。	with your body.
+3.05	私たちは空より上には	Meeting them made me feel that we
+3.06	上がれないんだって事……	can't go any higher
+3.07	彼らと会って感じました。	than the sky...
+3.08	こういう人たちとの出会いがあると	Meeting people like that, I think
+3.09	ニューコムの新しさにも	I could get used to
+3.10	慣れる事ができそう。	how new Neucom is.
+3.11	キミはどうですか？	How about you?
+c.00	もう慣れましたか？	Used to it yet?
+c.01	──フィーでした。	-- That was Fi.

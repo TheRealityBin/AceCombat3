@@ -1,0 +1,10 @@
+# 170/003/000.u.tim
+3.00	ゼネラルリソースが我々の侵攻に対抗すべく、	We hear General Resource is massing forces
+3.01	空軍基地に兵力を集結中との情報が入りました。	at an air base to counter our advance.
+3.02	そこで、低空で侵入して防空レーダー網を避け、	So we'll go in low, avoid their radar net
+3.03	空軍基地を襲撃します。	and raid the air base.
+3.04	高度には十分に注意して	Watch your altitude closely
+3.05	任務を遂行してください。	as you carry out the mission.
+3.06	なお、今回の任務から新型機	From this mission on, the new
+3.07	『デルフィナス＃３』が配備されます。	"Delphinus #3" is available.
+3.08	ご健闘を祈ります。	Good luck.

@@ -1,0 +1,6 @@
+# 374/001/000.u.tim
+3.00	ニューコムの最前線である宇宙。	Space: Neucom's front line.
+3.01	そこには人類が空へ空へ……高く高く……	There drifts the fruit of a technology
+3.02	その望みを求めた技術の結晶が漂う。	born of mankind's wish: higher, ever higher...
+3.03	しかし、今や戦いの火種は、	But now the sparks of war
+3.04	虚空の果てにまで移ろうと……。	threaten to spread to the ends of the void...

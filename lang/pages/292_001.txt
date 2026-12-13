@@ -1,0 +1,18 @@
+# 292/001/000.u.tim
+3.00	今、水面下では、両社の間で	Right now, beneath the surface,
+3.01	現場を無視した権力抗争が続いているようだ。	a power struggle ignoring the field rages on.
+3.02	誰の目から見ても現状での停戦など、	To anyone's eyes, a ceasefire now is
+3.03	愚か者のあがきにすぎない。	nothing but fools flailing.
+3.04	そんな事にも気付かない	Isn't it just like the desk jockeys
+3.05	デスク・ワーク組らしい努力じゃないか。	not to even notice that?
+3.06	しかし、そのような行為は、	But such acts, now that
+3.07	時代が変革を求めている今、	the times demand change,
+3.08	我々にとって前時代的な足かせにすぎん。	are just old-world shackles to us.
+3.09	──そう思わないか？	-- Don't you think so?
+3.10	我が部署は、独自のルートでそんな奴らの	Through our own channels, our section
+3.11	息の根をとめる情報を手に入れた。	has got intel that will finish them.
+c.00	少し強引な痛みを伴う作業となるだろうが、	It will be forceful, painful work,
+c.01	誰かがやらねばならない。	but someone has to do it.
+c.02	それが、翼を持つ者の責任だ。	That is the duty of those with wings.
+c.03	我々の使命を果たす為に行こう。	Let's go fulfill our mission.
+c.04	後の命令に従い、飛び立ってほしい。	Follow the coming orders and take off.

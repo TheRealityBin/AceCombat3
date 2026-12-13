@@ -1,0 +1,6 @@
+# 176/003/000.u.tim
+3.00	クーデターが起きてしまった以上、	Now that the coup has happened, before
+3.01	我々ニューコムはゼネラルリソースと戦う前に	we at Neucom fight General Resource,
+3.02	クーデターを起こしたウロボロスを叩きます。	we strike Ouroboros, who started it.
+3.03	空中空母から出撃したウロボロスの戦闘機を	Shoot down every Ouroboros fighter
+3.04	すべて撃墜してください。	launched from the air carrier.

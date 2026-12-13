@@ -1,0 +1,3 @@
+# 160/004/000.u.tim
+3.00	ウロボロスに壊滅的ダメージを与える事に成功した。	We dealt Ouroboros a crushing blow.
+3.01	クーデターは終結の兆しを見せている。	The coup is showing signs of ending.

@@ -1,0 +1,8 @@
+# 404/001/000.u.tim
+3.00	止めろ。	Stop.
+3.01	拡大。	Enlarge.
+3.02	明るく。	Brighter.
+3.03	プリント。	Print.
+3.04	出来ました。こちらです。	Done. Here it is.
+3.05	このパイロット……。	This pilot...
+3.06	……なに！　ナイトレーベンが、消えた？	...What! The Night Raven is gone?

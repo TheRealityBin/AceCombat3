@@ -1,0 +1,8 @@
+# 132/003/000.u.tim
+3.00	停戦空域にゼネラルリソースの偵察機を確認した。	A General recon plane is in the ceasefire zone.
+3.01	またしてもゼネラルリソースが	General Resource seems to be
+3.02	不穏な動きをしているようだ。	up to something again.
+3.03	その意図を確かめる必要がある。	We need to learn what they intend.
+3.04	この侵入した偵察機を追跡しろ！	Track this intruding recon plane!
+3.05	なお、上空はレーダー網が張られている。	Note: a radar net covers the skies.
+3.06	高度には十分注意せよ。	Watch your altitude closely.

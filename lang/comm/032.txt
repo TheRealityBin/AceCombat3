@@ -1,0 +1,19 @@
+# 032/015.u/001.tim — General route: Antlion takes the base, rocket
+3.00	アントリオンで基地を占拠する。	We'll seize the base with the Antlion.
+3.01	援護しろ！	Cover it!
+3.02	機体損傷！　至急、援護を願う！	I'm hit! Need cover, now!
+3.03	アントリオン、基地に侵入。	Antlion is entering the base.
+3.04	護衛しろ！	Escort it!
+3.05	機体損傷！　至急、援護願います。	I'm hit! Requesting cover, now.
+3.06	援護願います！……回避不能っ！	Requesting cover!... Can't evade!
+3.07	何っ?!　全滅か！	What?! All lost?!
+3.08	アントリオンの基地占拠は	The Antlion has nearly
+3.09	ほぼ完了した。	secured the base.
+3.10	ロケットが！	The rocket!
+3.11	緊急事態だ！	Emergency!
+3.12	あのロケットが軌道に乗ると、	If that rocket reaches orbit,
+3.13	我々は多大なダメージを受ける。	we'll take heavy damage.
+3.14	ただちに撃墜せよ！	Shoot it down at once!
+3.15	迷うな。	Don't hesitate.
+3.16	追え、撃ち墜とせっ！	Chase it, shoot it down!
+3.17	しまった！　間に合わなかったか……！	Damn! We were too late...!

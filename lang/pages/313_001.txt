@@ -1,0 +1,14 @@
+# 313/001/000.u.tim
+3.00	いいか、よく聞け。	Listen, and listen good.
+3.01	俺は絶対に認めない。	I will never accept it.
+3.02	奴があのディジョンなワケがない。	There's no way that's the Dision I knew.
+3.03	あれは、俺の知ってる……俺の相棒だった。	He was the one I knew... my partner.
+3.04	ゼネラルのエースだった。	He was General's ace.
+3.05	俺の親友だった。	He was my best friend.
+3.06	俺の、俺の……。	My... my...
+3.07	──別人だ。	-- He's someone else.
+3.08	奴はもうどこかで死んだ。	He already died somewhere.
+3.09	あれは奴じゃない。	That isn't him.
+3.10	だから──俺は、奴の名を語るあれを、	So -- that thing using his name,
+3.11	必ずこの手で……この世から消す。	I will erase it from this world... myself.
+c.00	必ず──。	I swear it --.

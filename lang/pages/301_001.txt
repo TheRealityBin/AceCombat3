@@ -1,0 +1,23 @@
+# 301/001/000.u.tim
+3.00	テロのニュース、見たか？	See the news about the terror attack?
+3.01	……まったく呆れるほど物騒な世の中に	...The world's become a ridiculously
+3.02	なっちまったもんだよな。	dangerous place, huh.
+3.03	こういう事件があると	When stuff like this happens,
+3.04	俺達の敵は、ニューコムだけとは	it makes me feel Neucom isn't
+3.05	限らないって気にもなる。	our only enemy.
+3.06	ところで、珍しくディジョンの奴、	By the way, Dision, of all people,
+3.07	俺には何の相談もなく	took paid leave without
+3.08	有給休暇とったらしいんだよ。	saying a word to me.
+3.09	この忙しいって時に何考えてやがるのか	What's he thinking, at a busy time
+3.10	さっぱりわからん。	like this? I have no idea.
+3.11	奴とは、もう随分長い事チームで	He and I have flown as a team
+c.00	飛んできた。	for a long time now.
+c.01	だが、最近の行動や言動には	But lately there's too much in what
+c.02	この俺にも理解出来ない事が多すぎる。	he says and does that even I don't get.
+c.03	何のためか知らんが、	Don't know what for, but
+c.04	こそこそと嗅ぎまわっているようだしな。	he seems to be sneaking around snooping.
+c.05	もちろん俺は、	Of course, I don't mean
+c.06	奴の事を悪く言うつもりはないが──。	to speak ill of him --.
+c.07	ただこの予感は何か嫌な感じなんだ。	But I've got a bad feeling about this.
+c.08	それだけは、	That's all.
+c.09	オマエにも知ってほしかっただけだ。	I just wanted you to know too.

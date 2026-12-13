@@ -1,0 +1,21 @@
+# 395/001/002.u.tim
+3.00	人間の脳を構成している人格を	is digitizing the personality that
+3.01	そのままデータとして数値化し	makes up the human brain as data
+3.02	コンピュータ上にコピーする、	and copying it onto a computer -
+3.03	いわば、脳のデッドコピー開発。	developing a dead copy of the brain.
+3.04	それが私の研究です。	That is my research.
+3.05	──いいですか？	-- Do you see?
+3.06	これは、かつての夢物語ではありません。	This is no longer a fairy tale.
+3.07	実際、この計画に賛同し、	In fact, so many at Neucom support
+3.08	実験参加希望者もニューコムから続々と	this plan that volunteers for the
+3.09	申し出があるくらいで……。	experiments keep coming forward...
+3.10	一部のマスコミが、私と私の実験の事を	Some of the media bash me
+3.11	叩いておりますがね……	and my experiments, but...
+c.00	そりゃ昔の人が、飛行機の姿を見て	that's just like people long ago who saw
+c.01	あんなに重い鉄の塊が空を飛ぶのかと	an airplane and scoffed that such a heavy
+c.02	非難していたようなもんで	lump of iron couldn't fly -
+c.03	馬鹿げた臆病者──。	foolish cowards --.
+c.04	あっ、すいません。	Oh, excuse me.
+c.05	何か回線の状態が悪いようですね。	The line seems to be bad.
+c.06	博士、聞こえますか？	Doctor, can you hear us?
+c.07	ではここで一度ＣＭに。	We'll take a break here.

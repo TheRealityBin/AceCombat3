@@ -1,0 +1,13 @@
+# 338/001/000.u.tim
+3.00	ね……元気？	Hey... you okay?
+3.01	──私達、シンシア……殺しちゃった。	-- We... killed Cynthia.
+3.02	あんまり馬鹿だから、	She was such a fool,
+3.03	しょうがないでしょ……ね？	so it couldn't be helped... right?
+3.04	私が悪いんじゃないでしょ!?	It wasn't my fault, was it?!
+3.05	ね……そうだって答えて！	Say it... tell me it wasn't!
+3.06	もう、これからどうしたらいいんだろう。	What am I supposed to do now?
+3.07	でも一つだけはっきりしてる事がある。	But one thing is clear.
+3.08	私、あの男──ウロボロスの	I'm going to take down that man --
+3.09	ディジョンを倒す！	Dision of Ouroboros!
+3.10	姉さんの夢をもて遊んで騙した、アイツ！	He toyed with her dream and fooled her!
+3.11	それだけは、わかってる！	That much I know!

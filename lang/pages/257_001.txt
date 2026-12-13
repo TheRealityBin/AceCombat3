@@ -1,0 +1,6 @@
+# 257/001/000.u.tim
+3.00	フライト・レポートのデータを見ました。	I looked at your flight report data.
+3.01	不思議な事だけど……	It's strange, but...
+3.02	あなたの飛び方って、	lately I feel the way you fly
+3.03	最近、少しわたしに似てる気がして。	is a little like the way I do.
+3.04	あなたは、どこからきたの？	Where did you come from?

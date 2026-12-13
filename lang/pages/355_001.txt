@@ -1,0 +1,25 @@
+# 355/001/000.u.tim
+3.00	あっ、いたいた！	Ah, there you are!
+3.01	ちゃんとニューコムに転職出来たみたいね。	Looks like your move to Neucom went fine.
+3.02	それで、こっちでもワタシ達	And here too, we've been put
+3.03	また同じチームに決まったから。	on the same team again.
+3.04	──よろしく！	-- Nice to have you!
+3.05	まぁ、とりあえず……それだけ。	Well, that's it for now.
+3.06	あイタっ！	Ow!
+3.07	わかってる！　ちゃんと言いますから。	I know! I'll say it properly.
+3.08	えっと……まぁ、	Um... well,
+3.09	さっき議員から聞いたんだけど	I just heard from the Councilor that
+3.10	も、ワぁっ！	h-hey, whoa!
+3.11	じれったい。	You're so slow.
+c.00	ありがとう……心から感謝するわ。	Thank you... I'm truly grateful.
+c.01	あなたの決断が、	Your decision saved the lives
+c.02	議員とフィーの命を救ってくれた。	of the Councilor and Fi.
+c.03	その決断と行動力に	I expect great things from that
+c.04	これからも期待してる。	decisiveness and drive.
+c.05	あ、そうそう……ワタシはシンシア。	Oh, right... I'm Cynthia.
+c.06	ＮＥＵ──	NEU --
+c.07	チーフ・コンサルティング・パイロット。	Chief Consulting Pilot.
+c.08	つまりあなたの上司です。	In other words, your boss.
+c.09	始めまして、よろしく。	Nice to meet you.
+c.10	もう、姉さん！　代わってよ……ねぇ！	Come on, sis! Let me talk... hey!
+c.11	それからフィーはね、	And as for Fi,

@@ -1,0 +1,16 @@
+# 312/001/000.u.tim
+3.00	キミの覚悟……	Your resolve...
+3.01	このアビサル・ディジョン、	I, Abyssal Dision,
+3.02	確かに受けとめた。	have truly received it.
+3.03	我らはウロボロス。	We are Ouroboros.
+3.04	その名は自分の尾をかむ蛇を指し、	The name means a serpent biting its tail:
+3.05	「我が終わりこそ我が始め」の意。	"My end is my beginning."
+3.06	自分で自分を生み出し	It gives birth to itself,
+3.07	……繁殖させ、滅ぼす。	...breeds itself, and destroys itself.
+3.08	そして、我らはまた、	And we also symbolize
+3.09	『不死』『永遠』『叡智』を象徴する。	"Immortality", "Eternity" and "Wisdom".
+3.10	──ようこそウロボロスへ。	-- Welcome to Ouroboros.
+3.11	このアビサル・ディジョンと共に	With me, Abyssal Dision,
+c.00	終わりという名の始まりを目指し、	aiming for a beginning named end,
+c.01	始まりという名の終わりへと	the time has come to set out
+c.02	旅立つ時が来た。	for an end named beginning.

@@ -1,0 +1,25 @@
+# 388/001/000.u.tim
+3.00	こちらは、スフィア放送大学です。	This is Sphere Broadcast University.
+3.01	さて今月の『近代史への招待』は、	This month's "Invitation to Modern History"
+3.02	『政治と経済の交差点』	is titled "Where Politics
+3.03	と題してお送りしています。	and Economics Meet".
+3.04	第三回のテーマは、	In part three, we focus on
+3.05	ゼネラルリソースの誕生と	the birth and rise
+3.06	その台頭にスポットを当て、	of General Resource,
+3.07	国家レベルでの政治と司法が	and explore how the age when national
+3.08	権力構造の頂点だった時代が	politics and law sat at the top of power
+3.09	いかにして終焉を迎え、	came to an end, and how we entered
+3.10	現在のような多国籍企業による	today's age of corporate power
+3.11	企業権力の時代に突入したのかを	held by multinationals.
+c.00	探っていく事にしましょう。	Let's begin.
+c.01	しかし、ここで忘れてはならないのは、	But what we must not forget is that
+c.02	歴史を古代にまで遡ってみると、	looking back as far as ancient times,
+c.03	常に直接的な形ではないにしろ、	there was always some power structure
+c.04	経済による何らかの権力構造は	based on economics,
+c.05	あったという事です。	even if not a direct one.
+c.06	宗教、司法、政治の影に隠れてはいても、	Hidden as it may have been behind religion,
+c.07	我々人間が『貨幣』という流通方式を	law and politics, from the moment humans
+c.08	使用した時点で、	used the medium of "money",
+c.09	時代の権力は経済状態の優劣に	we can say the power of each age
+c.10	左右されていたと言えるでしょう。	was swayed by economic strength.
+c.11	特に顕著なのは、	Most notable of all...

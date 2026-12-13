@@ -1,0 +1,19 @@
+# 317/001/000.u.tim
+3.00	久しぶり……ですね。	It's been... a while.
+3.01	覚えている？	Do you remember me?
+3.02	ＳＡＲＦで一緒だった──レナです。	We were together in SARF -- it's Rena.
+3.03	まさか、こんなカタチで	I never thought I'd meet you
+3.04	またあなたに会えるなんて……。	again like this...
+3.05	でも、どこかで、わたし……きっとあなたも	But somewhere... I think I felt
+3.06	この彼の戦いに参加してくれるような	that you would surely join
+3.07	気がしていたのかもしれない。	his fight too.
+3.08	──ねぇ。	-- Hey.
+3.09	私たち二人が似てるって、	Remember back then... I said in a mail
+3.10	あの頃……メールで言った事があったよね。	that we two were alike?
+3.11	あの時は、何であんな事をって	At the time, I didn't know myself
+c.00	自分でもわからなかった。	why I said that.
+c.01	でも、あの気持ちは、	But maybe that feeling was
+c.02	きっと今日の事を教えてくれていたのかな。	telling me about today.
+c.03	辛い戦いになってしまったけど	It's become a hard fight, but
+c.04	お互い、彼の為に、自分の翼を精一杯	let's both put our wings to
+c.05	役に立てましょう。	the best use we can, for him.

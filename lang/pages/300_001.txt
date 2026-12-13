@@ -1,0 +1,13 @@
+# 300/001/000.u.tim
+3.00	今回は本当にご苦労だった。	You truly did well this time.
+3.01	キースの一件だがな……	About the business with Keith...
+3.02	あれは良い判断だった。	that was a good call.
+3.03	ヤツもあれぐらいで	He's not the kind of pilot
+3.04	死ぬような腕ではないしな。	to die from something like that.
+3.05	それにしても最近のキミには驚かされる。	Still, you've been amazing me lately.
+3.06	ブラックバードにしても、	Even the Blackbird -
+3.07	よくぞ乗りこなした。	you handled it superbly.
+3.08	これからも、私の右腕として	Keep showing your full strength
+3.09	存分にその力を見せてくれ。	as my right hand.
+3.10	──期待している。	-- I'm counting on you.
+3.11	では。	Until then.

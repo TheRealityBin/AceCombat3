@@ -1,0 +1,20 @@
+# 403/001/000.u.tim
+3.00	……クラークソン。	...Clarkson.
+3.01	この力、お前には楽しむ事の出来ないモノだ。	This power is something you can never enjoy.
+3.02	パークよ、執務室の居心地はどうだ。	Park, how do you like your new office?
+3.03	全く、お前らしいやり方だな。	Really, that's just your style.
+3.04	何の事ですかね。	Whatever do you mean?
+3.05	私は、自らの任務に忠実でありたいと常に……。	I always strive to be faithful to my duty...
+3.06	黙れ！	Silence!
+3.07	お前の任務は、あくまでも	Have you forgotten your duty is
+3.08	我らと共にある事を忘れたのか。	to stand with us, first and last?
+3.09	我らにとってまだ必要だった	To think you'd make Director Clarkson,
+3.10	クラークソン代表を亡き者とするなど、と。	whom we still needed, a dead man.
+3.11	己の器を知れ！	Know your place!
+c.00	ゼネラルを裏切り、ニューコムにも捨てられた	Who gave you a chance, after you betrayed
+c.01	お前にチャンスを与えたのは誰だ。	General and were dumped by Neucom?
+c.02	お前が何の為にそこにいるのか、	You'd do well to think again
+c.03	もう一度考えるのがいい。	about why you are there.
+c.04	……戻るべき場所を失いたくないのなら、な。	...If you don't want to lose your place, that is.
+c.05	戻る場所だと……。	My place, he says...
+c.06	今の私にそんなモノは、ない。	I have no such thing anymore.

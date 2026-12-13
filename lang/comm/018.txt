@@ -1,0 +1,14 @@
+# 018/015.u/001.tim — Rena infected by nanobytes; ANB
+3.00	ナノバイトの位置を送る。	Sending the nanobyte coordinates.
+3.01	ポイントに向かって	Head for the point
+3.02	ＡＮＢを撃ち込め！	and fire the ANB!
+3.03	頭が……！　や、やめてぇっ！	My head...! S-stop it!
+3.04	レナがナノバイトに侵食されて危険だ！	Nanobytes are eating into Rena!
+3.05	早く、彼女の機体にＡＮＢを！	Hurry, hit her plane with the ANB!
+3.06	あ……ありがとう。	Th... thank you.
+3.07	わ……わたしの、身体。	M... my body.
+3.08	レナっ！　レナーっ！	Rena! Renaaa!
+3.09	レナ！　やめろ！　接近しすぎだ！	Rena! Stop! You're too close!
+3.10	ウッ……。ク……。	Ugh... nngh...
+3.11	心が……！	My heart...!
+3.12	来ないでっ！	Stay away!

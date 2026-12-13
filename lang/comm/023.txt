@@ -1,0 +1,13 @@
+# 023/015.u/001.tim — return to UPEO; ending (Park)
+3.00	俺達、ＳＡＲＦには、	We still have someone
+3.01	もう一人、借りを返すべき奴が……。	in SARF to settle up with...
+3.02	このまま、ＵＰＥＯへ戻ろう。	Let's head back to UPEO.
+3.03	扉が開いたぞ。突入する！	The door's open. Going in!
+3.04	パークっ！	Park!
+3.05	貴様ら……死んでなかったのか！	You... you're still alive?!
+3.06	ディジョンがお前を待ってるぜ！	Dision's waiting for you!
+3.07	戦争も、革命も……	War, revolution...
+3.08	ＵＰＥＯもＳＡＲＦも……	UPEO, SARF...
+3.09	恋も憎しみも……	love and hate...
+3.10	みんな……なくなったな。	it's all... gone now.
+3.11	さぁて、これからどうしよう。	So... what do we do now?

@@ -1,0 +1,11 @@
+# 382/001/000.u.tim
+3.00	ゼネラルリソース系列の報道機関では、	General Resource-affiliated media have
+3.01	現在、放送内容について	announced that keyword screening
+3.02	キーワード検閲が配信システムに	of broadcast content has been
+3.03	組み込まれたとの発表がありました。	built into their delivery systems.
+3.04	このような大規模な報道規制が、	It is the first time such large-scale
+3.05	施行されるのは初めての事です。	press controls have been imposed.
+3.06	現在この番組は、独立系パーソナル・	This program is now coming to you from
+3.07	ベースの放送局からお送りしています。	an independent personal-base station.
+3.08	それではここで、我々が独自に傍受した	We will now show you, uncensored,
+3.09	映像を無検閲でご覧いただきます。	footage we intercepted ourselves.

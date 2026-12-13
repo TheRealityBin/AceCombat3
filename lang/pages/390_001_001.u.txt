@@ -1,0 +1,24 @@
+# 390/001/001.u.tim
+3.00	事態を収拾する事は不可能です。	bring the situation under control.
+3.01	これが、誠に遺憾ではありますが、	This, most regrettably, is the official
+3.02	常に様々な国際紛争の最前線の現場に	view of us, who have always stood
+3.03	立ち続けてきた我々の	on the front lines of every
+3.04	公式の見解であります。	international conflict.
+3.05	まさに時代は変わったのです。	The times have truly changed.
+3.06	かつてのような対話による解決の時代は	The age of settling things by dialogue
+3.07	もはや終焉を迎え、	has come to an end;
+3.08	我々ＵＰＥＯ──いやＮＵＮ全体にとっても	for us at UPEO -- no, for the whole NUN --
+3.09	行動の季節がきたのだ、と。	the season for action has come.
+3.10	今後の我々は、そのような自覚を胸に、	From now on, with that awareness,
+3.11	かつてない程の大胆な行動を	we intend to boldly carry out
+c.00	勇気を持って実行していく所存であります。	actions more daring than ever.
+c.01	つきましては、国民の皆様にも	We therefore ask all citizens
+c.02	我々の立場を十分にご理解していただき……	to fully understand our position...
+c.03	あんたら……この全面戦争で	You people... in this all-out war,
+c.04	どちらかに荷担するとでもいうつもりか！	do you mean to take one side?!
+c.05	ふざけるな！	Don't be ridiculous!
+c.06	元ゼネラルの出向社員がどういうつもりだ!?	What's a General transferee playing at?!
+c.07	貴様ら全員……	Are all of you...
+c.08	国民の税金で人殺しでもするって気か！	going to kill people with our taxes?!
+c.09	その態度が、	Isn't that attitude
+c.10	火に油を注いでいるんじゃないのか！	just pouring oil on the fire?!

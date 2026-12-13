@@ -1,0 +1,6 @@
+# mission texture 006/015.u/001.tim — Mission 1 (Awakening)
+3.00	レナはフランカーに乗れていいよな。	Rena's lucky, flying a Flanker.
+3.01	お喋りしない。	Cut the chatter.
+3.02	攻撃を開始します。	Commencing attack.
+c.00	増援部隊の接近を確認した。	Enemy reinforcements approaching.
+c.01	ただちに迎撃態勢をとれ！	Move to intercept at once!

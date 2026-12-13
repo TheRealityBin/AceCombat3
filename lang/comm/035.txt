@@ -1,0 +1,13 @@
+# 035/015.u/001.tim — Keith: Megafloat fleet
+3.00	何としてでも、奴はオレがやるからな！	Whatever it takes, he's mine!
+3.01	くそっ！　こんな雑魚だらけじゃ	Damn! With all this small fry
+3.02	奴に辿り着けん！	I can't get to him!
+3.03	こうなりゃ、	In that case,
+3.04	撃墜数を競うしかないな！	let's compete for kills!
+3.05	いいか、俺より先に墜ちるなよ！	Hey, don't go down before me!
+3.06	メガフロートに	A Neucom fleet has gathered
+3.07	ニューコム艦隊が集結した。	at the Megafloat.
+3.08	ただちにこれらの機動艦隊を攻撃せよ。	Attack the fleet at once.
+3.09	どうしたんだ?!	What's wrong?!
+3.10	もっとしっかり飛べっ！	Fly properly!
+3.11	死にたいのか?!	Do you want to die?!

@@ -1,0 +1,7 @@
+# 131/003/000.u.tim
+3.00	停戦協定にもかかわらず、	Despite the ceasefire agreement,
+3.01	ゼネラルリソースの部隊が	General Resource forces have begun
+3.02	ニューコム側の基地に対し、侵攻を開始した。	an invasion of a Neucom base.
+3.03	停戦を維持するためにも、	To preserve the ceasefire, a clash
+3.04	両軍間の交戦は絶対に回避せねばならない。	between the two must be avoided.
+3.05	ニューコム航空基地の防衛にあたれ。	Defend the Neucom air base.

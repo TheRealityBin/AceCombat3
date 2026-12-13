@@ -1,0 +1,9 @@
+# 168/003/000.u.tim
+3.00	正体不明の衛星を確認。	Unidentified satellites detected.
+3.01	おそらくゼネラルリソースが	They are probably owned
+3.02	所有している物と思われます。	by General Resource.
+3.03	ロケットに搭乗して大気圏を離脱、	Ride the rocket out of the atmosphere
+3.04	軌道上にある衛星を破壊してください。	and destroy the satellites in orbit.
+3.05	ゼネラルリソースにとって	If they matter to General Resource,
+3.06	この衛星が重要な物であれば交戦は必至です。	a fight is certain.
+3.07	ご健闘を祈ります。	Good luck.

@@ -1,0 +1,21 @@
+# 040/015.u/001.tim — Dision route: strikes on Neucom
+3.00	これから破壊するべき目標を	I will now designate
+3.01	こちらから指定する。	the targets to destroy.
+3.02	速やかにこの世界から抹殺せよ！	Erase them from this world, quickly!
+3.03	健闘を祈る。	Good luck.
+3.04	レーダーを残らず始末しろ。	Take out every radar.
+3.05	橋を落とすんだ。	Bring down the bridge.
+3.06	空中道路を叩け！	Hit the skyway!
+3.07	ポイントを狙っていけ。	Go for the points.
+3.08	司令部を壊滅させる。	We'll wipe out their HQ.
+3.09	逃がすな！	Don't let them escape!
+3.10	逃げ惑うヘリに	Those fleeing helicopters
+3.11	ニューコムの指導者どもがいる。	carry Neucom's leaders.
+3.12	残らず撃ち墜とせ！	Shoot down every last one!
+3.13	逃がすな！	Don't let them escape!
+3.14	今こそ舞を出さなくてはいけない……。	Now is when I must dance...
+3.15	どうやら、奴らはメガフロートへ逃げ込んだようだ。	They seem to have fled to the Megafloat.
+3.16	追うぞっ！	After them!
+3.17	これでまた一つ、我々は未来への扉をコジ開けたな。	We've pried open one more door to the future.
+3.18	これより帰還する。	Returning to base.
+3.19	あとはメガフロートを沈めるだけだ。	Now we just sink the Megafloat.

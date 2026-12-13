@@ -1,0 +1,3 @@
+# 137/004/000.u.tim
+3.00	作戦は成功！	Mission successful!
+3.01	両社の戦闘は鎮圧された。	The fighting between the companies is quelled.

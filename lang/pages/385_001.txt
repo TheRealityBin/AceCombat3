@@ -1,0 +1,24 @@
+# 385/001/000.u.tim
+3.00	我々にとって科学の力は、	For us, the power of science
+3.01	大いなる繁栄をもたらし	brings great prosperity
+3.02	多くの恩恵を与えてくれる。	and many blessings.
+3.03	しかし、同時に科学の暴走は、	But at the same time, science run wild
+3.04	地球環境の破壊や災害を引き起こし、	causes environmental ruin and disaster,
+3.05	人類全体を滅ぼすほどの力を秘めている。	with the power to destroy all mankind.
+3.06	今回のレポートでもご覧いただいたように	As you saw in this report,
+3.07	ニューコムが掲げている科学者の夢は、	the scientists' dreams Neucom holds up -
+3.08	ナノ・テクノロジーや宇宙開発、	nanotechnology, space development,
+3.09	マイクロ波発電などという	microwave power and the like -
+3.10	具体的な脅威となって、	have become real threats,
+c.00	人類全体を巻き込もうとしている。	and threaten to engulf all mankind.
+c.01	私たちグローバルウェイは、	We at Global Way do not reject
+c.02	何も新しい技術の全てを	all new technology,
+c.03	否定しているワケではありません。	not at all.
+c.04	その証拠に私は車にも乗るし、	As proof, I drive a car,
+c.05	電脳空間のアカウントも取得しています。	and I have a cyberspace account.
+c.06	しかし、ニューコムの科学者たちは、	But Neucom's scientists
+c.07	自分たちの夢を実現する為には	will stop at nothing
+c.08	手段を選ばない。	to make their dreams real.
+c.09	ニューコムの科学者たちは、	As you can tell from their being called
+c.10	ゼネラルリソースで	a band of heretics
+c.11	異端児集団と言われていた事からも	at General Resource...

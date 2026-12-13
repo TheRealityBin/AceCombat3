@@ -1,0 +1,20 @@
+# 392/001/000.u.tim
+3.00	え、何、もう映ってんの!?	Huh, what, we're on already?!
+3.01	あ……マイク、マイク！	Oh... the mic, the mic!
+3.02	はい、みなさん、	Yes, everyone,
+3.03	今、私はメガフロートの上から	I'm now reporting live
+3.04	中継をお送りしています。	from above the Megafloat.
+3.05	ウロボロスを名乗る	With a coup faction calling itself
+3.06	クーデター一派の参加によって	Ouroboros joining in, this conflict
+3.07	ゼネラルリソース、ニューコム、ＵＰＥＯの	has become a four-way fight with General
+3.08	四つ巴状態となったこの紛争は	Resource, Neucom and UPEO,
+3.09	じわじわとその戦闘範囲を広げ、	slowly widening its battlefield,
+3.10	いよいよこのメガフロートや	and now fierce fighting has begun
+3.11	ジオフロント周辺の上空でも、	even in the skies around this
+c.00	激しい争いが始まっています。	Megafloat and the Geofront.
+c.01	実は先程もニューコムのものらしき戦闘機が	In fact, a fighter that looked like Neucom's
+c.02	メガフロートの上に墜落したようで……	seems to have crashed on the Megafloat...
+c.03	ここからは見る事は出来なかったのですが、	we couldn't see it from here,
+c.04	ドーンという大きな音だけは	but we heard a big
+c.05	聞こえてきました。	boom.
+c.06	さて、われ……。	Now, we...

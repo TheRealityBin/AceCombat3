@@ -1,0 +1,3 @@
+In-sa-net: short for Inter-Satellite-Network, a satellite data network.
+
+A mutual satellite communication system reachable from anywhere on the ground. Via its satellites, In-sa-net can detect distant enemy movements and remotely control any weapon on the ground. In practice, the network's protection means no weapon can be operated without authorization.

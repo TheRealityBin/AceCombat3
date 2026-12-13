@@ -1,0 +1,14 @@
+# 323/001/000.u.tim
+3.00	まず、このメールは個人的なものです。	First, this mail is a personal one.
+3.01	で……そうそう、	So... oh, right,
+3.02	シャトルの連中も感謝してた。	the shuttle crew was grateful too.
+3.03	宇宙での実験結果も無駄にならなかったし。	The results from space weren't wasted.
+3.04	私もキミがニューコムに来てくれた事を	And I'm grateful you came
+3.05	感謝してる。	to Neucom.
+3.06	その腕があれば、	With your skill, I bet you can
+3.07	きっとどんな新しいＲナンバーとも	sync with any new
+3.08	シンクロ出来るはず。	R-number.
+3.09	まるで翼の先でも	I thought it was like you could feel
+3.10	風を感じてるみたいだって思った。	the wind even at your wingtips.
+3.11	──それだけです。	-- That's all.
+c.00	じゃ……。	Bye...

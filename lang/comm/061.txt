@@ -1,0 +1,9 @@
+# 061/015.u/001.tim — rocket launch countdown
+3.00	ゼネラルリソースの空挺部隊が当基地の占拠を目的に	General Resource airborne troops are attacking
+3.01	侵攻中です。	to seize this base.
+3.02	攻撃を受ける前に打ち上げを開始します！	Launching before they hit us!
+3.03	カウントダウン……１０……９……	Countdown... 10... 9...
+3.04	８……７……６……５……４……エンジン点火！	8... 7... 6... 5... 4... ignition!
+3.05	２……１……発射！	2... 1... liftoff!
+3.06	ブースター部を分離。大気圏を離脱。	Booster off. Leaving the atmosphere.
+3.07	軌道に乗りました。	We have reached orbit.

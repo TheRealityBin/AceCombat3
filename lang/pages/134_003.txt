@@ -1,0 +1,9 @@
+# 134/003/000.u.tim
+3.00	匿名の犯行声明にもあったとおり、	As the anonymous statement claimed,
+3.01	アクセルベイ──沿岸工業地帯に	an unidentified airship has appeared
+3.02	所属不明の飛行船が出現した。	over Axelbay, the coastal industrial zone.
+3.03	声明の真偽を調査したところ、	On investigation, it was confirmed
+3.04	実際に細菌兵器が積まれている事が判明した。	that it really carries a bioweapon.
+3.05	飛行船を海上に着水させ、被害を最小限に抑える。	We'll ditch it at sea to limit damage.
+3.06	飛行船の進路上において	Destroy every structure in the
+3.07	障害となる建造物をすべて破壊せよ！	airship's path that is in the way!

@@ -1,0 +1,8 @@
+# 155/003/000.u.tim
+3.00	ペトロル沿岸でニューコムのものと思われる	Reports say submarines, apparently Neucom's,
+3.01	潜水艦の動きが活発になっているとの報告が入った。	are increasingly active off the Petrol coast.
+3.02	その行動データから見て、	Their movements suggest a supply
+3.03	沿岸付近に補給用のドックがあると推定される。	dock somewhere near the coast.
+3.04	おそらくはフィヨルド地形を利用し、	It must be cleverly hidden,
+3.05	巧みに隠蔽されているに違いない。	probably using the fjords.
+3.06	この基地を探し出し、殲滅する事が今回の任務である。	Your mission: find this base and destroy it.

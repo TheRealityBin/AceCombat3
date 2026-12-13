@@ -1,0 +1,14 @@
+# 372/001/001.u.tim
+3.00	同機のフライト・レコーダーが	say they want the plane's flight recorder
+3.01	回収されるのを待ち究明を急ぎたいとの事。	recovered to speed up the investigation.
+3.02	特別専用機の墜落というショッキングな	On the shocking news of the special
+3.03	ニュースについて、	plane's crash,
+3.04	同機の整備と警備を担当していた	Commander Park of UPEO peacekeeping,
+3.05	ＵＰＥＯ治安維持部隊のパーク司令は、	in charge of its upkeep and security, said:
+3.06	「まだ信じられない。これから自分も現地に	"I still can't believe it. I'm heading there
+3.07	向かい、代表の捜索指揮をとるつもりだ。	to lead the search for the Director.
+3.08	墜落の原因についても	I want to find the cause
+3.09	一刻も早く究明したい」	of the crash as soon as possible."
+3.10	とのコメントを発表、	He appeared unable to hide
+3.11	あまりに突然の出来事に	his bewilderment at such
+c.00	困惑の表情を隠しきれない様子でした。	a sudden event.

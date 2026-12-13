@@ -1,0 +1,25 @@
+# 395/001/000.u.tim
+3.00	長年に渡って我々は、情報を伝えるため、	For years, to convey information,
+3.01	自らの住む世界を犠牲にしてきました。	we sacrificed the world we live in.
+3.02	しかし、現在、	But today,
+3.03	情報はコンピュータによって	information is networked
+3.04	ネットワーク化され、	by computers
+3.05	光となって私たちのもとへ。	and reaches us as light.
+3.06	「エレクトロスフィア」	The "Electrosphere".
+3.07	それは、地球にやさしい	A media network
+3.08	メディアのネットワーク。	that is kind to the Earth.
+3.09	ニューコムの目指す進化は、	The evolution Neucom seeks is a power
+3.10	人間と地球の明日を早く	to change the tomorrow of people
+3.11	そして、しなやかに変えていく力です。	and the Earth, quickly and gracefully.
+c.00	というワケで、続いての話題は、	And so, our next topic:
+c.01	ニューコムのみならず	a new technology drawing attention
+c.02	他社でも注目の新技術。	beyond Neucom -
+c.03	電脳化による人間の意識の複製。	copying human consciousness by cyberization.
+c.04	まずは、実際に現場で指揮をとって	First, we're linked by Data Swallow
+c.05	開発を進めていらっしゃる	with Dr. Simon of Neucom,
+c.06	ニューコムのサイモン博士と	who leads the development
+c.07	データースワローで繋がっておりますので、	on site,
+c.08	そちらから。	so over to him.
+c.09	こんにちは。	Hello.
+c.10	あ……もう、しゃべっていい？	Oh... can I talk now?
+c.11	じゃ……ま、歴史についてから話そうか。	Well then... let's start with history.

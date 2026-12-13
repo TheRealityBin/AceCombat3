@@ -1,0 +1,11 @@
+# 369/001/000.u.tim
+3.00	このようにニューコムの先端技術は、	In this way, Neucom's cutting-edge
+3.01	今までゼネラルリソースにとって	technology has steadily created real power
+3.02	苦手とされてきた	in fields General Resource
+3.03	バイオ・テクノロジー、	was always weak in: biotechnology,
+3.04	ナノ・テクノロジーの実用化、	practical nanotechnology,
+3.05	世界規模での	building a worldwide
+3.06	エレクトロスフィア環境の整備、	Electrosphere environment,
+3.07	そして、宇宙開発への	and through bold
+3.08	積極的な着手によって、	moves into space
+3.09	確実な力を生み出していった……。	development...

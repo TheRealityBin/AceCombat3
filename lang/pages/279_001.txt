@@ -1,0 +1,14 @@
+# 279/001/000.u.tim
+3.00	また見せてくれたな。	You've shown us again.
+3.01	強引に上を説得し、	I'm glad too that I pushed
+3.02	キミを配属した私も嬉しい。	the top brass to assign you.
+3.03	しかし、まだゼネラルの中には、	But there are certainly still some
+3.04	ＵＰＥＯから来たキミを	in General who don't think well
+3.05	心良く思っていない者もいる事は確かだ。	of you, coming from UPEO.
+3.06	ただ、この調子であれば、	But at this rate, the time will come
+3.07	やがて誰もがキミを認めざるを得ない時が	when everyone will have
+3.08	来るだろう。	to acknowledge you.
+3.09	この紛争はますます激化する。	This conflict will only intensify.
+3.10	我々の出番は、またすぐやってくる。	Our turn will come again soon.
+3.11	それまでは翼を休めておいてくれ。	Until then, rest your wings.
+c.00	……では。	...Until then.

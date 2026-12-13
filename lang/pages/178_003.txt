@@ -1,0 +1,7 @@
+# 178/003/000.u.tim
+3.00	我々の海上移動都市メガフロートが、	Our mobile sea city, the Megafloat,
+3.01	ウロボロスの正体不明機によって	has been devastated by Ouroboros's
+3.02	壊滅的な損害を被りました。	unidentified aircraft.
+3.03	これ以上、被害が広がらないよう、	To stop the damage from spreading,
+3.04	一刻も早くウロボロスの中枢──	destroy the heart of Ouroboros, the air
+3.05	空中空母『スフィルナ』を破壊してください。	carrier "Sphyrna", as soon as possible.

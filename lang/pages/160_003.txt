@@ -1,0 +1,13 @@
+# 160/003/000.u.tim
+3.00	諸君の活躍によりウロボロスは壊滅、	Thanks to you, Ouroboros is crushed,
+3.01	クーデターは終結に向かいつつある。	and the coup is coming to an end.
+3.02	ところがたった今、	But just now we received word that
+3.03	所属不明の飛行部隊が都市部を	an unidentified air unit
+3.04	攻撃中との情報が入った。	is attacking the city.
+3.05	──詳細は不明。	-- Details are unknown.
+3.06	相当数の戦力であるとしか確認されていない。	All we know is that it's a large force.
+3.07	これまで戦い抜いてきた諸君の命を、	I ask you to entrust your lives, which
+3.08	いま一度、ゼネラルリソースに預け、これを殲滅。	have come this far, to General once more,
+3.09	忌まわしい戦いに終止符を打ってもらいたい。	wipe it out, and end this cursed war.
+3.10	戦闘機乗りの栄誉を諸君に！	Glory to you, fighter pilots!
+3.11	健闘を祈る！	Good luck!

@@ -1,0 +1,3 @@
+# 157/004/000.u.tim
+3.00	ニューコムの軍事勢力は大幅に弱体化した。	Neucom's military is greatly weakened.
+3.01	──見事な戦果だ。	-- Splendid results.

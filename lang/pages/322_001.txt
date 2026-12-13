@@ -1,0 +1,19 @@
+# 322/001/000.u.tim
+3.00	いませんか？	Not there?
+3.01	──フィーです。	-- It's Fi.
+3.02	今日、大変だったけど、	Today was rough, but
+3.03	二人とも無事で良かったと思って。	I'm glad we both made it.
+3.04	ただ……なんか、ニューコムには	It's just... I'm still not
+3.05	まだ慣れなくて。	used to Neucom.
+3.06	助けてもらった私が、	I know I'm the one who got helped,
+3.07	こんな事言うのはアレだけど、	so it's weird for me to say this,
+3.08	やっぱり姉さんたちが	but when I think about what
+3.09	ここで何を目指してるのかって考えると……	my sister and the others want here...
+3.10	だからって、ゼネラルが良いとも	Not that I think General
+3.11	思えないんだけど。	is any better.
+c.00	この戦いを誰が望んだのかって。	Who wanted this war, anyway?
+c.01	何か大きな力に、	It feels like we've been dragged
+c.02	いつの間にか巻き込まれて	into some huge force
+c.03	しまったみたいで。	before we knew it.
+c.04	いつも、なんか愚痴が多くてごめん。	Sorry I'm always complaining.
+c.05	──じゃ、また。	-- Well, see you.

@@ -1,0 +1,8 @@
+# 166/003/000.u.tim
+3.00	停戦状態にもかかわらず	Despite the ceasefire, General Resource
+3.01	度重なる攻撃を仕掛けて来るゼネラルリソースに	keeps attacking us, so this time
+3.02	こちらから攻撃を仕掛けます。	we will attack them.
+3.03	新開発の高々度攻撃機『モビュラ』で出撃。	Sortie in the new high-alt attacker "Mobura",
+3.04	そこから子機のレモラで発進して	launch from it in the "Remora" parasite
+3.05	ゼネラルリソース所有の	and destroy General Resource's
+3.06	ホワイト・バレー空軍基地を破壊してください。	White Valley Air Base.

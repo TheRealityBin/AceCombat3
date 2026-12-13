@@ -1,0 +1,3 @@
+# 154/004/000.u.tim
+3.00	目標の破壊に成功した。	Target destroyed.
+3.01	積み荷は新素材開発に関する実験データと判明。	The cargo was test data on new materials.

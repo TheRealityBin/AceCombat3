@@ -1,0 +1,3 @@
+# 132/004/000.u.tim
+3.00	作戦は成功だ。	The mission was a success.
+3.01	両軍の衝突は回避された。	A clash between the two forces was avoided.

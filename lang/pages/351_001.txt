@@ -1,0 +1,10 @@
+# 351/001/000.u.tim
+3.00	あの作戦は罠だったんだ。	That mission was a trap.
+3.01	パークの奴、	Park, damn him,
+3.02	俺たちに世界大戦を起こさせやがった！	made us start a world war!
+3.03	確かなの？	Are you sure?
+3.04	ニューコムとゼネラルを、	Setting Neucom and General
+3.05	戦わせるだけ戦わせてどうする気？	at each other - what does he want?
+3.06	もちろん、ＵＳＥＡ全土、	All of USEA, of course -
+3.07	いや……世界を	no... he means
+3.08	パークが統治するつもりだろ!?	to rule the world, doesn't he?!

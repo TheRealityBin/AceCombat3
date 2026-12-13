@@ -1,0 +1,13 @@
+# 341/001/000.u.tim
+3.00	あ、居た……！	Oh, there you are...!
+3.01	伝えておく事があります。	I have something to tell you.
+3.02	本日付けでＵＰＥＯの	As of today, full command of UPEO's
+3.03	治安維持活動についての指揮全権が、	peacekeeping operations has been
+3.04	パーク司令に一任されました。	entrusted to Commander Park.
+3.05	これからは、ＵＰＥＯ特別航空部隊	From now on, as a member of
+3.06	ＳＡＲＦのメンバーとして、	UPEO's special air unit SARF,
+3.07	常にレナと共同で行動する事になります。	you will always fly together with Rena.
+3.08	まぁ……彼女のような	Well... flying with a UPEO star
+3.09	ＵＰＥＯのスターと一緒なら	like her means more
+3.10	中継も多くなるし、	live broadcasts,
+3.11	下手な失敗は出来ないって事。	so no sloppy mistakes.

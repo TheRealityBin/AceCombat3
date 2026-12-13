@@ -1,0 +1,3 @@
+# 139/004/000.u.tim
+3.00	極秘研究ユニットの奪回は成功した。	The secret research unit was recovered.
+3.01	今回の事件に関しては現在調査中だ。	This incident is under investigation.

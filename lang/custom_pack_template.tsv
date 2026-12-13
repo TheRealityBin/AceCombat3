@@ -1,0 +1,1836 @@
+# Custom language pack for voice subtitles. Fill the "translation" column; leave it empty to fall back to English.
+# Lines are matched by id. Keep tabs; use the Latin characters available in the game font.
+id	japanese	translation	english_reference
+1	これがRナンバーなんだ。		So this is an R-number...
+2	返して。		Give it back.
+3	くそっ！		Damn it!
+4	この力、お前には楽しむことのできないもの。		This power is something you could never enjoy.
+5	パークよ、執務室の用心棒じゃろう。[?]		Park - you're just the office's bodyguard, aren't you? [?]
+6	全く、お前らしいやり方だな。—何のことですかね？		That's just like you. - Whatever do you mean?
+7	私は自らの任務に忠実でありたいと…[?]		I simply wish to remain faithful to my duty... [?]
+8	あくまでも我らと…		To the bitter end, with us...
+9	止めろ。		Stop.
+10	拡大。		Zoom in.
+11	全く、用意周到な行動だな。		Very well prepared, I must say.
+12	当時、ゼネラルからニューコムへの独立を図ろうとしたグループに接触。		Back then, you made contact with the group trying to break away from General and form Neucom.
+13	公式だけの頭しか持たない科学バカたちに、組織の取引ってやつを教えたのもうまい。		Nicely done, teaching those formula-brained science nerds how organizations do business.
+14	近しい…[?]		Close... [?]
+15	科学バカどもは、ニューコムとして正式にゼネラルから離れることになると…		And so the science nerds formally split from General as Neucom...
+16	暗い過去を清算し始めた。そして、あんたはゼネラル…[?]		They began settling their dark past. And you, General... [?]
+17	これでUPEOを使わずして大戦が始まる。		Now the great war begins - without even needing UPEO.
+18	邪魔者は消えた。		The obstacle is gone.
+19	この恨み、高くつくぞ。—ふ、いつからいた。		This grudge will cost you. - Heh. How long have you been there?
+20	我がゼネラルグループへの入社を心から歓迎する。これからの君には…		We warmly welcome you to the General Group. From now on, you will...
+21	この地球で最も巨大な…		...the largest on this Earth...
+22	ようこそニューコムへ。		Welcome to Neucom.
+23	我々は、明日の世界を創造するソフトウェアの供給を目的に活動を続ける複合企業。		We are a conglomerate dedicated to supplying the software that will create tomorrow's world.
+24	ニューコムグループは…		The Neucom Group...
+25	コンピューター関連での環境開発を中心とした情報環境開発事業部、ニューコム。		Neucom: an information environment development division focused on computer-related environments.
+26	皆様の生活を支えるゼネラルグループ。		The General Group: supporting your everyday life.
+27	この美しい戦闘機で無限の大空へ自由に飛び続ける姿をご覧ください。		Watch this beautiful fighter soar freely through the endless sky.
+28	誰もが憧れる世界の…		The world everyone dreams of...
+29	この世界に生きるも…		Of all who live in this world...
+30	歴史に名を刻む働きを残すことのできるパイロットは少ない。		few pilots leave achievements that carve their names into history.
+31	彼らがパイロットとして活躍しうる肉体的なピークは若いうち。		A pilot's physical peak comes while they're young.
+32	さてさて。		Well, well.
+33	このメールが送信された全ての職員に対し、		To every staff member who received this e-mail:
+34	ここで一つ断っておくことがある。この飛行船には、		let me make one thing clear. This airship
+35	殺傷能力の高い細菌兵器を満載しておいた。そう、		is fully loaded with highly lethal biological weapons. Yes -
+36	今後、我々の行動を邪魔しようとする輩には、		for anyone who tries to interfere with us,
+37	いつでもとっておきのプレゼントをお届けする準備はして…		we're ready to deliver a very special present at any time...
+38	全ての配信コマンドを通じて、ニュース速報をお伝えします。		We bring you a news flash on all broadcast channels.
+39	UPEOの代表議員で、先のゼネラルリソースとニューコムによるフェイスパーク紛争でも		Representative Gabriel W. Claxon of UPEO - known as the man who brought both sides
+40	両者の代表を平和的な解決のテーブルに座らせた功労者として知られる、		to the table for a peaceful resolution in the recent Faith Park conflict
+41	ガブリエル・W・クラクソン代表を乗せたUPEO専用機の墜落が、つい先ほど確認された模様です。		- was aboard a UPEO private jet that has just been confirmed to have crashed.
+42	ニューコムの最前線である宇宙、そこ…		Space, the frontier of Neucom - there...
+43	はい、こちらはポートエドワーズ上空まで数キロを飛んでいるところです。ご覧になれますでしょうか。		Yes, we're flying a few kilometers from Port Edwards. Can you see this?
+44	ポートエドワーズから黒煙がいくつも上がっています。[?]		Columns of black smoke are rising from Port Edwards. [?]
+45	その上空では、ニューコム、ゼネラルリソース…		And in the skies above, Neucom and General Resource...
+46	こんばんは。ゼネラルニュース・トゥデイの時間、カール・ラーソンです。		Good evening. It's time for General News Today. I'm Carl Larson.
+47	こんばんは。セリス・クリスティーです。		Good evening. I'm Celis Christie.
+48	まず最初は、フォートグレース空港に緊急着陸した戦闘機についての話題から。		Our top story: a fighter that made an emergency landing at Fort Grace Airport.
+49	はい、お伝えします。		Here's the report.
+50	昨日未明、ゼネラルリソースのフォートグレース空港上空に		Early yesterday, a single fighter suddenly appeared
+51	一機の戦闘機が突然現れ、数分後、第三滑走路に緊急着陸しました。		over General Resource's Fort Grace Airport and, minutes later, made an emergency landing on runway three.
+52	当初は所属不明とも伝えられていた同機は、ゼネラルリソース航空警備保障による取り調べの結果、		Initially reported as unidentified, the aircraft was found, after questioning by General Resource Aviation Security,
+53	UPEO治安維持部隊所属の戦闘機と判明。		to belong to UPEO's peacekeeping forces.
+54	この着陸の目的は、同機搭乗員のゼネラルリソースへの移籍とみられており、		The landing appears to have been the pilot's defection to General Resource,
+55	ゼネラルリソース航空警備保障では、現在も搭乗員から詳しい事情を…		and General Resource Aviation Security is still questioning the pilot in detail...
+56	ご覧いただけますでしょうか。		Can you see this?
+57	これが、あのメガフロートの現在の姿です。私、全く信じられません。まるで		This is what's left of Megafloat. I simply can't believe it. It's like
+58	この世の終わりのよう。		the end of the world.
+59	まず最初に、今回、私たちの無作法な訪問にもかかわらず、		First of all, I want to thank everyone at Neucom
+60	嫌な顔一つせず扉を開け、		who opened their doors without a single frown
+61	温かく迎えてくれたニューコムの皆さんに感謝を。		and welcomed us warmly, despite our unannounced visit.
+62	一人のパイロットと…		One pilot, and...
+63	あなたたちの勇気ある決断が、私たちを救ったのです。		Your courageous decision saved us.
+64	そして、私は今日の出来事を忘れることはないでしょう。		And I will never forget what happened today.
+65	本日午後3時をもって…		As of 3 p.m. today...
+66	私は、生まれた時から一度も太陽の光を浴びたことがない。		Since the day I was born, I've never once felt the light of the sun.
+67	そんな病気は、まだほんの子供だった私に、生きる意味を…		That illness gave me, when I was still just a child, a reason to live...
+68	誰？そこで		Who's there?
+69	私を見ているの？まさか…		Are you watching me? It can't be...
+70	ここは一体どこ？		Where am I?
+71	そこに眠るのは何？		What's sleeping there?
+72	どこかで見たことのある部屋。でも…		A room I've seen somewhere before. But...
+73	知らない子。		I don't know this child.
+74	核兵器研究。[?]		Nuclear weapons research. [?]
+75	現在作戦遂行中の全機…[?]		All aircraft currently on the operation... [?]
+76	クラクソン代表の停戦交渉により、ニューコムとゼネラル…		Thanks to Representative Claxon's ceasefire negotiations, Neucom and General...
+77	緊急事態だ。		This is an emergency.
+78	目標に接近しました。		Approaching the target.
+79	レナ、来てくれたのか。		Rena - you came.
+80	そら。		There.
+81	あべ。		[?]
+82	もう。		Geez.
+83	ふふふ。		Heh heh heh.
+84	例の答えをここで聞かせてもらう。いいか？		I'll hear your answer to that question here. All right?
+85	いや。		No.
+86	レーダー！		Radar!
+87	私、誰なの？		Who am I?
+88	終わり。		It's over.
+89	緊急事態発生。正体不明の空中空母が出現し、軍事…		Emergency. An unidentified aerial carrier has appeared, and military...
+90	来てくれた。		You came.
+91	いいじゃん、あの男。		He's not bad, that guy.
+92	ちょろちょろ…		Scurrying around...
+93	助けてよ！		Help me!
+94	撃墜したスフィルナから脱出する。		Escaping from the downed Sphyrna.
+95	ゼネラルリソースの空挺部隊が当基地の占拠を目的にし…		A General Resource airborne unit, aiming to seize this base...
+96	うわ。		Whoa.
+97	空母に着艦するわよ。		Landing on the carrier.
+98	空港に着陸するぞ。		Touching down at the airfield.
+99	では、行きます。		All right, here I go.
+100	着陸します！		Landing now!
+101	給油機の接続準備は整いました。適正位置まで前進願います。		Refueling boom is ready. Please move up to the contact position.
+102	空中給油を受けてください。		Begin aerial refueling.
+103	機体を適正な位置に合わせ、安定させてください。		Hold your aircraft in position and keep it steady.
+104	着陸します。		Landing.
+105	作戦任務終了だ。		Mission complete.
+106	空中給油を許可する。		You're cleared for aerial refueling.
+107	給油ブーム接続位置まで前進してください。		Move forward to the boom contact position.
+108	では、着陸する。		Okay, bringing it down.
+109	着艦するぞ！		Landing on deck!
+110	あれが我らが母艦、空中空母スフィルナだ。		That's our mothership - the aerial carrier Sphyrna.
+111	相棒。		Hey, partner.
+112	やっぱり現れたな。		Knew it'd show up.
+113	さあ、あの馬鹿でかいフロートを一撃で沈めた化け物でも見物に行こうぜ。		Let's go get a look at the monster that sank that giant float in one hit.
+114	緊急事態発生。出撃願います。		Emergency situation. Please scramble.
+115	シャトルには当然武器がないので、我々が盾になるつもりで出ます。		The shuttle's unarmed, so we're going out there to be its shield.
+116	横にだけじゃなくて、縦にも展開して護衛しましょう。行きます！		Spread out vertically as well as horizontally to cover it. Let's go!
+117	シャトルについて着陸。		Following the shuttle in to land.
+118	大気圏に再突入します。機首を上げた状態で機体を安定させてください。		Re-entering the atmosphere. Keep your nose up and hold the aircraft steady.
+119	あれが空中空母スフィルナ。		So that's the aerial carrier Sphyrna...
+120	なんて大きさ…		It's enormous...
+121	空母に着艦します。		Landing on the carrier.
+122	お願い、姉さんを見つけて…行きます。		Please, help me find my sister... I'm going in.
+123	レナはフランカーに乗れていいよな。—おしゃべりしない！		Lucky you, Rena, getting to fly a Flanker. - Cut the chatter!
+124	攻撃を開始します。		Commencing attack.
+125	作戦の成功を確認。		Mission success confirmed.
+126	目標確認。引き続き、加工部周辺の施設を掃討せよ。		Target confirmed. Continue sweeping the facilities around the processing area.
+127	さて、UPEOの若造、ゼネラルのエースについて来られるか、まあ見せてくれ。		So, UPEO rookie. Let's see if you can keep up with General's ace.
+128	逃がさせるな。[?]		Don't let them get away! [?]
+129	この手際がUPEOの限界だな。		So this is the best UPEO can do.
+130	SARFのエース、また会ったな。		We meet again, SARF ace.
+131	目標の沈黙を確認。引き続き、残存戦力の掃討に移れ。		Target neutralized. Move on to mopping up the remaining forces.
+132	軌道艦隊はドックに収容された。		The orbital fleet has been taken into the dock.
+133	ドックへの攻撃を許可する。直ちに追撃せよ。		You're cleared to attack the dock. Pursue immediately.
+134	SARFのエース、どうする？ゼネラルに来るか？		What'll it be, SARF ace? Want to come over to General?
+135	言ってはダメ。あなたはUPEOのパイロットなんだから。		Don't answer that. You're an UPEO pilot.
+136	そうか、残念だ。SARFのエース。		I see. A shame, SARF ace.
+137	ちっ、冗談、何言ってんだか。		Tch. As if. What's he even saying?
+138	よし、このままついてこい。		Good. Stay on me.
+139	航空基地と飛行部隊の防衛はほぼ完了した。しかし、増援部隊の接近を確認している。		The air base and flight units are nearly secured. However, enemy reinforcements are inbound.
+140	作戦を変更し、この増援部隊の侵攻を阻止せよ。		Change of plan: stop those reinforcements from advancing.
+141	低空飛行で追跡します。		Pursuing at low altitude.
+142	デッキを見失わないよう、高度に気をつけて。		Watch your altitude so you don't lose sight of the deck.
+143	レーダー網にキャッチされた。これ以上の追跡は危険だ。帰還せよ。		You've been picked up on radar. Further pursuit is too dangerous. Return to base.
+144	その場所はゼネラルリソースの極秘開発施設と判明した。		That location has been identified as a secret General Resource development site.
+145	攻撃してくるようなら反撃し、制圧せよ。		If they attack, return fire and take the facility.
+146	あの場所には、私の…		In that place... my...
+147	私のとても大きな黒い翼。		My great black wings.
+148	ナイトレーベン。		Night Raven.
+149	ごめんなさい。でも、あの場所には…		I'm sorry. But in that place...
+150	不思議な…		Something strange...
+151	何かがあった気が…		I feel like something was there...
+152	ついてきてくれるの？ありがとう。		You'll come with me? Thank you.
+153	データでは、この地点に…		According to the data, at this point...
+154	こんな時、こんなところで、どうしてゼネラルが出てくるの。		Why is General showing up here, of all places, at a time like this?
+155	邪魔、邪魔、邪魔…待て！		In my way, in my way... Wait!
+156	やはりお前か…まさか。[?]		So it is you... It can't be. [?]
+157	どうしてここに今、あなたなんかがいるの。		Why are you here, of all people, now?
+158	翼を取り戻しに来た。—あれは私の…		I came to take back the wings. - Those are mine...
+159	あなたのものじゃない。—またそうやって…		They're not yours. - There you go again...
+160	あなたはいつもそうやって。		You always do this.
+161	絶対渡さない。もう…		I'll never hand them over. Never again...
+162	誰にもナイトレーベンは渡さない。		I won't give Night Raven to anyone.
+163	偵察機の撃退を確認。直ちに帰還せよ。		Recon aircraft repelled. Return to base immediately.
+164	飛行船から小型艇が発進した。追跡捕捉し、これを破壊せよ。		A small craft has launched from the airship. Track it down and destroy it.
+165	な、なんか変じゃないか。		H-hey, doesn't this seem weird?
+166	なんで俺たちだけしか護衛がいないんだ。いくら極秘でもおかしいと思うだろう。		Why are we the only escort? Even for a secret op, that's strange, right?
+167	しっかりしなさい。		Get a grip.
+168	クラクソン代表はしっかりガードするから、二人は空を頼むわよ。		I'll keep Representative Claxon safe. You two handle the skies.
+169	情報が漏洩したようだ。ゼネラル機が複数接近しつつある。直ちに迎撃態勢を取れ。		It looks like there's been a leak. Multiple General aircraft are closing in. Take up intercept positions now.
+170	目標に攻撃を開始します。		Beginning attack on the target.
+171	目標消滅確認、これより帰還します。		Target destroyed. Returning to base.
+172	了解。空中給油を受け、帰還せよ。		Roger. Take on fuel from the tanker and return.
+173	ナノバイトの位置を送る。		Sending you the nanobyte coordinates.
+174	ポイントに向かってENBを撃ち込め。[?]		Head to the point and fire the ENB. [?]
+175	ありがとう。		Thank you.
+176	やっぱりニューコムの機体は違う。でも…		Neucom's aircraft really are something else. But...
+177	ニューコムのカラーリングのままで飛んでいいの？		Is it okay to fly it in Neucom colors?
+178	作戦終了。直ちにUPEO本部へ帰還せよ。		Operation complete. Return to UPEO headquarters immediately.
+179	こりゃ本物の戦争だ。でも戦うしか…		This is a real war now. But we've got no choice but to fight...
+180	何がUPEOだ。人殺し以外に何ができるって言うんだ。		What good is UPEO? What can it do besides kill people?
+181	こうなったらクーデターに合流して、レナを連れ戻すしかない。		Then there's only one thing left: join the coup and bring Rena back.
+182	俺たちSARFには、もう一人借りを返すべき奴が…		We at SARF still have one more debt to repay...
+183	このままUPEOへ戻ろう。		Let's head back to UPEO.
+184	さあ、ニューコムの派手野郎を見に行こうか。		Come on, let's go see Neucom's flashy hotshot.
+185	ニューコム戦闘部隊の離陸を確認。		Neucom combat units confirmed taking off.
+186	施設を含め、これら全てを破壊せよ。		Destroy all of them, the facility included.
+187	メガフロートから船舶が発進した。		Ships have set out from the Megafloat.
+188	直ちにこれを全滅せよ。		Wipe them out immediately.
+189	よし、フロートから逃げた高速艇を沈める。		Okay, sinking the speedboats that fled the float.
+190	ちょろちょろと出てきたな。		Scurrying out one by one, huh.
+191	この辺りにUPEOの非公式施設があるはずだ。		There's supposed to be an unofficial UPEO facility around here.
+192	偵察ポッドで可能な限りデータ収集する。		Collect as much data as possible with the recon pod.
+193	低空で近づき、ターゲットを捕捉、ポイントを確認しろ。		Get in low, lock onto the targets, and confirm the points.
+194	気づかれたか。		Did they spot us?
+195	UPEOから増援部隊が出たようだ。急げ。[?]		Looks like UPEO sent reinforcements. Hurry. [?]
+196	ゼネラル…忌わしき過去。ここか、こんな場所で…		General... that accursed past. Here, of all places...
+197	ゼネラルまで…まさか、レナか？誰だ？		Even General... Could it be - Rena? Who's there?
+198	どうしてここにあなたがいるの。		Why are you here?
+199	翼がまだ眠っているのを確かめに来た。—え、まだ…		I came to make sure the wings are still sleeping. - What? Still...
+200	翼があるの？		The wings are here?
+201	まだわからん。しかし、もしそれが事実なら…		I don't know yet. But if that's true...
+202	時が来たらお前に届けるつもりだ。—あなた…		When the time comes, I intend to deliver them to you. - You...
+203	お前は消えろ。		You - get lost.
+204	これ以上の接触は危険だ。—はい。		Further contact is dangerous. - Yes.
+205	やはりディジョンは参加しない…		So Dision isn't joining in after all...
+206	よう、いい出来じゃないか。		Hey, nice work.
+207	帰ったら報道官に質問してくれ。[?]		Ask the press officer when you get back. [?]
+208	ゼネラルリソース機に告ぐ。		Attention, General Resource aircraft.
+209	これ以上接近すれば攻撃する。退去せよ！		Come any closer and we will open fire. Withdraw!
+210	やはり落とすしかないか。		Guess we'll have to shoot them down after all.
+211	敵の護衛は少数だ。手短に決める。		Their escort is thin. We'll make this quick.
+212	寝首を掻くようで気が乗らないがな。		Feels like stabbing someone in their sleep, though.
+213	その甘さが破滅を招く。		That softness will be your undoing.
+214	高機動攻撃機から子機が発射された。		The high-mobility attacker has launched drones.
+215	これらに十分注意し、迎撃態勢を取れ。		Watch out for them and take up intercept positions.
+216	シャトルの着陸を確認。積荷が降ろされる前に施設もろとも殲滅せよ。		Shuttle landing confirmed. Annihilate it along with the facility before the cargo is unloaded.
+217	姫がお城に帰っちまった。仕方ねえ、		The princess went back to her castle. No choice -
+218	仕方ねえ、吹き飛ばすぞ！		No choice - blow it away!
+219	アントリオンの基地殲滅はほぼ完了した。		The Antlion base is almost wiped out.
+220	緊急事態だ。あのロケットが軌道に乗ると、我々は多大なダメージを受ける。		Emergency. If that rocket reaches orbit, we'll take massive damage.
+221	直ちに撃墜せよ。		Shoot it down immediately.
+222	迷うな、撃ち落とせ。		Don't hesitate - shoot it down.
+223	くそ、こっちは俺に任せろ。		Damn it - leave this side to me.
+224	お前はミサイルを追ってくれ！		You go after the missile!
+225	おいマジか、やべ…		Hey, seriously? Oh crap...
+226	ドックから潜水艦を含め、軌道艦隊が出撃した。		The orbital fleet, submarines included, has sortied from the dock.
+227	早急に目標を撃沈せよ。		Sink the targets at once.
+228	ディジョンの奴、ふざけやがって。		That bastard Dision, messing with us.
+229	なんとしてでも奴は俺がやるからな。		I'm taking him out no matter what.
+230	くそ、こんな雑魚だらけじゃ奴にたどり着けん。		Damn, with all these small fry I can't get to him.
+231	こうなりゃ…		Well then...
+232	撃墜数を競うしかないな。		Guess we'll just have to compete on kill count.
+233	いいか、俺より先に落ちるなよ。		Listen - don't you go down before me.
+234	おはよう。—終わったのか。[?]		Good morning. - Is it over? [?]
+235	誰が何のために作ったものなのか…		Who made it, and for what purpose...
+236	巻き添えはあの男だけで十分ね。—もういいわよ。—お前は誰だ？		That man is enough collateral. - That's enough. - Who are you?
+237	おはよう。さあ…		Good morning. Now then...
+238	この世界を知るがいい。		Learn what this world is.
+239	俺に何をした？—ほら、見て。こっちを見てる。		What did you do to me? - Look. It's looking at us.
+240	あと30秒。—なぜ俺はまだ死んでいないんだ。		Thirty seconds left. - Why am I not dead yet?
+241	君のコピーはあっちで起動してる。もう終わったんだろう？—私が見える？		Your copy is running over there. It's over, isn't it? - Can you see me?
+242	俺と違う…		That's not me...
+243	お前は誰だ？—私が見える？—やめろ、やめろ。		Who are you? - Can you see me? - Stop it, stop it!
+244	うん。		Mm.
+245	私が見える？		Can you see me?
+246	理オ！		[?]
+247	私が見える？—まだ死んでいないんだ。		Can you see me? - I'm still not dead.
+248	私が見える？		Can you see me?
+249	まだいた。		It's still here.
+250	メガフロートにニューコム艦隊が集結した。		The Neucom fleet has gathered at the Megafloat.
+251	これらの軌道艦隊を攻撃せよ。		Attack the orbital fleet.
+252	そう、まずは挨拶代わりだ。[?]		Right - consider this a greeting. [?]
+253	ディジョン、さあ、そこから出てこい。		Dision. Come on out of there.
+254	これで成仏しやがれ！		Now rest in peace!
+255	い上。		[?]
+256	ナイトレーベンと一緒に脱出したと思われるディジョンの戦闘機を確認した。		We've spotted Dision's fighter, believed to have escaped along with Night Raven.
+257	この事件の結末は、諸君の双肩にかかっている。		How this ends rests on your shoulders.
+258	なんとしてでも、あの悪魔に魂を売った男を仕留めろ。		Whatever it takes, bring down the man who sold his soul to the devil.
+259	ディジョンの撃墜を確認。		Dision shot down. Confirmed.
+260	困難な作戦をよくぞ遂行してくれた。		You carried out a difficult operation admirably.
+261	諸君の健闘に対して栄誉を讃える。		We honor you for your valiant efforts.
+262	これから破壊するべき目標をこちらから指定する。		We will now designate the targets you are to destroy.
+263	速やかにこの世界から抹殺せよ。健闘を祈る！		Erase them from this world without delay. Good luck!
+264	ご一行も上がってきたか。フフフ、奴らも必死だな。		So the whole party's come up too. Heh heh, they're desperate.
+265	これで、欲に溺れた偽りの科学者どもを一掃だな。		That wipes out those fake scientists drowning in greed.
+266	さあ、行くか。		Well, let's go.
+267	お前にとって始まりであり、終わりの場所へ。		To the place where it all began for you - and where it ends.
+268	パークよ、聞こえているか。		Park, can you hear me?
+269	この恨み、高くつくと言っただろう。		I told you this grudge would cost you dearly.
+270	お前、最初からそのつもりだったのか。—そうだ。		You planned this from the start? - That's right.
+271	貴様の命をいただきに来た。		I've come for your life.
+272	レナ…ナイトレーベン…ウロボロス…ヨーコ…		Rena... Night Raven... Ouroboros... Yoko...
+273	よこ、すて。		[?]
+274	相棒、それじゃ…		Well, partner, see you...
+275	またな。		Later.
+276	何のためだ…誰がこんなクソ…		What was it all for... who would do something this rotten...
+277	あと少しだった。		I was so close.
+278	お前さえいなければ、世界は…世界は…		If it weren't for you, the world... the world would...
+279	もう思い出せない。		I can't remember anymore.
+280	護衛に成功しました。引き続き残存兵力を掃討してください。		Escort successful. Continue mopping up the remaining forces.
+281	任務完了。我々も帰還する。		Mission complete. We're heading back too.
+282	攻撃時間は三分間です。		You have three minutes to attack.
+283	衛星を全て破壊してください。		Destroy all the satellites.
+284	敵の増援部隊が迫っています。至急、これらの軌道艦隊を撃沈してください。		Enemy reinforcements are approaching. Sink the orbital fleet at once.
+285	じゃあ、処分するまで。		Then we just get rid of them.
+286	姉さん、せっかちな性分なんだから。		Sis, you're always so impatient.
+287	NEUへ。目標位置へ到達。貴君の健闘に感謝します。		To NEU: target position reached. Thank you for your efforts.
+288	いよいよ向こうさんも本気になってきた。		Looks like they're finally getting serious.
+289	姉さん、熱くなりすぎないで。		Sis, don't get too worked up.
+290	作戦中は姉さんと呼ばない。いつも言ってるはず。—すいません！		Don't call me "sis" during an operation. I've told you before. - Sorry!
+291	姉さん、なんで？		Sis, why?
+292	ありがとう。		Thank you.
+293	君は説明もしていなかったのに、私を信じてくれた。		You trusted me even though I hadn't explained anything.
+294	だから、どんなことがあっても君のことを守る。		So no matter what happens, I'll protect you.
+295	我々の革命に必要な最終兵器、ナイトレーベンのパイロットをUPEOから救出する。		We're rescuing the pilot of Night Raven, the ultimate weapon our revolution needs, from UPEO.
+296	まず、UPEO基地を襲撃し、地上部隊を排除。		First, raid the UPEO base and eliminate the ground forces.
+297	救出機が滑走路に着陸できるようにするのが君の任務だ。健闘を祈る。		Your job is to make sure the rescue plane can land on the runway. Good luck.
+298	まさか、UPEOのアイドルが相手とは。—そうだ、レナは無事だな。キース…		Don't tell me UPEO's idol is our opponent... - Right. Rena's safe, isn't she? Keith...
+299	キース、ご苦労だった。		Good work, Keith.
+300	やったの？見てた？		Did we do it? Did you see?
+301	どう？		Well?
+302	シンシア、聞こえるか。私だ、ニューコムのサイモンだ。		Cynthia, can you hear me? It's me, Simon of Neucom.
+303	その化け物を止めるつもりなら、協力するぞ。—なんで今頃！		If you mean to stop that monster, I'll help. - Why now, of all times?!
+304	私もこの件には責任を感じてるんでね。		I feel some responsibility for this affair myself.
+305	お前たち、早く倒せ、ナイトレーベンを。		You two, hurry and bring down Night Raven.
+306	最後に…[?]		One last thing... [?]
+307	どういうつもりか知らないけど、感謝してる。—いいや。		I don't know what you're up to, but thanks. - Not at all.
+308	私は大事な実験の被験者を失いたくはないからな。お前たち…		I just don't want to lose the test subjects for an important experiment. You two...
+309	ニューコムに戻れ。手は打っておいた。じゃあな、シンシア。		Come back to Neucom. I've made arrangements. Farewell, Cynthia.
+310	実験室で待っている。		I'll be waiting in the lab.
+311	ウロボロスの中枢である空中空母スフィルナが出現。		Sphyrna, the aerial carrier at the heart of Ouroboros, has appeared.
+312	全力でこれを破壊してください。		Destroy it with everything you've got.
+313	ニューコムとゼネラルも戦ってるってのに。		Even Neucom and General are fighting it.
+314	あんな空母、どうやって…		How are we supposed to deal with a carrier like that...
+315	スフィルナが戦線を離脱し始めました。		Sphyrna is starting to withdraw from the battle.
+316	護衛しているウロボロス機を全滅してください。		Wipe out the Ouroboros aircraft escorting it.
+317	メガフロートを沈めた化け物と、どう戦えって…		How are we supposed to fight the monster that sank the Megafloat...
+318	ハッキング準備完了。カウントダウンする。		Hacking ready. Starting the countdown.
+319	どこ行ったの？あいつ。		Where did it go?
+320	Nice landing.		Nice landing.
+321	Refueling complete.		Refueling complete.
+322	Landing failed.		Landing failed.
+323	Refueling failed.		Refueling failed.
+324	Docking complete.		Docking complete.
+325	Docking failed.		Docking failed.
+326	Nice entry.		Nice entry.
+327	Entry failed.		Entry failed.
+328	OS version 3.2.2.		OS version 3.2.2.
+329	Restarting system.		Restarting system.
+330	Communication interrupted.		Communication interrupted.
+331	Receiving emergency broadcast.		Receiving emergency broadcast.
+332	Communication interrupted.		Communication interrupted.
+333	Decrypting urgent message.		Decrypting urgent message.
+334	Information download complete. File deleted.		Information download complete. File deleted.
+335	Streaming data. Warning.		Streaming data. Warning.
+336	Message cannot be saved.		Message cannot be saved.
+337	End of file.		End of file.
+338	Connection terminated.		Connection terminated.
+339	Connection cannot be restored.		Connection cannot be restored.
+340	Message download.		Message download.
+341	User unknown.		User unknown.
+342	End of file.		End of file.
+343	本日午前七時五十分頃、ニューコムが…		At approximately 7:50 this morning, Neucom...
+344	ゼネラルリソースに対して大規模な軍事行動を開始した。		...launched a large-scale military operation against General Resource.
+345	我々UPEOは、両者の関係がこれ以上悪化することを避けるため、		We at UPEO must stop this action to keep relations between the two
+346	この行動を阻止せねばならない。		from deteriorating any further.
+347	なお、ニューコム側が警告を無視した場合は、実力行使もやむを得ない。		If Neucom ignores our warnings, the use of force will be unavoidable.
+348	諸君の働きに期待する。以上。		We're counting on you. That is all.
+349	本日未明、我が軍の偵察部隊によって、ワイアポロ山脈のニューコム軍基地より		Early this morning, our recon units discovered that Neucom's base in the Wyapolo Mountains
+350	ゼネラルリソースのエリアに対して電波妨害行為が行われていることが判明した。		has been jamming radio signals across General Resource territory.
+351	このニューコムの違反行為を阻止すべく、		To put a stop to this violation by Neucom,
+352	基地周辺に配備されたジャミングレーダーを無力化せよ。		neutralize the jamming radars deployed around the base.
+353	ニューコムの勢いは弱まってきたようだが、油断はできない。		Neucom's momentum seems to be weakening, but we can't let our guard down.
+354	そこで、今後の展開に備え、ゼネラルリソースの部隊と共同の訓練飛行を行う運びとなった。		So, to prepare for what's ahead, we've arranged a joint training flight with General Resource units.
+355	実戦ではないからと言って、手を抜くな。		Just because it isn't real combat doesn't mean you can slack off.
+356	海上移動都市メガフロートにニューコムの機動艦隊が集結しつつある。		Neucom's mobile fleet is gathering at the floating city of Megafloat.
+357	ニューコムの態勢が整う前にこれを叩く。		We'll strike before Neucom is ready.
+358	なお、メガフロートには多数の民間人が住み、また港湾区画には民間船舶が存在する。		Note that Megafloat is home to many civilians, and there are civilian ships in the harbor district.
+359	作戦遂行にあたり、これらの被害を極力避けること。		Keep damage to them to an absolute minimum.
+360	停戦協定にもかかわらず、ゼネラルリソースの部隊がニューコム側の基地に対し侵攻を開始した。		Despite the ceasefire agreement, General Resource forces have begun an assault on a Neucom base.
+361	停戦を維持するためにも、両軍の交戦は絶対に回避しなければならない。		To preserve the ceasefire, combat between the two sides must be avoided at all costs.
+362	ニューコム航空基地の防衛にあたれ。		Defend the Neucom air base.
+363	停戦区域内でゼネラルリソースの偵察機を確認した。		A General Resource recon plane has been spotted inside the ceasefire zone.
+364	またしてもゼネラルリソースが不穏な動きをしているようだ。		It seems General Resource is up to something suspicious again.
+365	その真意を確かめる必要がある。		We need to find out what they're really after.
+366	この侵入した偵察機を追跡せよ。なお、上空にはレーダー網が張られている。		Tail the intruding recon plane. Be aware that the airspace is covered by a radar net.
+367	高度には十分注意せよ。		Pay close attention to your altitude.
+368	匿名の犯行声明にもあった通り、アクセルベイ沿岸工業地帯に		Just as the anonymous claim of responsibility warned, an unidentified airship
+369	所属不明の飛行船が出現した。		has appeared over the Axel Bay coastal industrial zone.
+370	声明の真偽を調査したところ、実際に細菌兵器が積まれていることが判明した。		We investigated the claim and confirmed it is in fact carrying biological weapons.
+371	飛行船を海上に着水させ、被害を最小限に抑える。		We'll bring the airship down on the water to keep the damage to a minimum.
+372	飛行船の進路上において障害となる建造物を全て破壊せよ。		Destroy every structure obstructing the airship's flight path.
+373	ゼネラルリソースとニューコムを一時停戦させた我がUPEOのクラクソン代表が、		UPEO's Representative Claxon, who brokered the temporary ceasefire between General Resource and Neucom,
+374	停戦調整のため、専用機でレニー岬へ向かうことになった。		will fly to Cape Renny in a private jet for ceasefire talks.
+375	エリックとともに同機の護衛を命ずる。また、機内の護衛としてフィオナが代表と同行する。		You'll escort the aircraft together with Erich. Fiona will accompany the Representative as onboard security.
+376	本作戦は極秘任務であるため、少数精鋭による隠密行動をむねとする。以上。		This is a top-secret mission, so it will be a covert operation by a small elite team. That is all.
+377	ゼネラルリソース所有のホワイトバレー空軍基地に向けて、		Neucom high-altitude attackers have been confirmed
+378	ニューコムの高高度攻撃機の出撃が確認された。		heading for General Resource's White Valley Air Force Base.
+379	クラクソン代表のいない現在、両者の戦闘は歯止めが効かない状況だ。		With Representative Claxon gone, there's nothing holding back the fighting between them.
+380	これ以上のエスカレートを招かぬよう、早急に両者の武力衝突を鎮圧せよ。		Suppress the armed clash between both sides quickly, before it escalates further.
+381	ゼネラルリソースがニューコムの宇宙開発基地に対し攻撃を開始した。		General Resource has launched an attack on Neucom's space development base.
+382	ロケット発射準備の隙を突く作戦と思われる。		They appear to be striking while the rocket is being readied for launch.
+383	我々UPEOはニューコムの要請を受け、同基地の防衛にあたる。		At Neucom's request, we at UPEO will defend the base.
+384	直ちに出撃し、ゼネラルリソースの侵攻を阻止せよ。		Scramble immediately and stop General Resource's advance.
+385	緊急連絡。		Urgent message.
+386	我が軍が保管していた極秘研究ユニットが、何者かによって奪取された。		A top-secret research unit in our custody has been stolen by persons unknown.
+387	現在、その極秘研究ユニットは解体され、廃線上を装甲列車で運搬されている。		The research unit has been dismantled and is being moved along a disused line by armored train.
+388	全力でこの極秘研究ユニットを奪還せよ。		Recover the research unit at all costs.
+389	ニューコムのナノテクノロジー研究所で緊急事態発生。		Emergency at Neucom's nanotechnology laboratory.
+390	建設作業用に大量配備されていた実験中のナノバイトが、原因不明の暴走を起こした。		Experimental nanobytes deployed en masse for construction work have run out of control for unknown reasons.
+391	現在も増殖を続けており、非常に危険な状態だ。		They're still multiplying, and the situation is extremely dangerous.
+392	直ちに対処しなければならないが、目標のナノバイトは微小で目視することができない。		We must deal with this immediately, but the nanobytes are too small to see with the naked eye.
+393	レーダーで探知し、ナノバイト中和剤ENBを投下、駆除せよ。		Detect them on radar, then drop the nanobyte neutralizer ENB to exterminate them.
+394	ゼネラルリソースとの紛争が両者の全面戦争へ発展する可能性が出てきた。		The conflict with General Resource now threatens to escalate into all-out war.
+395	大事に至る前に兵器工場を攻撃し、ゼネラルリソースの行動を牽制する。		Before it comes to that, we'll attack their weapons factory to hold General Resource in check.
+396	なお、本作戦では実戦投入テストを兼ねて、		For this operation, as a combat field test,
+397	新たに配備されたニューコム製の…に搭乗してもらう。[?]		you'll fly the newly deployed Neucom-built... [?]
+398	また、レーダー網の攪乱用にECM空中空母スフィルナを同行させ、		The ECM aerial carrier Sphyrna will also accompany you to scramble their radar net,
+399	ジャミングとの同時攻撃を展開する。		and we'll attack under cover of its jamming.
+400	以上、諸君の健闘を祈る。		That is all. Good luck.
+401	緊急事態だ。		This is an emergency.
+402	ゼネラルリソースとニューコムが全面戦争に突入した。		General Resource and Neucom have entered all-out war.
+403	都市防衛のため、侵攻する全ての勢力を撃退せよ。		To defend the city, repel every invading force.
+404	現在、戦闘区域は非常に混乱しており、報道機なども飛行している。		The combat zone is in chaos, and there are news aircraft flying in it.
+405	任務遂行に際し、これら民間機には十分注意すること。		Be very careful around these civilian aircraft.
+406	なお、今回の任務より最新鋭機ベルクトに搭乗してもらう。		Starting with this mission, you'll be flying the cutting-edge Berkut.
+407	諸君の働きに期待する。以上。		We're counting on you. That is all.
+408	戦況が我々ゼネラルリソース優位に傾いているこの機に乗じ、		While the war is tilting in General Resource's favor, we'll seize the opportunity
+409	ニューコムの航空基地を強襲する。		to storm a Neucom air base.
+410	停戦下での作戦行動となるため、攻撃開始後はニューコムはもとより、		Since this operation takes place during a ceasefire, once the attack begins, a fight not only with Neucom
+411	UPEOとも交戦状態に入ることは免れ得ない。		but with UPEO as well will be unavoidable.
+412	各員、そのつもりで作戦に臨んでもらいたい。		All personnel, go into this operation prepared for that.
+413	今回の作戦は、海上移動都市メガフロートの制圧である。		This operation is the capture of the floating city of Megafloat.
+414	海上都市の体裁をとってはいるが、実質上はニューコム艦隊の作戦基地となっている。		It poses as an ocean city, but in practice it's the operating base of the Neucom fleet.
+415	この基地が我々の脅威となる前に、先制攻撃をかける。		We'll strike first before this base becomes a threat to us.
+416	直ちに出撃し、メガフロート制御中枢施設を破壊せよ。		Scramble now and destroy Megafloat's central control facility.
+417	ニューコムの生産能力を低下させるため、エネルギープラント区域に対し		To reduce Neucom's production capacity, we will carry out
+418	夜間急襲作戦を決行する。		a night raid on its energy plant district.
+419	電力供給の要であるマイクロ波発電所を破壊すれば、		Destroying the microwave power station at the heart of their power supply
+420	敵戦力に多大なる損害を与えることになる。ただし、		will deal heavy damage to the enemy's strength. However,
+421	作戦区域はマイクロ波による電波干渉のため、		due to microwave interference in the operation area,
+422	ミサイルの誘導が効かないことが予想される。		missile guidance is expected to fail.
+423	その場合は、機銃による直接攻撃を行うしかない。		In that case, you'll have no choice but to attack directly with guns.
+424	諸君の技量ならば、戦果は十分に期待できるものと信じている。		With your skills, I'm confident we can expect good results.
+425	健闘を祈る。		Good luck.
+426	ニューコム空域に向かって隠密飛行中の機体の動きを捉えた。		We've detected an aircraft flying covertly toward Neucom airspace.
+427	ニューコム側にとって重要な情報を握る人物が搭乗しており、		It's carrying a person who holds information vital to Neucom,
+428	その接触は是非とも阻止しておかなければならない。		and that meeting must be prevented at all costs.
+429	なお、少数ではあるが護衛の存在を確認しており、交戦も予想される。		A small escort has been confirmed, so expect a fight.
+430	速やかに行動し、任務を遂行してもらいたい。		Move quickly and complete the mission.
+431	先の作戦に対し、ニューコムが報復攻撃を展開してきた。		Neucom has launched a retaliatory attack in response to our last operation.
+432	すでに先発隊が迎撃に向かったが、		An advance team has already gone to intercept,
+433	敵の高高度攻撃機を相手に苦戦を強いられている。		but it's struggling against the enemy's high-altitude attackers.
+434	そこで増援部隊として、新たに用意した特殊機体で出撃、		So you'll sortie as reinforcements in a newly prepared special aircraft
+435	この高高度攻撃機を撃墜してもらいたい。		and shoot down those high-altitude attackers.
+436	ニューコム所属のスペースシャトルが衛星軌道基地から帰還するという情報を入手した。		We've received word that a Neucom space shuttle will return from its orbital base.
+437	軌道基地から資材を運搬するはずだ。		It should be carrying materials from the orbital base.
+438	これらが奴らの手に渡るとなれば、		If those materials fall into their hands,
+439	ニューコムは今後の兵器開発にあたり、大きなアドバンテージを得ることとなる。		Neucom will gain a major advantage in future weapons development.
+440	そこで帰還直前の隙を突き、シャトルの破壊作戦を行う。		So we'll strike in the window just before it lands and destroy the shuttle.
+441	ニューコムのミサイル基地の情報をキャッチした。		We've picked up intel on a Neucom missile base.
+442	これを探し出して破壊せよ。		Find it and destroy it.
+443	霧深い峡谷に隠されたミサイル基地は、探し出すのに困難が予想される。		The missile base is hidden in a foggy canyon, so finding it will likely be difficult.
+444	十分注意して任務に臨んでほしい。		Approach this mission with great care.
+445	ペトロル沿岸でニューコムのものと思われる潜水艦の動きが活発化している。		Submarine activity, believed to be Neucom's, has picked up off the Petrol coast.
+446	活発になっているとの報告が入った。		We've received reports that it has become more active.
+447	その行動データから見て、沿岸付近に補給用のドックがあると推定される。		Judging from their movements, there must be a supply dock somewhere near the coast.
+448	おそらくは…		Most likely...
+449	フィヨルド地形を利用し、巧みに隠蔽されているに違いない。		...it's cleverly hidden using the fjord terrain.
+450	この基地を探し出し、殲滅することが今回の任務である。		Your mission is to find this base and destroy it.
+451	ディジョンの蜂起後、戦局は急激に悪化しつつある。		Since Dision's uprising, the situation has been deteriorating rapidly.
+452	混乱に乗じ、ニューコムはメガフロートに艦隊を集結。		Taking advantage of the chaos, Neucom has gathered its fleet at Megafloat.
+453	同時に空軍機の編隊も確認されている。		Air force formations have also been confirmed.
+454	これら戦力の殲滅が今回の任務だ。		Your mission is to wipe out these forces.
+455	新たに最新鋭戦闘機…を配備した。[?]		We've deployed a new state-of-the-art fighter... [?]
+456	なお、戦局の悪化により、前線の情報が錯綜しており、		Note that as things get worse, intel from the front lines is getting confused,
+457	これより先は十分なサポートができなくなる恐れがある。		and from here on we may not be able to give you full support.
+458	各員、慎重に行動してもらいたい。		All personnel, proceed with caution.
+459	緊急事態だ。		This is an emergency.
+460	ウロボロスの攻撃によって、メガフロートは壊滅した。		Megafloat has been destroyed in an attack by Ouroboros.
+461	それも、たった一機の戦闘機によってだ。		And by just a single fighter.
+462	問題の機体ナイトレーベンは、メガフロート攻撃後、		After the attack on Megafloat, the aircraft in question, Night Raven,
+463	ウロボロスの実質的中枢であるスフィルナに帰還。		returned to Sphyrna, the real nerve center of Ouroboros.
+464	おそらくは第二次攻撃に備え、装備を整えているものと思われる。		It's presumably rearming for a second attack.
+465	もはや一刻の猶予も許されない。直ちに出撃し、このスフィルナを撃墜せよ。		There isn't a moment to lose. Scramble now and shoot down Sphyrna.
+466	諸君の活躍によりウロボロスは壊滅し、		Thanks to your efforts, Ouroboros has been crushed
+467	クーデターは終結に向かいつつある。		and the coup is coming to an end.
+468	ところが、たった今…		However, just now...
+469	所属不明の飛行部隊が都市部を攻撃中との情報が入った。詳細は不明。		...we received word that an unidentified air unit is attacking the city. Details are unknown.
+470	相当数の戦力であるとしか確認されていない。		All we know is that it's a sizable force.
+471	これまで戦い抜いてきた諸君の命を、今一度ゼネラルリソースに預け、		You've fought through it all. Entrust your lives to General Resource once more,
+472	これを殲滅、		destroy this force,
+473	忌まわしい戦いに終止符を打ってもらいたい。		and put an end to this accursed war.
+474	戦闘機乗りの栄誉を諸君に。健闘を祈る。		Honor to you, fighter pilots. Good luck.
+475	停戦状態にもかかわらず、度重なる攻撃を仕掛けてくるゼネラルリソースに、こちらから攻撃を仕掛けます。		General Resource keeps attacking us despite the ceasefire, so we're going on the offensive.
+476	新開発の高高度攻撃機モビュラで出撃。		Sortie in our newly developed high-altitude attacker, the Mobula.
+477	そこから子機のレモラで発進して、ゼネラルリソース所有のホワイトバレー空軍基地を破壊してください。		Launch from it in the Remora parasite fighter and destroy General Resource's White Valley Air Force Base.
+478	我々ニューコムが進めている宇宙開発計画用のスペースシャトルが帰還します。		A space shuttle from Neucom's space development program is returning.
+479	しかし、これをゼネラルリソースが妨害しようとしている情報をキャッチしました。		However, we've learned that General Resource is planning to interfere.
+480	無事にスペースシャトルが着陸できるように護衛してください。		Escort the shuttle so it can land safely.
+481	我々の偵察衛星が海上に落下したとの連絡が入りました。		We've received word that one of our recon satellites has fallen into the sea.
+482	すでに回収部隊が向かいましたが、事態をゼネラルリソースがキャッチ。		A recovery team is already on its way, but General Resource has caught wind of it.
+483	急行し、衛星の持つ情報を奪取しようとしています。		They're rushing in to steal the satellite's data.
+484	回収部隊を援護し、ゼネラルリソースへの機密漏洩を防いでください。		Cover the recovery team and keep the secrets from leaking to General Resource.
+485	ゼネラルリソースが我々の侵攻に対抗すべく、空軍基地に兵力を集結中との情報が入りました。		We've learned General Resource is massing forces at an air base to counter our advance.
+486	そこで、低空で侵入して防空レーダー網を避け、空軍基地を襲撃します。		We'll go in low to avoid their air-defense radar and strike the base.
+487	高度には十分注意して任務を遂行してください。		Watch your altitude carefully throughout the mission.
+488	なお、今回の任務から新型機デルフィナス3が配備されます。ご健闘を祈ります。		Starting with this mission, the new Delphinus #3 is being deployed. Good luck.
+489	クーデターが起きてしまった以上、我々ニューコムはゼネラルリソースと戦う前に、		Now that the coup has happened, before we fight General Resource, Neucom will
+490	クーデターを起こしたウロボロスを叩きます。		strike Ouroboros, the ones behind it.
+491	空中空母から出撃したウロボロスの戦闘機を全て撃墜してください。		Shoot down every Ouroboros fighter launched from the aerial carrier.
+492	ウロボロスの空中空母スフィルナは予想以上の戦力です。		Ouroboros's aerial carrier Sphyrna is stronger than expected.
+493	引き続きスフィルナを攻撃し、何としても撃破してください。		Keep attacking Sphyrna and take it down, whatever it takes.
+494	我々の海上移動都市メガフロートが、ウロボロスの正体不明機によって壊滅的な損害を被りました。		Our floating city, Megafloat, has suffered catastrophic damage from an unidentified Ouroboros aircraft.
+495	これ以上被害が広がらないよう、一刻も早くウロボロスの手足、[?]		Before the damage spreads any further, destroy Ouroboros's arms and legs - [?]
+496	空中空母スフィルナを破壊してください。		the aerial carrier Sphyrna - as soon as possible.
+497	正体不明の衛星を確認。おそらくゼネラルリソースが所有しているものと思われます。		We've detected an unidentified satellite. It most likely belongs to General Resource.
+498	ロケットに搭乗して大気圏を離脱、		Ride the rocket out of the atmosphere
+499	軌道上にある衛星を破壊してください。		and destroy the satellite in orbit.
+500	ゼネラルリソースにとってこの衛星が重要なものであれば、交戦は必至です。ご健闘を祈ります。		If this satellite matters to General Resource, a fight is certain. Good luck.
+501	作戦の目的は達成された。今後も諸君の活躍には期待している。		The operation's objectives have been achieved. We look forward to your continued success.
+502	作戦の成功により、エアウェイの安全は保障された。		Thanks to the operation's success, the airways are safe.
+503	ニューコムによる環境汚染を阻止できた。訓練飛行は無駄ではなかったようだな。		We stopped Neucom's pollution. Seems the training flight wasn't wasted.
+504	ニューコムの機動艦隊は停戦協定により撤退した。		Under the ceasefire agreement, Neucom's mobile fleet has withdrawn.
+505	この協定により、当分の間戦闘は行われないだろう。		Thanks to the agreement, there should be no fighting for a while.
+506	作戦は成功だ。両軍の衝突は回避された。		The operation was a success. A clash between the two forces was avoided.
+507	あの施設にはいずれ査察団が派遣されるだろう。		An inspection team will likely be sent to that facility eventually.
+508	ゼネラルリソースの偵察の行動目的は不明である。		The purpose of General Resource's reconnaissance is still unknown.
+509	今回の命令違反に関しては、		As for your violation of orders this time,
+510	侵入したゼネラルリソース機撃退の功績により、特別に不問とする。[?]		it will be overlooked in recognition of your repelling the General Resource intruders. [?]
+511	作戦外行動について早急に報告書を提出せよ。		Submit a report on your unauthorized actions immediately.
+512	飛行船を無事に着水させることに成功した。		The airship was successfully brought down on the water.
+513	一連の事件に関しては、現在調査中だ。		The series of incidents is currently under investigation.
+514	専用機の撃墜を確認した。		The private jet has been confirmed shot down.
+515	クラクソン代表のスパイ行為の内容については、現在調査中だ。		Representative Claxon's espionage activities are currently under investigation.
+516	作戦は成功、両者の戦闘は鎮圧された。		Operation successful. The fighting between the two sides has been suppressed.
+517	ゼネラルリソースの攻撃を阻止。		General Resource's attack was stopped.
+518	ニューコムのロケットは無事軌道に乗った。		Neucom's rocket made it safely into orbit.
+519	極秘研究ユニットの奪回は成功した。		The top-secret research unit was successfully recovered.
+520	今回の事件に関しては、現在調査中だ。		This incident is currently under investigation.
+521	ニューコムのナノバイトの暴走は、諸君の活躍により食い止めることができた。		Thanks to your efforts, the runaway Neucom nanobytes have been contained.
+522	ゼネラルリソースの兵器工場の制圧に成功した。		General Resource's weapons factory has been taken.
+523	ゼネラルリソースとニューコム、		General Resource and Neucom:
+524	両軍事勢力の大幅な弱体化に成功した。		we've significantly weakened both military powers.
+525	ニューコム航空基地を占有することに成功した。		We've succeeded in capturing the Neucom air base.
+526	制御中枢施設の破壊によって、メガフロートの侵攻を抑えることができた。		Destroying the central control facility has halted Megafloat's advance.
+527	UPEOとの交戦に関して報告書を提出しろ。		Submit a report on the engagement with UPEO.
+528	目標の破壊に成功。		Target destroyed.
+529	ニューコムの生産ラインを大きく攪乱することができた。		We've severely disrupted Neucom's production lines.
+530	作戦は成功した。		The operation was a success.
+531	ニューコムは有益な人材を失って混乱している模様だ。		Neucom appears to be in disarray after losing a valuable asset.
+532	かろうじてニューコムの進行を食い止めることができた。		We barely managed to stop Neucom's advance.
+533	ニューコムの迎撃に成功した。		Neucom's attack was successfully intercepted.
+534	素早い作戦の遂行を評価する。		We commend your swift execution of the operation.
+535	目標の破壊に成功した。		Target successfully destroyed.
+536	積荷は新素材開発に関する実験データと判明。[?]		The cargo turned out to be experimental data on new material development. [?]
+537	ニューコムのロケット打ち上げ目的は、我が社の軌道上レーザー攻撃衛星の破壊だったようだ。		It seems the purpose of Neucom's rocket launch was to destroy our company's orbital laser attack satellite.
+538	また、宇宙開発基地を占拠することにも成功した。		We also succeeded in occupying the space development base.
+539	詳細報告に期待する。		We look forward to your detailed report.
+540	ニューコムのミサイル基地の破壊に成功した。		Neucom's missile base has been destroyed.
+541	困難な作戦をよく遂行した。		Well done on a difficult operation.
+542	ニューコムの補給ドックの破壊に成功。		Neucom's supply dock has been destroyed.
+543	艦隊の戦力を相当量削ることができた。しかし、		We've cut deeply into their fleet's strength. However,
+544	ディジョンの行動については詳細不明である。		Dision's movements remain unknown.
+545	ニューコムの軍事勢力は大幅に弱体化した。		Neucom's military power has been greatly weakened.
+546	見事な戦果だ。		Outstanding results.
+547	ウロボロスに壊滅的ダメージを与えることに成功した。		We've dealt Ouroboros a crippling blow.
+548	クーデターは終結の兆しを見せている。		The coup is showing signs of collapse.
+549	ホワイトバレー空軍基地の破壊に成功しました。		White Valley Air Force Base has been destroyed.
+550	スペースシャトルは貴君の護衛により、無事着陸することができました。		Thanks to your escort, the space shuttle landed safely.
+551	貴君の活躍により、作戦は無事完了しました。		Thanks to your efforts, the operation was completed successfully.
+552	レーザー攻撃衛星の消滅により、宇宙規模の攻防戦において優位に立ちました。		With the laser attack satellite gone, we now have the upper hand in the battle for space.
+553	回収作戦成功。偵察衛星の機密漏洩は無事回避されました。		Recovery operation successful. The recon satellite's secrets did not leak.
+554	貴君の活躍により、ゼネラルリソースの妨害を食い止めることができました。		Thanks to you, General Resource's interference was stopped.
+555	なお、クーデターに関する詳細は不明です。		Details of the coup remain unknown.
+556	ウロボロスの迎撃に成功しましたが、空中空母スフィルナは予想以上の戦力です。		We intercepted Ouroboros, but the aerial carrier Sphyrna is stronger than expected.
+557	ウロボロスの戦力を低下させることに成功しました。しかし、スフィルナはまだ落ちていません。		We've weakened Ouroboros, but Sphyrna hasn't fallen yet.
+558	ああ、いないのか。じゃあいいけど、あれだ。		Ah, you're not there? Fine, whatever. Look...
+559	お前がどういうつもりか知らないけど、		I don't know what you're thinking, but
+560	UPEOで飛行機乗りでいたいんなら、パーク司令には逆らうなってこと。		if you want to keep flying for UPEO, don't cross Commander Park.
+561	クラクソンの連中の言ってる平和的な解決ってやり方でこの世界が守れるんなら、		If the world could be protected with the "peaceful solutions" Claxon's people talk about,
+562	最初からゼネラルにUPEOなんていらないんだし。[?]		we wouldn't have needed General or UPEO in the first place. [?]
+563	どっちにしても、ただの飛行機乗りには関係ないことだな。		Either way, it's got nothing to do with us ordinary pilots.
+564	じゃ、次の任務で。		See you on the next mission.
+565	あ、今度はもうちょっと俺のサポートにも対応してくれよな。		Oh, and next time try backing me up a little more, okay?
+566	レナやフィーのマニューバーのコピーばっかはやめとけ。		And quit just copying Rena's and Fi's maneuvers.
+567	俺の後ろはお前しかいないんだから。		You're the only one I've got watching my back.
+568	ついに始まったわね。		So it's finally begun.
+569	ニューコムの出方次第では、もうクラクソン代表の力ではどうしようもないことになるでしょう。		Depending on Neucom's next move, it'll be out of Representative Claxon's hands.
+570	ここで私たちUPEOの真価が問われるのは必至ね。		This is where UPEO's true worth will be put to the test.
+571	そうそう、君、前と違った動きしてたじゃない。いい感じだったよ。		Oh, by the way - you were flying differently than before. It looked good.
+572	あ、どうも。これは…		Oh, hello. This is...
+573	あなたに出す最初のメールになります。		...the first e-mail I've sent you.
+574	この戦いが続くのなら、きっとこれからは…		If this fighting goes on, I think from now on...
+575	あなたと一緒に飛ぶことが増えるのかもしれない。		...we may be flying together more often.
+576	今日のような飛び方なら、見える敵を、		If you fly like you did today, then just strike the enemies you can see
+577	あなたが思うように叩けばいいと思う。それではまた。		however you think best. Until next time.
+578	もうクラクソン代表の力で解決できるレベルの問題ではなくなってしまったわね。		This is no longer a problem Representative Claxon can solve.
+579	これからはきっとパーク司令の出番が増えるでしょうね。		From here on, Commander Park will be calling the shots more often.
+580	ということは、私たちも覚悟を決めておくべきだわ。		Which means we need to brace ourselves too.
+581	まあ、それだけ言いたかったの。		Well, that's all I wanted to say.
+582	それから、次のサポートもよろしく。		And count on you for backup next time too.
+583	いやいや、ニュースじゃ世界大戦でも始まったような騒ぎになってるな。		Man, the news is acting like a world war just broke out.
+584	俺たちの戦闘も中継されてたらしいし。		Apparently they were even broadcasting our dogfights.
+585	そういえば、飛行パターン変えた？		Hey, did you change your flight pattern?
+586	前よりずっといい感じで飛んでたな。		You were flying way better than before.
+587	そうそう、フィーのやつ、珍しくお前のこと褒めてたぜ。		Oh yeah - Fi actually praised you, for once.
+588	まあ、次もこの調子が続けば俺も楽できるし。じゃ。		Well, if you keep this up, it'll make my life easier too. Later.
+589	まだ帰ってないか。		Not back yet, huh.
+590	あ、お帰り。		Oh, welcome back.
+591	パーク司令から聞いたわ。ゼネラルのエースと渡り合ったらしいじゃない。		Commander Park told me. I hear you went toe-to-toe with General's ace.
+592	かなり悔しいけど、君のことを認める。		It stings to admit it, but I acknowledge your skill.
+593	フライトレポートのデータを見ました。		I looked at your flight report data.
+594	不思議なことだけど、		It's strange, but
+595	あなたの飛び方って、最近、		lately, the way you fly...
+596	少し私に似てる気がして。		...feels a little like mine.
+597	あなたはどこから来たの？		Where did you come from?
+598	おいおい、ニュース見たぜ。		Hey, hey, I saw the news.
+599	ゼネラルの堅物連中、ニューコム叩きで浮かれてるらしいな。		General's stiffs are all giddy about hammering Neucom.
+600	これだから軍隊かぶれは困るよな。		That's the problem with military wannabes.
+601	まあ、俺たちはさ、あいつらと違って戦争屋じゃないんだから、気にすることはないってこと。		Anyway, unlike them we're not warmongers, so don't let it get to you.
+602	今のままで十分UPEOじゃいい腕なんだから。		You're plenty good for UPEO just as you are.
+603	このメールはSARFのメンバーにのみ送信されている。		This e-mail has been sent only to members of SARF.
+604	注意して聞いてほしい。		Listen carefully.
+605	昨日の協定は現時点で破棄された。		Yesterday's agreement has, as of now, been broken.
+606	我々の得た情報によると、すでにゼネラルは協定の隙を突き、		According to our intel, General has already exploited a gap in the agreement
+607	ニューコムを一気に攻めるようだ。		and is about to launch an all-out attack on Neucom.
+608	クラクソン代表が心血を注いだ協定をこのように無視した暴挙は、		Such an outrage, ignoring the agreement Representative Claxon poured his heart into,
+609	UPEOとして見逃すわけにはいかない。		cannot be overlooked by UPEO.
+610	そこでSARFの出番となる。		That's where SARF comes in.
+611	今まで以上の活躍に期待する。		I expect more from you than ever.
+612	こんなことって…		Something like this...
+613	本当はあなたに言うべきじゃないのかもしれない。		Maybe I really shouldn't be telling you this.
+614	でも、聞いてほしかったから。私…		But I wanted you to hear it. I...
+615	今SARFがやっていることは、どこかおかしいと思う。		I think there's something wrong with what SARF is doing right now.
+616	私たちが維持するべき治安は、こんな表面的な戦いだけで解決なんてできない。		The peace we're supposed to keep can't be secured through surface-level fights like these.
+617	もっとずっと大きな、まだ見えては来ない…		Something much bigger, something we can't see yet...
+618	うまく説明できないんだけど、誰か別の…		I can't explain it well, but someone else...
+619	いい、忘れて。		Never mind. Forget it.
+620	今日は…		Today...
+621	私のリハビリに付き合ってくれてありがとう。あと…		Thanks for keeping me company during my rehab flight. Also...
+622	何か…		Something...
+623	あそこにあった何かが…		Something that was there...
+624	私を呼んでいた気がして。ごめん。		I felt like it was calling me. Sorry.
+625	でも、もしかしたらまた、		But I might end up
+626	あなたに相談するかもしれない。		asking you for advice again.
+627	あ、いませんか。今日は…		Oh, you're not there? Today...
+628	ありがとう。きっとまだ私、		Thank you. I think I'm still
+629	どこか調子が悪いみたい。ごめんなさい。		not quite myself. I'm sorry.
+630	それだけ伝えたくて。		That's all I wanted to say.
+631	これから話すこととお願いは、聞いた後に、		What I'm about to tell you and ask of you - after you've heard it,
+632	あなたが賛成してくれても、		whether you agree with me
+633	もしも反対したとしても、何も尋ねないで、誰にも言わないで。		or not - don't ask me anything, and don't tell anyone.
+634	黙っていてほしいんです。それが…		I just need you to keep quiet. I know it's...
+635	とても都合のいい話なのは…		...a very convenient thing to ask...
+636	自分でもわかっています。でも、		I know that myself. But
+637	それでも、他に頼める人も相談できる人もいないから。		even so, there's no one else I can rely on or talk to.
+638	聞いてください。それは…		Please, hear me out. It's...
+639	私にとって、		something that, to me,
+640	生きる意味と同じぐらい大切なもの、ナイトレーベン。		is as precious as my reason for living: Night Raven.
+641	それを探しに行きたいんです。		I want to go look for it.
+642	前回の作戦で、		It has to do with the facility
+643	私たち二人が偶然発見して、		the two of us stumbled upon in the last operation,
+644	あなたが破壊してしまった施設に関係があることです。今は…		the one you destroyed. For now...
+645	それだけしか言えません。でも、一緒に来てほしい。		...that's all I can say. But I want you to come with me.
+646	もちろん、これは無断行動で規約違反。		Of course, this is an unauthorized action and against regulations.
+647	それを知った上ででも、来てほしいんです。		I'm asking you to come anyway, knowing that.
+648	…がどうしてなのか、実は		Why that is... honestly,
+649	私自身にもわからない。ただ、私に似ている		even I don't know. I just felt that you,
+650	あなたなら分かってくれるって思えたから。ありがとう。		being so like me, would understand. Thank you.
+651	今回の件、		About what happened this time:
+652	フライトレコーダーからあなたの行動を全て消去しておきました。だから、		I erased everything you did from the flight recorder. So...
+653	忘れてください。それから、		please forget it. And also,
+654	報告書は私が提出しておきます。		I'll submit the report myself.
+655	ご苦労だった。		Good work.
+656	テロ行為の目的などに関しては、現時点では一切不明である。しかし、		At this point we know nothing about the goal of these terrorist acts. However,
+657	フェイスパーク紛争以降、両企業間に限らず、		ever since the Faith Park conflict,
+658	両企業間に限らず、不穏な出来事が多発している。		unsettling incidents have been on the rise - and not just between the two corporations.
+659	今だからこそ、		Now of all times,
+660	我らUPEOが存在する理由を世間に知らしめる、いい機会だと考えるべきだろう。		we should see this as a good opportunity to show the world why UPEO exists.
+661	今後もこの調子で頼むぞ。		Keep up the good work.
+662	あの、実はどうしても言いたいことがあって連絡しました。		Um, actually, I'm writing because there's something I really need to say.
+663	いないようなので、伝言だけでもここに残しておくことにします。		You don't seem to be there, so I'll just leave a message.
+664	で、相談というのは、私の個人的なことについてなんだけど。		What I wanted to talk about is something personal.
+665	ただ、ここで短く言葉にしてあなたに伝えるのって、		It's just that putting it into a few words for you here
+666	私のような奴には難しくて。でも、いつか伝えなければ、		is hard for someone like me. But if I don't tell you someday,
+667	きっと…		I'm sure...
+668	後悔してしまうはずだから、言いたいんです。でも、		...I'll regret it. So I want to say it. But
+669	もしかしたら誤解されてしまうかもしれない。		you might misunderstand.
+670	でも、このままの状態が続くのは嫌で。		Still, I don't want things to stay like this.
+671	あ、誰か来たみたい。		Oh, someone's coming.
+672	また連絡します。その時はきっと。		I'll contact you again. And next time, I promise.
+673	大丈夫か？		You okay?
+674	それにしたって、その場限りのテロが相手じゃ、俺たちにもどうしようもないよな。		Still, against random hit-and-run terrorism, there's not much we can do.
+675	紛争がやっと沈静化してきたと思ったら、これだもんな。		Just when the conflict finally calms down, this happens.
+676	お互い、休める時にしっかり休もうや。		Let's both get some real rest while we can.
+677	あ、あの。		Um, so...
+678	ここだけの話ってやつ、ここでしてもいいかな。		Is it okay if I tell you something just between us?
+679	私、ここのところずっと悩んでることがあってね。聞いてもらうだけでいい。		There's something that's been bothering me lately. You just have to listen.
+680	少し勝手に喋らせて。		Let me ramble for a bit.
+681	実は、私にとってたった一人の肉親と言える姉のこと。		It's about my sister - the only real family I have left.
+682	両親を失ってから、どんどん二人で会うことが少なくなっていったんだけど、		After we lost our parents, we saw each other less and less, but
+683	最近になって連絡が来て、突然私にUPEOをやめろって言い出して。		recently she got in touch and suddenly told me to quit UPEO.
+684	そうそう、		Oh, right -
+685	実は姉さん、今ニューコムにいて。		my sister is actually at Neucom now.
+686	お互いがいつ殺し合うことになるかもしれない関係でいたくないって。		She says she doesn't want us to be in a position where we might end up killing each other.
+687	確かにそれは私もそうだけど、今はまだUPEOを…		I feel the same way, but right now I still don't want to leave UPEO -
+688	というか、SARFを抜けてしまいたくもないから。で、チームのあなたに…		or rather, SARF. So I wanted to ask you, as my teammate...
+689	あ、誰か来た。		Oh, someone's here.
+690	また連絡しますから。じゃあ。		I'll get back to you. Bye.
+691	SARFに緊急出動だ。		SARF is to deploy immediately.
+692	詳しい目的に関しては、暗号化して送っておいた作戦情報に従うように。		For the specific objectives, follow the encrypted operation data I've sent.
+693	今回も些細なミスの許されない超法規的活動である。		Once again, this is an extralegal operation where not even the smallest mistake is allowed.
+694	心してほしい。以上。		Keep that in mind. That is all.
+695	今回の速やかな任務遂行には心から感謝している。そして、		I'm sincerely grateful for how swiftly you carried out this mission. And
+696	同僚の死はあくまでも悲しむべきことである。そこで私は、		the death of a colleague is truly something to be mourned. Therefore,
+697	彼女自身や残された家族のためにも、UPEO側から、		for her sake and for the family she left behind, I have already decided
+698	今後一切、彼女の行ったスパイ行為については		that UPEO will make no mention whatsoever
+699	何も言及しないことをすでに決定した。		of her acts of espionage, now or ever.
+700	彼女は優秀だった。しかし、事故で死んだ。		She was outstanding. But she died in an accident.
+701	私も君も、同僚の思い出にはそれだけで十分だ。いいな。		For you and me, that's all we need to remember about our colleague. Understood?
+702	ところで、		By the way,
+703	今後は今まで以上に君の力が必要になる機会も増えてくることだろう。		there will be more and more occasions where we need your skills.
+704	私は働きに見合った待遇を惜しまない主義だ。		I make a point of rewarding work generously.
+705	期待している。		I'm counting on you.
+706	飛び続けられるのなら、この先		If it means I can keep flying, I truly mean to
+707	どんな罪でも背負おうと思っているのは本当よ。いつか…		bear whatever sins come my way. Until someday...
+708	力尽きてしまうその時が来るまで。でも、		...the time comes when I run out of strength. But
+709	これだけは信じて。フィーのことは…		believe this one thing. About Fi...
+710	今更何を言っても無駄だよね。		It's pointless to say anything now, isn't it.
+711	今日は悪かったと思ってる。		I'm sorry about today.
+712	あんなことを言うつもりじゃなかったんだ。もしよかったら、レナにも伝えてくれ。		I didn't mean to say what I said. If you don't mind, tell Rena too.
+713	わかってるつもりだった。彼女のせいじゃないし、これは戦争だって。		I thought I understood. It's not her fault - this is war.
+714	それでも俺、フィーのこと…		Even so, I... about Fi...
+715	もういい、忘れてくれ。		Never mind. Forget it.
+716	今のUPEOは本気で治安維持をしようとしていると思うか。クラクソンなき後…		Do you think UPEO is actually trying to keep the peace now? With Claxon gone...
+717	俺たちはただパーク司令の手先となっているだけじゃないのか。そんなことさえ		Aren't we just Commander Park's pawns? Until now, I'd never
+718	今までの俺は考えたことがなかった。レナのように		even thought about that. Unlike Rena,
+719	自分が飛ぶための目的なんて持ってすらなかった。ただ…		I never even had a reason of my own to fly. It's just...
+720	少しずつ見え始めた。この戦いで討つべきもの、		I'm slowly starting to see it. What to fight against in this war,
+721	持つべきもの。		and what to hold on to.
+722	遅すぎたのかもしれない。でも…		Maybe it's too late. But...
+723	お疲れ様。		Good work out there.
+724	ニューコムのロケット見た？科学によって		Did you see Neucom's rocket? That brilliance -
+725	人を空の向こうにまで飛ばそうとする輝き。		science trying to send people beyond the sky.
+726	いつか誰かが想像した世界。私たちって…		A world someone once imagined. We're just...
+727	そこに作られただけの小さな存在だけど、その力が		small beings made to live in it, but I can believe
+728	私に翼をくれたってことだけは信じられるから。		that this power gave me my wings.
+729	今のUPEOは…		Do you think UPEO now...
+730	本気で治安維持しようとしていると思うか。このままじゃ、SARFは		...is really trying to keep the peace? At this rate, SARF
+731	パーク司令の手先となっていくだけだろう。		will just become Commander Park's pawns.
+732	俺はまだ、レナのように自分が飛ぶための目的なんて考えたいとは思わない。ただ、		I still don't want to think about a reason to fly the way Rena does. I just
+733	誰かの私欲のために死ぬのは嫌だ。		don't want to die for someone's selfish ambitions.
+734	いつもいつも、何かあると		Every time something happens,
+735	あなたに助けられて。今度も…		you're the one who saves me. This time too...
+736	あのままナノバイトに機体をやられたら、きっと		if the nanobytes had taken over my aircraft back there, I'm sure
+737	心が機械になる痛みに耐えられなかったと思う。		I couldn't have endured the pain of my heart turning into a machine.
+738	でも、子供の頃、私、機械になりたかった。		But when I was a child, I wanted to be a machine.
+739	どんな病気も…		A body that could repair any illness...
+740	死でさえ修理してしまえる、		...even death itself.
+741	そんな体になりたかった。		That's the kind of body I wanted.
+742	だけどね、私、		But you know,
+743	少しわかった。今まで		I've come to understand a little. Until now,
+744	ずっと私にとって翼が		I always thought my wings
+745	心の全てだと思っていたんだ。		were my entire heart.
+746	でも、それは違うよね。		But that's not true, is it?
+747	私が人間でいる限り、心は		As long as I'm human, my heart
+748	ちゃんとここにあるって。だからこれから私、		is right here. So from now on,
+749	少し強くなろうと思う。翼がなくても		I'm going to try to be a little stronger. Even without wings,
+750	空は飛べるってね。今日は		you can still fly. Thank you
+751	聞いてくれてありがとう。		for listening today.
+752	まず、私の言葉を信じ、		First, let me thank you from the bottom of my heart
+753	強引な誘いに応じてくれたことを心から感謝している。		for trusting my word and accepting my forceful invitation.
+754	君が見せたこれまでの活躍は…		The skill you've shown so far...
+755	堕落したUPEOの駒にしておくにはあまりに惜しい腕だ。我々は		...is far too valuable to waste as a pawn of corrupt UPEO. We are
+756	今こそ変革の時を迎えようとしている。		about to enter an age of change.
+757	胸に大いなる理想を秘めて戦うべき時である。世界は		Now is the time to fight with great ideals in our hearts. The world
+758	時に血をもって変えなくては動かないものだ。		sometimes won't move unless it's changed with blood.
+759	私を信じてほしい。さて、		I want you to trust me. Now then,
+760	今後、君は私の直属部隊に配属される。		from now on, you'll be assigned to my personal unit.
+761	君にはイーグルプラスと…ファルコンを用意してある。[?]		I've prepared an Eagle Plus and a ...Falcon for you. [?]
+762	その腕を存分に生かしてもらおう。期待している。		Put your skills to full use. I'm counting on you.
+763	また見せてくれたな。強引に上を説得し、君を配属した私も嬉しい。		You've shown us again. As the one who talked the brass into assigning you, I'm pleased.
+764	しかし、		However,
+765	まだゼネラルの中には、UPEOから来た君を快く思っていない輩もいることは確かだ。		there are certainly still people at General who aren't happy about someone from UPEO.
+766	ただ、この調子であれば、やがて誰もが君を認めざるを得ない時が来るだろう。		But at this rate, the time will come when everyone has to acknowledge you.
+767	この紛争はますます激化する。		This conflict will only intensify.
+768	我々の出番はまたすぐやってくる。それまでは翼を休めておいてくれ。では。		Our turn will come again soon. Rest your wings until then. Farewell.
+769	ご苦労だった。		Good work.
+770	まだ不慣れな環境の中であそこまでやってくれたことを、私は認めている。しかし、		I recognize how well you did in a still-unfamiliar environment. However,
+771	内部には君と、君を強引に誘った私を批判する声がくすぶっている。		there are voices inside smoldering with criticism of you, and of me for recruiting you.
+772	この状態は、君や私にとってベストな環境とは言えないだろう。		This is hardly the best situation for either of us.
+773	この声を鎮めるには、		The only way to silence them
+774	君が自らの力で認めさせるしかない。		is to win them over with your own ability.
+775	紛争はますます激化する。チャンスはある。		The conflict will only get fiercer. You'll have your chances.
+776	今後の活躍に期待している。		I look forward to your future success.
+777	よう、新入り。		Hey, rookie.
+778	確かにお前の腕は、ゼネラルでも中の下ぐらいであることは認めてやる。だがな、		Sure, I'll admit your skills are lower-middle tier even at General. But
+779	ディジョンにちょっとばかし気に入られているからって、でかい顔はするな。		don't get cocky just because Dision has taken a bit of a shine to you.
+780	お前と奴ではレベルが全く違う。俺には		You and he are on completely different levels. I
+781	奴がどういうつもりでお前を直属の部下にしたのか理解できんのだ。		can't understand what he was thinking, making you his direct subordinate.
+782	お前が来る前でも、俺と奴で十分だったんだ。		Even before you showed up, he and I were plenty.
+783	まあ、それは俺の気分だから、お前が気にすることではないがな。		Well, that's just how I feel, so it's nothing for you to worry about.
+784	お前がヘマをすれば、ディジョンが責任を被るってことを忘れるなよ。じゃあ。		Just don't forget: if you screw up, Dision takes the blame. Later.
+785	もうキースからのメールは見ただろう。		You've probably seen Keith's e-mail by now.
+786	奴のことは気にしなくていい。		Don't worry about him.
+787	奴と私は、これまでずっと二人でチームを組んできた間柄だ。		He and I have always flown together as a two-man team.
+788	まあ、いい腕を持っているし、		He's got good skills,
+789	ゼネラルでは屈指の実戦経験者ではある。		and he's one of the most combat-experienced pilots at General.
+790	ただ、その分思い込みの激しい奴で、今回の君をこちらに入れた件ではちょっとあった。		But he's also stubborn, and there was some friction over my bringing you in.
+791	気分屋のところもあるが、戦場では奴ほどの度胸があるパイロットはいない。		He can be moody, but on the battlefield, no pilot has more nerve.
+792	奴と飛ぶのは君にとっていい経験になるだろう。それでは、		Flying with him will be good experience for you. Well then,
+793	また上空で会うのを楽しみにしている。		I look forward to seeing you in the skies again.
+794	どうやらゼネラル製のCOFFINにも慣れてきたようだな。		It seems you're getting used to General's COFFIN system.
+795	我々のエアロCOFFINのフォルムは、ニューコムタイプと比較すれば前時代的だが、		Compared to Neucom's type, our Aero-COFFIN design may be outdated,
+796	その分安定した飛行ができるのが分かっただろう。ところで、		but you'll have noticed it makes for a stabler flight. Now,
+797	ここからは個人的な用件だ。		what follows is personal.
+798	実は今回の作戦で、メガフロートから脱出した高速艇の残骸から		From the wreckage of the speedboats that fled Megafloat in this operation,
+799	興味深い情報を掴んだ。それはかつて、		I obtained some intriguing information. It dates back
+800	ニューコム誕生以前に我々が様々な実験を行っていた頃のもので、いわば		to before Neucom existed, when we were conducting various experiments -
+801	失われた過去のようなものだ。		a lost past, so to speak.
+802	だが、どうやらこの遺産には、		But it seems this legacy
+803	我々の未来が隠されていると思える節がある。		may hold the key to our future.
+804	もう少し調べてみるが、		I'll look into it a bit more, but
+805	いざとなれば、私は独断での行動も考えている。		if it comes to it, I'm prepared to act on my own.
+806	その時が来たら、君にも協力してもらいたい。また連絡する。		When that time comes, I'd like your help. I'll be in touch.
+807	作戦はクリアした。		The operation was a success.
+808	どうやらキースとの連携もうまくできたようだ。		It looks like you and Keith worked well together.
+809	奴も君の実力を評価していた。		Even he praised your ability.
+810	この調子でこれからも頼む。		Keep it up.
+811	我々の戦いはまだ始まったばかりだ。		Our fight has only just begun.
+812	メガフロートの一件で、ニューコム側もかなりの軍事力を持っていることが君にも分かっただろう。		After Megafloat, you must understand that Neucom has considerable military strength too.
+813	では。		Farewell.
+814	なんだ、まだ戻ってないのか。		What, you're not back yet?
+815	お前は、戦いの基本がスピードにあることぐらいは知っているらしいな。		Seems you at least know that speed is the foundation of combat.
+816	どうやら俺は誤解していたようだ。		Looks like I misjudged you.
+817	俺は、実力のある奴を素直に認めるだけの度量はあるつもりでいる。		I like to think I'm big enough to give credit where it's due.
+818	今後もお前の実力を俺たちに見せてくれ。じゃあな、また連絡する。		Keep showing us what you've got. See you, I'll be in touch.
+819	あ、いないようだな。		Ah, looks like you're out.
+820	お前に一言言っておく。		Let me tell you one thing.
+821	あらゆる戦闘は、スピードで全てが決まる。		In any battle, speed decides everything.
+822	お前が今回のような戦い方を続けるのなら、長生きは無理だな。		If you keep fighting like you did this time, you won't live long.
+823	これからはもう少しそのことを考えて行動しろ。		Think about that a little more from now on.
+824	だいたい、俺たちがお前のサポートをすることなどありえないのだからな。		And don't count on us ever backing you up.
+825	最初に断っておく。		Let me say this up front.
+826	このメールは、我が社のデフォルトではない暗号で圧縮して送っている。というのは、		I'm sending this e-mail compressed with a non-standard cipher. The reason is that
+827	メガフロートの一件で私が手に入れた情報について、詳しい検索結果が出たのだ。		detailed results have come back on the information I acquired at Megafloat.
+828	それによると以前、		According to them, at one time,
+829	ゼネラル側は極秘のうちに…特殊兵器の存在が確認された。[?]		General secretly... the existence of a special weapon has been confirmed. [?]
+830	その兵器の存在は忌まわしい過去のようなものらしいのだが、現在の我々、いや		That weapon seems to be part of an accursed past, but for us now - no,
+831	私にとって、		for me -
+832	来るべき未来世界を築くために有益な力である可能性を感じる。		I sense it could be a valuable power for building the world to come.
+833	もちろん、この事実の発覚は、ゼネラルの上層部にとっては触れられたくない過去だ。		Of course, this is a past General's top brass would rather keep buried.
+834	しかし、		However,
+835	連中にとっての過去が我々の未来になるのなら、私は手に入れたい。そう…		if their past can become our future, then I want it. Yes...
+836	あえて私は今回、ゼネラルの公式任務とは離れた行動に出ようと思っている。		This time, I intend to deliberately act outside of General's official duties.
+837	そこで…		And so...
+838	君の腕を見込んで参加してもらいたい。		I'd like you to take part, given your skill.
+839	もちろん本社には、君に与えるステルス機の訓練飛行ということで、		Of course, I've told headquarters it's a training flight in the stealth fighter I'm assigning you,
+840	フライトプランは申請してあるので安心してくれ。では、上空で待っている。		and the flight plan has been filed, so don't worry. I'll be waiting in the sky.
+841	今回のUPEOとの接触、上司には訓練の際、		I reported our contact with UPEO to my superiors as an accident
+842	偶発的に起こった事故として報告しておいた。		that happened by chance during training.
+843	しかし、私の遂げたかった目的は完璧に達成された。それから、		But the objective I wanted to accomplish was achieved perfectly. Also,
+844	君のかつての同僚との接触、		about our encounter with your former colleague -
+845	あの件についてはいつか必ず説明する。すまないが、		I'll explain that someday, I promise. I'm sorry, but
+846	今は何も聞かないでおいてくれ。ただ、		please don't ask me anything for now. I'll just say this:
+847	私の求めている未来は、従来の組織を超えたところにある。		the future I'm seeking lies beyond the organizations as they exist.
+848	それだけは伝えておこう。		That much I'll tell you.
+849	君の協力に感謝している。では、		Thank you for your cooperation. Until
+850	次は通常の任務で。		the next regular mission.
+851	今回のUPEOとの接触、上司には訓練の際、偶発的に起こった事故として報告しておいた。		I reported our contact with UPEO to my superiors as an accident that happened by chance during training.
+852	それから、		Also,
+853	君のかつて同僚だった者との接触については、忘れてくれ。		please forget about our encounter with your former colleague.
+854	今回の件で私が手に入れたものは大きい。		What I gained this time is significant.
+855	それは我々の未来を左右し得る力だ。協力に感謝する。ではまた。		It's a power that could decide our future. Thanks for your help. Until next time.
+856	よう、相棒。またいないのか。まあいいけど。		Hey, partner. Out again? Oh well.
+857	今回はご苦労だった。		Good work this time.
+858	全く、いいコンビネーションだったな。		We made a pretty good team.
+859	これなら奴がまた無断欠勤しても安心だ。		With you around, I won't worry if he goes AWOL again.
+860	それにしても、最近のディジョンはどっかおかしいんだ。		Still, Dision's been acting kind of off lately.
+861	お前、心当たりないか。		Any idea why?
+862	まあ、奴のことだから、		Well, knowing him,
+863	どっかで女とでもイチャついてるんだろうけどな。		he's probably off flirting with some woman.
+864	おい、お前ちゃんとメール見てんのか。		Hey, are you actually reading your mail?
+865	これでいよいよニューコムの連中も本気でかかってくるだろうからな。		Neucom's going to come at us for real now.
+866	もうちょっと手際よくかませ。		Hit them a little more cleanly.
+867	まだまだ思い切りが足りない。		You're still not committing enough.
+868	機銃でも気合で当てろ。ただ、		Even with the gun, hit them through sheer willpower. Still,
+869	まあ、ディジョンがいなかったって割には上出来だった。		not bad, considering Dision wasn't there.
+870	この次はバシッと決めろよ。しかしな、		Nail it next time. But seriously,
+871	奴はどこで油売ってんだか。		where is he goofing off?
+872	今、水面下では、両者の間で現場を無視した権力抗争が続いているようだ。		Behind the scenes, a power struggle that ignores the front lines continues between the two sides.
+873	誰の目から見ても、現状での停戦など愚か者のあがきに過ぎない。		Anyone can see that a ceasefire now is nothing but a fool's struggle.
+874	そんなことにも気づかないデスクワーク組らしい努力じゃないか。しかし、		A typical effort from desk jockeys who can't even see that. However,
+875	そのような行為は、時代が変革を求めている今、		such acts, now that the times demand change,
+876	我々にとって前時代的な足枷に過ぎない。そう思わないか。		are nothing but outdated shackles for us. Don't you agree?
+877	我が部署は独自のルートで、そんな奴らの息の根を止める情報を手に入れた。		My department has obtained, through its own channels, information that can finish them off.
+878	もう少し強引な、痛みを伴う作業となるだろうが、誰かがやらねばならない。		It'll be a bit forceful and painful, but someone has to do it.
+879	それが翼を持つ者の責任だ。		That is the responsibility of those with wings.
+880	我々の使命を果たすために行こう。		Let's go fulfill our mission.
+881	後の命令に従い、飛び立ってほしい。		Take off according to the orders that follow.
+882	もう格納庫はチェックしたか。		Have you checked the hangar yet?
+883	俺たちの部署に新しいタイプの戦闘機が届いているそうだ。		Apparently our department's received new-type fighters.
+884	まあ、これまでの戦闘機でも十分だったが、		Our old ones were good enough,
+885	これからの戦いに備えて、新装備の機体を試しておくべきだな。		but we should try out the new gear for the battles ahead.
+886	いやいや、技術部の連中も本腰入れてきたようだな。		Looks like the tech guys are finally getting serious.
+887	奴らのデータ採集でも手伝ってやるとするか。		Guess I'll help them with their data collection.
+888	気分はどうだ？		How are you feeling?
+889	鈍重な大型機の撃墜は、確かに後味は悪いだろう。しかし、		Shooting down a slow, lumbering aircraft certainly leaves a bad aftertaste. But
+890	我々は必要な時に血を見るのをためらってはいけない。この刺激は		we must not hesitate to shed blood when it's necessary. This shock
+891	必ず、世界中の大衆を貪る連中にも、現実の叫びとして届くだろう。		will surely reach those who feed on the masses as a cry of reality.
+892	まだまだ我々の叫びは続く。		And our cry will go on -
+893	この世界を変えるまでだ。君には私を信じてほしい。		until this world has changed. I want you to trust me.
+894	それだけだ。		That's all.
+895	おい、気がついているか。		Hey, have you noticed?
+896	最近の命令の内容。		The orders we've been getting lately.
+897	どうやらディジョンが関わってるらしいって話なんだ。		Word is that Dision's involved somehow.
+898	なんか、雲行きが怪しいと思わないか。		Don't you think things are looking a little shady?
+899	俺も少し奴の近辺を調べてみるが、		I'll poke around him a bit,
+900	お前も気がついたことがあったら俺に教えてくれ。頼んだ。		but if you notice anything, let me know. I'm counting on you.
+901	それじゃあ、またな。		See you.
+902	前回の事件によって、我々の意思は		With the last incident, our will
+903	UPEOに限らず、ニューコムにも確かに届いたようだ。		seems to have reached not only UPEO but Neucom as well.
+904	彼らは最新の高高度攻撃機を使った戦闘に打って出た。しかも、		They've gone on the offensive with their latest high-altitude attackers. What's more,
+905	我々の持つこれまでのエアロCOFFINが、自力でその高度まで到達できないことも、すでに確認済みだ。		we've already confirmed our current Aero-COFFIN craft can't reach that altitude on their own.
+906	そこで、		So
+907	君には今回の作戦用に、特殊機体を緊急に用意した。		I've had a special aircraft rushed out for you for this operation.
+908	高高度までロケットを使って打ち上げられ、成層圏ギリギリから降下し、		It'll be rocket-launched to high altitude. Dive from the edge of the stratosphere
+909	自分たちのテクノロジーに頼り油断している彼らを、上から叩いてほしい。		and hit them from above while they're complacent, relying on their technology.
+910	私は基地を護衛、キースは下から彼らを襲撃し、挟み撃ちにするつもりだ。		I'll guard the base while Keith attacks them from below. We'll catch them in a pincer.
+911	これは確かに、かつてないタイプの作戦ではある。しかし、		Admittedly, this is an unprecedented kind of operation. But
+912	テクノロジーを売り物にするニューコムを本気で相手にする以上、		as long as we're seriously taking on Neucom, which sells technology,
+913	これからはゼネラルでの常識など通用しない場面も増えるだろう。それは		there'll be more and more situations where General's usual thinking won't work. That
+914	超えねばならない壁だ。		is a wall we must overcome.
+915	君にはその力があると信じている。		I believe you have the strength to do it.
+916	それにしても呆れた話だ。		What a ridiculous plan, though.
+917	科学バカ連中も無茶するが、こっちも相当の無茶を考えたもんだな。		Those science nerds are reckless, but our side came up with something just as crazy.
+918	俺たちはアストロノーツじゃないってことだよ。		We're not astronauts, you know.
+919	ま、下からの攻撃は俺に任せて、打ち上げ花火に乗ってくれ。		Well, leave the attack from below to me and go ride your firework.
+920	それじゃあ任せた。		I'm counting on you.
+921	いや、すまなかった。		Hey, I'm sorry.
+922	今回は完全に俺の油断だった。		This time it was completely my fault for getting careless.
+923	確かにディジョンの奴が言う通り、らしくもない失態だ。		Like Dision said, it was a blunder that wasn't like me.
+924	この借りは必ずどこかで返す。それまでお前には死んでほしくない。		I'll repay this debt somehow. Until then, don't you die on me.
+925	俺より絶対に長生きさせてやるからな。		I'm going to make sure you outlive me.
+926	それだけを覚えていてくれ。じゃあ。		Just remember that. Later.
+927	今度またこっちから連絡する。		I'll contact you again.
+928	君にはここで明確にしておきたいことがある。		There's something I want to make clear to you.
+929	確かに君の仲間を思う気持ちには感銘した。しかし、		I was certainly moved by how much you care for your comrade. But
+930	今回のような奴の失態は、キース自身で解決すべき問題だろう。君には		a blunder like this one is something Keith should have dealt with himself. You
+931	あの時、君にしかできない任務があったはずだ。		had a mission at that moment that only you could carry out.
+932	情に流されるのも良いが、[?]		It's fine to be swayed by your feelings, but [?]
+933	今の私は君に対して疑問を感じざるを得ない。		right now I can't help having doubts about you.
+934	我々は、仲間の情などというものですら捨てねばならない現状がある。		Our situation is such that we must cast aside even feelings for our comrades.
+935	それをしっかりと胸に刻んでから、次の任務についてくれ。		Engrave that on your heart before you take on your next mission.
+936	今回は本当にご苦労だった。キースの一件だが、		Truly good work this time. About Keith...
+937	あれはいい判断だった。		that was a good call.
+938	奴もあれぐらいで死ぬような腕ではないしな。それにしても、		He's not the kind of pilot to die from something like that. Still,
+939	それにしても、最近の君には驚かされる。ブラックバードにしても、よくぞ乗りこなした。		Still, you've been surprising me lately. You handled even the Blackbird masterfully.
+940	これからも私の右腕として、存分にその力を見せてくれ。期待している。		Keep showing your strength as my right hand. I'm counting on you.
+941	では。		Farewell.
+942	テロのニュース見たか。		Did you see the news about the terrorist attack?
+943	全く、呆れるほど物騒な世の中になっちまったもんだよな。		The world's gotten ridiculously dangerous.
+944	こういう事件があると、俺たちの敵はニューコムだけとは限らないって気にもなる。		Stuff like this makes me think Neucom isn't our only enemy.
+945	ところで、		By the way,
+946	珍しくディジョンの奴、俺には何の相談もなく有給休暇取ったらしいんだよ。		Dision took paid leave without even talking to me, which is unusual.
+947	この忙しいって時に、何考えてやがるのかさっぱりわからん。		At a busy time like this? I have no idea what he's thinking.
+948	奴とはもうずいぶん長いことチームで飛んできたんだが、		He and I have flown as a team for a long time now, but
+949	最近の行動や言動には、この俺にも理解できないことが多すぎる。		lately, there's too much in what he does and says that even I don't understand.
+950	何のためか知らんが、		I don't know why,
+951	こそこそと嗅ぎ回ってるようだしな。		but he's been sneaking around snooping into things.
+952	もちろん俺は奴のことを悪く言うつもりはないが、ただ、この予感は…		I don't mean to badmouth him, of course. It's just... this feeling...
+953	何か嫌な感じなんだ。		it's a bad one.
+954	それだけはお前にも知って欲しかっただけだ。		I just wanted you to know that.
+955	よう、元気か。		Hey, how're you doing?
+956	それにしても、相変わらずいい腕だな。		You've got skills, as always.
+957	これならディジョンの出番がなくなる日も近いって。		At this rate, Dision won't be needed much longer.
+958	なんか、最近お前と組んでると、		You know, lately when I fly with you,
+959	不思議なんだが、奴とチーム組んだ頃を思い出すことがある。		it's strange, but I remember when he and I first teamed up.
+960	最初はやっぱりお前の時と一緒で嫌な奴で、		At first he was a jerk, same as with you,
+961	何かっていうと喧嘩してた。		and we'd fight over every little thing.
+962	でも、俺にしてみるとそれが良かったんだ。		But for me, that was a good thing.
+963	最近は奴と喧嘩どころか、話すらもしなくなったからな。		These days we don't even fight - we barely talk.
+964	あ、すまん。なんかジジ臭い愚痴だった。忘れてくれ。		Ah, sorry. That was a cranky old-man rant. Forget it.
+965	どうした相棒、なんとか始末したな。		Way to go, partner. You managed to take care of it.
+966	この調子なら、ディジョンも隊長から逃げようか。[?]		At this rate, Dision might as well step down as leader. [?]
+967	まあ、こんな時に休暇を取る奴のことは忘れて、俺たちだけでやっていこうや。		Anyway, forget the guy who goes on vacation at a time like this. We'll handle it ourselves.
+968	たまにはそっちからも連絡してくれよ。飲みにでも行こうぜ。ああ、		Get in touch from your end sometimes. Let's go for a drink. Oh,
+969	でもその時は俺の昔話を嫌っていうほど聞かせるから、覚悟しといてくれよな。		but be ready to hear my old stories until you're sick of them.
+970	パークか？		Park?
+971	奴の欲深さと身軽さには敬服するしかないな。		I can only admire his greed and his nimbleness.
+972	奴こそ、まさに人間の業そのものだ。白々しく、		He is the very embodiment of human sin. Shamelessly,
+973	自分の地位のためなら、治安維持の名を騙り、戦争という		for the sake of his position, he invokes the name of peacekeeping
+974	人殺しですら喜んで取引の材料にする。		and gladly uses even the murder called war as a bargaining chip.
+975	人の欲とはかくも愚かなものだと思わないか。		Don't you think human greed is utterly foolish?
+976	しかし、どんな人間も、己の肉体が滅ぶまで		And yet, no human can escape
+977	この欲からは逃れられないのだからな。		this greed until their body perishes.
+978	まさにこの世は生き地獄としか言いようがない。私は		This world is nothing short of a living hell. I
+979	そんな全世界にはびこる腐りきった連中を目覚めさせてやらねばならない。		must awaken the rotten people who infest the entire world.
+980	それは		That is
+981	ゼネラルの一社員としての義務や業務を超越した、崇高なる目的である。		a noble purpose that transcends my duties as one of General's employees.
+982	君にこんなことを話すのも、		I'm telling you this because
+983	今回の作戦は通常の業務を逸脱した行動となるからだ。		this operation goes beyond our usual duties.
+984	近々ニューコムでロケットの打ち上げが計画されているという情報を掴んだ。		I've learned that Neucom is planning a rocket launch soon.
+985	その隙に空挺部隊アントリオンを送り、ニューコムのテクノロジーをごっそりいただく。		While they're occupied, we'll send in the Antlion airborne unit and take Neucom's technology wholesale.
+986	アントリオンの援軍申請に関しても、上から直に認められている。		The request for Antlion reinforcements was approved directly by the top.
+987	私は信じている。		I believe
+988	この目的には義があることを。それでは。		that this purpose is just. Farewell.
+989	準備はこれで全てが完了した。		All preparations are now complete.
+990	それも君の力があってこそのものだ。		And it's all thanks to you.
+991	これまでの活躍、心から感謝している。		I'm truly grateful for everything you've done.
+992	すでに時は近い。		The time is near.
+993	この私が秘めたる目的に関しての詳細は追って伝える。今は		I'll share the details of my hidden purpose later. For now,
+994	短い休息を取ってほしい。		take a short rest.
+995	悪いな、緊急出動だ。		Sorry, we're being scrambled.
+996	今回も俺たちだけで処理することになった。ただ、		It's just the two of us handling this one again. But
+997	まあ、今となっては二人で十分だと俺は思っている。しかし、		at this point, I think two of us is plenty. Thing is,
+998	現地は霧に閉ざされているらしい。		the area's apparently socked in by fog.
+999	互いに連絡を取りながら任務にあたろう。では、後でな。		Let's stay in contact during the mission. See you out there.
+1000	いやいや、今回はさすがにやばかったな。		Man, that one was seriously close.
+1001	それにしても、毎度のことだが、お前の腕には頭が下がる。		As usual, though, I have to hand it to you.
+1002	もうこの俺がサポートに回ってるって状態だな。		At this point I'm the one backing you up.
+1003	これからも頼むぜ、相棒。		I'm counting on you, partner.
+1004	全く、ミサイルが飛び出した時は冷や汗もんだったな。		Seriously, when that missile launched I broke out in a cold sweat.
+1005	それでも、お前が落としてくれたから助かった。		But you shot it down, and that saved us.
+1006	まだまだ先は長そうだし、またよろしくな、相棒さんよ。		Looks like there's still a long way to go. Count on you again, partner.
+1007	今、君が見ているこの録画メッセージは、ゼネラルの上司として伝えるものではない。		This recorded message you're watching does not come from me as your superior at General.
+1008	あくまでも個人的なものだ。		It's strictly personal.
+1009	これを見て、君が何を判断するのかは君次第だ。		What you decide after seeing it is up to you.
+1010	私はUPEOから君を誘ったことを、今でも誇りに思っている。		I'm still proud that I recruited you from UPEO.
+1011	君のこれまでの働きには本当に驚かされた。それは		Your work so far has truly astonished me. It's
+1012	私の予想をはるかに超えたものだった。		gone far beyond what I expected.
+1013	君は、この世界で唯一、私を消すことができる可能性を持ったパイロットだろう。		You're probably the only pilot in this world capable of eliminating me.
+1014	だからこそ、		That's precisely why
+1015	私は君が敵となる前に、このメッセージを伝えるわけだ。		I'm sending you this message before you become my enemy.
+1016	話は極めてシンプルだ。		It's very simple.
+1017	私と、私に賛同する者たちは、		I and those who share my views
+1018	あと数日後に決起し、この世界に革命による変革を示す。		will rise up in a few days and show this world change through revolution.
+1019	この決起に賛同するメンバーには、ゼネラル、ニューコム、		The members who've joined this uprising include aces chosen from General, Neucom,
+1020	UPEOから選抜されたエースが揃っている。		and UPEO.
+1021	その誰もが、次の世界を自らの手で切り開こうと志す、		Every one of them aims to carve out the next world with their own hands -
+1022	頼もしい若き力だ。君も、		a reliable, young force. You, too,
+1023	この世界を見渡してみるといい。		should take a look around this world.
+1024	巨大な富の上で大衆を貪り続けるゼネラル。		General, sitting atop vast wealth and devouring the masses.
+1025	そのおこぼれで生き残ろうと必死なUPEO。		UPEO, desperately scraping by on the leftovers.
+1026	科学という名の欲で新たな富をつかもうとするニューコム。		Neucom, grasping for new wealth through a greed called science.
+1027	奴らの握る経済力という権力を前にして、		Faced with the power of their economic might,
+1028	戦いを放棄した政治や司法といった前時代のルールども。そして、		the outdated rules - politics, law - have given up the fight. And then,
+1029	いつの時代でも、人間は欲のためにしか生きる術を学べない、		in every age, are humans merely foolish creatures
+1030	愚かな生き物でしかないのか。		who can only learn to live for the sake of greed?
+1031	どんな人間でも、		For any human,
+1032	夢が希望となり、理想が現実として叶うと、欲が生まれる。		when dreams turn into hope and ideals come true, greed is born.
+1033	その欲を目の前にしたら、夢などは、捨てられた猫のように、同情と慈悲から来る		Faced with that greed, dreams become like abandoned cats - nothing but
+1034	自己満足でしかない。しかし、		self-satisfaction born of pity and mercy. However,
+1035	この人間が全ての欲を捨てることのできる唯一の手段を…		the one means by which humans can cast away all greed...
+1036	私だけが知っている。そう、		I alone know it. Yes -
+1037	本当の私には、すでに肉体など存在していない。		the real me no longer has a body.
+1038	今、君が見ている私の姿は、		The figure you see now
+1039	かつて私自身のデータが構築された頃の記録を再現しているだけなのだ。		is merely a reproduction of records from when my own data was first built.
+1040	君もサブリメーションという言葉を知っているだろう。		You must know the word "sublimation."
+1041	人間の精神や心、魂といった、物理的な存在ではない情報だけを抽出し、		It's a technology that extracts only the non-physical information - a person's mind, heart, soul -
+1042	電子によるネットワーク上で生命として起動させる技術だ。		and boots it up as life on an electronic network.
+1043	そして、この技術によって肉体を捨てて生まれ変わった今の私には、		And now that I've shed my body and been reborn through this technology,
+1044	確かに欲がない。		I truly have no greed.
+1045	あるのは、この世界を食い潰そうとしている人類どもに、		All I have is the will to revolution - to give the same treatment
+1046	私と同じ処置を施そうという革命への意思だけである。		to the humans who are devouring this world.
+1047	だからこそ私は、		That's exactly why
+1048	私の革命によって、まだ誰もなし得なかった新世界を築く自信がある。		I'm confident my revolution will build a new world no one has ever achieved.
+1049	私を信じてほしい。そして、		I want you to trust me. And
+1050	君にも、この来るべき我々の時代に参加してほしいと、心から願っている。		I sincerely hope you'll join us in the age to come.
+1051	すでに世界は我々の手の内にある。		The world is already in our hands.
+1052	君からの喜ぶべき回答を待っている。それでは、		I await a happy answer from you. Until then -
+1053	次は「今」という名の未来で会おう。		let's meet next in the future called "now."
+1054	ナシメントの件、どっかおかしくないか。ここ最近、		That Nasimento business - doesn't something seem off? Lately,
+1055	まるで誰かが、俺たちとニューコムをどうにかして全面戦争に持って行きたがっているとしか思えない。		it's like someone's trying to push us and Neucom into all-out war, no matter what.
+1056	全く、誰が何のためにこんなことを。		Who would do this, and why?
+1057	どう考えたって、こんな偶然が何度も続くなんておかしいんじゃないか。		Any way you look at it, this many "coincidences" in a row is suspicious.
+1058	お前なら、そう思うだろう。		You'd think so too, right?
+1059	もちろん、俺たちがいくらそんなことを言っても、ただの戦闘機乗りに世界が変えられるってわけでもないだろうけどな。		Of course, no matter what we say, plain fighter pilots like us can't change the world.
+1060	ああ、そうだ。今回の任務は久しぶりにディジョンも揃っての登場だ。		Oh, right. This mission, Dision's joining us for the first time in a while.
+1061	だから、いろいろあるけど、		So, with everything going on,
+1062	まあ、楽しくやろうぜ。		let's at least have some fun with it.
+1063	くそっ、くそっ。		Damn it, damn it!
+1064	やっぱり俺の予感が当たっちまった。		My hunch was right after all.
+1065	それにしても、ディジョンの奴、		And Dision -
+1066	これからどこへ行くって言うんだ。		where the hell does he think he's going?
+1067	まさかニューコムにでも転職する気じゃねえだろうな。		Don't tell me he's planning to defect to Neucom.
+1068	チーム解散とか抜かしやがって。こっちはな、		He had the nerve to say we're breaking up the team. Well, I
+1069	とっくの昔にそう思ってたってな、相棒。		thought that a long time ago, partner.
+1070	くそっ、くそっ、何が起こってんだ？誰か教えてくれ。		Damn it! What's going on? Somebody tell me!
+1071	もやもやしてしょうがねえ。		It's driving me crazy.
+1072	君の覚悟、		Your resolve -
+1073	このアビサル・ディジョン、確かに受け止めた。		I, Abyssal Dision, have received it.
+1074	我らはウロボロス。その名は、自分の尾を噛む蛇を指し、		We are Ouroboros. The name refers to the serpent that bites its own tail,
+1075	「我が終わりこそ我が始め」の意。		meaning "In my end is my beginning."
+1076	自分で自分を生み出し、婚姻させ、滅ぼす。そして、		It begets itself, weds itself, destroys itself. And
+1077	我らはまた、不死、永遠、円環を象徴する。[?]		we also symbolize immortality, eternity, and the endless cycle. [?]
+1078	ようこそウロボロスへ。		Welcome to Ouroboros.
+1079	このアビサル・ディジョンとともに、終わりという名の始まりを目指し、		The time has come to set out with me, Abyssal Dision, toward a beginning called the end,
+1080	始まりという名の終わりへと旅立つ時が来た。		and an end called the beginning.
+1081	いいか、よく聞け。俺は絶対に認めない。		Listen, and listen good. I'll never accept it.
+1082	奴があのディジョンなわけがない。あれは、俺の知ってる…		There's no way that's Dision. The one I know was...
+1083	俺の相棒だった。		He was my partner.
+1084	ゼネラルのエースだった。		He was General's ace.
+1085	俺の親友だった。俺の、俺の…		He was my best friend. My... my...
+1086	別人だ。		That's someone else.
+1087	奴はもうどこかで死んだ。あれは奴じゃない。		He's already dead somewhere. That's not him.
+1088	だから俺は、奴の名を騙るあれを、必ずこの手で		So I'm going to wipe that thing that uses his name
+1089	この世から消す。必ず。		off the face of this world with my own hands. I swear it.
+1090	さすがだな。		Impressive.
+1091	あの戦況で俺よりも撃墜数が勝るとはな。どうやら		Outscoring me in that kind of fight. Looks like
+1092	俺も奴の一件で頭に血が上りすぎたようだしな。		I let the whole thing with him get to my head.
+1093	お前のおかげで少し冷静になれた。		Thanks to you, I've calmed down a little.
+1094	しかしなあ、		But still,
+1095	それでも奴との決着は俺が必ずつける。		I'm the one who's going to settle things with him.
+1096	それだけは覚えておいてくれ。		Remember that.
+1097	どうしたんだ、何かあったのか。		What happened? Something wrong?
+1098	途中で動きがガクッと落ちただろう。		Your flying dropped off sharply halfway through.
+1099	ちゃんと見てたんだからな。		Don't think I didn't notice.
+1100	心配させないでくれ。		Don't make me worry.
+1101	全く、お前のせいで冷静になったよ。ディジョン…		Honestly, you made me calm down. Dision...
+1102	奴の息の根は俺が必ず止めてみせる。		I'll be the one to finish him off.
+1103	それがパートナーとして俺が奴にしてやれる最後のことだからな。		It's the last thing I can do for him as his partner.
+1104	どうやら奴の空母はメガフロートに向かっているらしい。		Looks like his carrier is headed for Megafloat.
+1105	ただ、今やうちの会社も指揮系統は全く機能していない。		But our company's chain of command has completely broken down.
+1106	これからは俺の独断で奴らの空母へ向かうつもりでいる。この目でしっかり、		From here on, I'm heading for their carrier on my own authority. I'm going to see with my own eyes
+1107	奴らがこれから何をする気なのか、		what they're planning to do,
+1108	そして、ケリをつけるために。		and settle this once and for all.
+1109	お前に無理に来いとは言わない。だが、		I won't force you to come. But
+1110	いつの間にかこんなものに巻き込まれた俺たちにとってのけじめだけは、しっかりつけに行こう。		we got dragged into this somehow. Let's at least go and close it out properly.
+1111	これが最後のメールになるかもしれない。だから相棒、		This might be my last e-mail. So, partner -
+1112	俺はあっちで待ってるからな。		I'll be waiting for you out there.
+1113	久しぶりですね。覚えてる？		It's been a while. Do you remember me?
+1114	SARFで一緒だったレナです。まさか		It's Rena, from SARF. I never thought
+1115	こんな形で		I'd see you again
+1116	またあなたに会えるなんて。でもどこかで、		like this. But somewhere,
+1117	私、きっとあなたも		maybe I had a feeling
+1118	この彼の戦いに		that you'd join
+1119	参加してくれるような		his fight
+1120	気がしていたのかもしれない。ねえ、		too. Hey,
+1121	私たち二人が似てるって、あの頃		remember how I once wrote you
+1122	メールで言ったことがあったよね。あの時は、		that the two of us were alike? Back then,
+1123	なんであんなことをって		I didn't know myself
+1124	自分でもわからなかった。でも、		why I said that. But
+1125	あの気持ちはきっと、		I think that feeling
+1126	今日のことを教えてくれていたのかな。		was telling me about today.
+1127	辛い戦いになってしまったけど、お互い		It's turned into a painful fight, but let's both
+1128	彼のために		put our wings to the best use we can
+1129	自分の翼を精一杯、役に立てましょう。		for his sake.
+1130	我らがウロボロスの意志、それは		The will of Ouroboros -
+1131	この世界を繋ぐあまたのメディアを使い、		we have already proclaimed it more than enough
+1132	すでに十分すぎるほど告げることができた。残すは実践あるのみ。		through the countless media that connect this world. All that's left is action.
+1133	そう、誰のためでもない、我々自身が、各々の翼によって		Yes - not for anyone else, but by our own wings,
+1134	地上から空を見上げることしかできぬ奴らに知らしめてやろうではないか。		let us show those who can only look up at the sky from the ground.
+1135	すでにナシメントという名の前時代のルールは、私が葬っておいた。		I have already buried the outdated rule that went by the name of Nasimento.
+1136	そして次は、科学という名で新たな富を貪ろうとしている輩に制裁を。		Next, we punish those who would devour new wealth in the name of science.
+1137	君には最新鋭のエアロCOFFIN…を用意しておいた。さあ、[?]		I've prepared a cutting-edge Aero-COFFIN for you... [?] Now,
+1138	飛べ、ウロボロスのしもべたち。		fly, servants of Ouroboros!
+1139	今日はお疲れ様。新しい環境にもすぐに慣れてほしいと思う。		Good work today. I hope you'll get used to your new environment soon.
+1140	君には期待している。		I have high hopes for you.
+1141	今回の転職は、いわば巻き込まれた形での結果だけど、		This transfer happened because you got caught up in things, but
+1142	ここはゼネラルやUPEOとは根本的な考え方の違う組織だから。		this organization thinks fundamentally differently from General or UPEO.
+1143	私たちニューコムが目指している新しい世界を、自由に自分の目で確かめてほしい。		See the new world we at Neucom are aiming for with your own eyes, freely.
+1144	そして、早くニューコムの一員になってほしい。		And become one of us soon.
+1145	これから一緒に行動することが増えると思う。今日の活躍は今後の力になるはず。		We'll be working together more from now on. Today's performance will serve you well.
+1146	では。		Bye for now.
+1147	あっと、フィーです。		Oh, um, it's Fi.
+1148	もうニューコムには慣れた？		Are you used to Neucom yet?
+1149	私はずっとこっちの考え方を姉から聞かされてたから、		My sister has been telling me about their way of thinking for ages,
+1150	その反発もあったから、なかなかね。		so I kind of pushed back against it. It's hard.
+1151	まあ、あんなことがあって、戻る場所なんてなくなっちゃったんだから、やるしかないよね。		Well, after everything that happened, we've got nowhere to go back to, so we just have to do it.
+1152	初出撃ご苦労様でした。		Good work on your first sortie.
+1153	慣れない環境や、こっちのCOFFINに戸惑うこともあるだろうけど、		You might be confused by the new environment and our COFFIN system,
+1154	私たちのメンバーとなったからには、これから良い結果を期待しています。それでは。		but now that you're one of us, I'm expecting good results. Well then.
+1155	次こそ君の実力を見せてください。		Show me what you can really do next time.
+1156	いませんか。フィーです。今日、大変だったけど、		Not there? It's Fi. Today was rough, but
+1157	二人とも無事で良かったと思って。		I'm glad we both made it back okay.
+1158	ただ、なんかニューコムにはまだ慣れなくて。		I'm just still not used to Neucom.
+1159	助けてもらった私がこんなこと言うのはあれだけど、		I know I shouldn't be saying this after they saved me, but
+1160	やっぱり姉さんたちがここで何を目指してるのかって考えると…		when I think about what my sister and the others are aiming for here...
+1161	だからって、ゼネラルがいいとも思えないんだけど。		Not that I think General is any better.
+1162	この戦いを誰が望んだのかって。		Who wanted this war, anyway?
+1163	何か大きな力に、いつの間にか巻き込まれてしまったみたいで。		It feels like we got swept up in some huge force without realizing it.
+1164	いつもなんか愚痴が多くてごめん。じゃあまた。		Sorry I'm always complaining. Talk to you later.
+1165	まず、		First of all,
+1166	このメールは個人的なものです。で、そうそう、		this e-mail is a personal one. And, oh right -
+1167	シャトルの連中も感謝してた。		the shuttle crew were grateful too.
+1168	宇宙での実験結果も無駄にならなかったし。		Their experiment results from space didn't go to waste.
+1169	私も、君がニューコムに来てくれたことを感謝してる。		I'm grateful you came to Neucom, too.
+1170	その腕があれば、きっとどんな新しいRナンバーともシンクロできるはず。		With your skills, I'm sure you can sync with any new R-number aircraft.
+1171	まるで翼の先でも風を感じてるみたいだって思った。それだけです。じゃ。		It was like you could feel the wind at your wingtips. That's all. Bye.
+1172	今日、あれからシャトルの人たちと会いました。		After that, I met the shuttle crew today.
+1173	宇宙から空に降りてくる時の感じって、肉体で知る重力の再発見だって言ってました。		They said coming down from space into the sky is like rediscovering gravity with your body.
+1174	私たちは空より上には上がれないんだってこと、		That we can't go any higher than the sky -
+1175	彼らと会って感じました。		that's what I felt after meeting them.
+1176	こういう人たちとの出会いがあると、ニューコムの新しさにも慣れることができそう。		Meeting people like that, I think I could get used to how new everything is at Neucom.
+1177	君はどうですか。もう慣れましたか。フィーでした。		How about you? Used to it yet? This was Fi.
+1178	まだ帰ってませんか。シャトルの件、		Not back yet? About the shuttle -
+1179	なんとか彼らが降りられてよかった。		I'm glad they managed to land.
+1180	これでニューコムが続けてきた宇宙での実験は無駄にならなかったし。		Now Neucom's ongoing experiments in space won't have been for nothing.
+1181	ただ、ゼネラルの始末にちょっともたついたのは残念。		It's a shame you fumbled a bit dealing with General, though.
+1182	今日のフライトデータを私なりに考えて、今度伝えます。		I'll analyze today's flight data myself and get back to you.
+1183	次の出撃時に参考にして。		Use it as a reference on your next sortie.
+1184	どうした、またいないのか。それとも居留守か？		What's this, out again? Or are you pretending not to be home?
+1185	まあいい。それにしてもだ。		Fine. Even so,
+1186	もしかしたら私の見当違いなのか。		maybe I misjudged you.
+1187	この質問にお前が答える必要はないぞ。ただな、		You don't need to answer that question. Just know this:
+1188	もし再び私が必要になったのならば、		if you ever need me again,
+1189	その時考えることにしよう。ではごきげんよう。		I'll think about it then. Good day.
+1190	ニュース見た？もう誰にも止められないところまで来てる気がする。		Did you see the news? I feel like it's gone past the point where anyone can stop it.
+1191	結局、どっちも自分たち以外を認めたくないってことしかわからないし。		All I can tell is that neither side wants to accept anyone but themselves.
+1192	UPEOもクラクソン代表がいなくなって、		And with Representative Claxon gone, UPEO
+1193	ただのゼネラル関連企業って感じで。		feels like just another General affiliate.
+1194	今、国っていうものや政治っていうものが力をなくして、経済がゼネラルを巨大な力にして、		Nations and politics have lost their power, the economy turned General into a giant,
+1195	今度は経済を科学が否定しようとして。		and now science is trying to reject the economy.
+1196	いつになっても戦いはなくならない。		The fighting never ends.
+1197	SARFにいた時には、自分が戦う目的は戦いをやめさせるためにあったけど、		When I was in SARF, I fought so that the fighting would stop,
+1198	ニューコムの科学が、ここの科学者たちが言うような素晴らしい未来を作るとも私には思えない。		but I don't believe Neucom's science will create the wonderful future the scientists here talk about.
+1199	それでも自分がここにいるのは、姉さんや君と飛びたいってことしかなくなってるのに気がついたんだ。		I realized the only reason I'm still here is that I want to fly with my sister and with you.
+1200	え、またいないみたいなので、メールで残します。実は…		Huh, looks like you're out again, so I'll leave this in an e-mail. Actually...
+1201	相談したいことがあって。と言っても、いつものことなんだけど。		I need some advice. Not that that's anything new.
+1202	シンシア姉さんのことで。		It's about my sister Cynthia.
+1203	実は、サブリメーションの被験者リストに彼女の名前を偶然見つけたんだけど。		I happened to find her name on the list of sublimation test subjects.
+1204	科学やコンピューターの世界に対して夢を持つのは別に悪いことじゃないし、		There's nothing wrong with dreaming about science or the world of computers,
+1205	だからニューコムを彼女が選んだのも知ってる。だけど、		and I know that's why she chose Neucom. But
+1206	まだ実験段階の技術を、なんでわざわざ姉さんが受ける必要があるの。どうしたらいい？		why does she have to undergo a technology that's still experimental? What should I do?
+1207	もしかしたら、もうフィーから何か言ってきたかもしれないけど、		Fi may have already said something to you, but
+1208	彼女の相談に乗ってあげてほしい。		please hear her out.
+1209	もう私から彼女にしてあげられることって少ないから。		There's not much left that I can do for her myself.
+1210	なんか、姉妹喧嘩に巻き込んじゃったみたいになっててごめん。		Sorry for dragging you into what's turned into a sibling fight.
+1211	ただ、正直な話、		But honestly,
+1212	途中からこっちに来たから、		since she joined us partway through,
+1213	相談できるような人は君ぐらいしかいないと思うし。		I think you're the only one she can talk to.
+1214	さっきまた喧嘩しちゃった。なんかダメ。		We just had another fight. I can't help it.
+1215	どうしても、姉さんが言葉にする、科学の力でこの世界を変えるみたいな話って、		No matter what, I can't believe all her talk
+1216	信じられないし。		about changing the world with the power of science.
+1217	それでも自分がここにいるのは姉さんが心配だからだって言ったら、すごく怒られて。		And when I told her I'm only here because I'm worried about her, she got really angry.
+1218	自分のしたいことをしろって。でも、		She said I should do what I want. But
+1219	ずっと自由に育ってきた姉さんの後ろ姿を見てきた私にはね…		for me, after always watching my sister grow up so freely...
+1220	君は何のために戦っているの？		What are you fighting for?
+1221	これは個人的なメールです。		This is a personal e-mail.
+1222	閉じたら消去されるようになってますので。		It's set to delete itself when you close it.
+1223	実は私、ニューコムが行う人格のコピー実験に		Actually, I signed up to take part as a test subject
+1224	被験者として参加しようと思って登録したんだけど、		in Neucom's personality-copying experiment,
+1225	会社から止められちゃってて。		but the company stopped me.
+1226	それは立場的な問題とか、人間関係的な部分でよく考えろ、		"Think hard about your position and your relationships,"
+1227	なんて上司に言われたんだけど、		is what my boss told me, but
+1228	私にはその発想がすでにゼネラル的じゃないかって。		to me, that way of thinking is already General's way.
+1229	立場とか人間関係なんてことを超えて分かり合うために、人間のサブリメーションがあるはずなのに。		Human sublimation is supposed to exist so we can understand each other beyond positions and relationships.
+1230	そういう意味では、ニューコムもまだまだなのかって、それがショックだったけど。		In that sense, Neucom still has a long way to go, and that came as a shock.
+1231	でも、私は諦めてないから。自分でチャンスを作る。そんな計画にも		But I haven't given up. I'll make my own chance. I've even been
+1232	誘われてるし。		invited to join a plan like that.
+1233	その時が来たら、ちゃんと君にも話す。もしも、		When the time comes, I'll tell you properly. And if
+1234	君が望むなら、		you want to,
+1235	私と一緒にチャンスを手にしてほしいとも思ってる。ただ…		I'd like you to seize that chance with me. But...
+1236	その時に、フィーのことだけは心配だから、		When that happens, the one thing I'm worried about is Fi,
+1237	最初に君に話しておこうと思って。		so I wanted to tell you first.
+1238	すごく個人的なお願いで申し訳ないけど、頼みます。では。		I'm sorry it's such a personal request, but please. Bye.
+1239	ああ、そうそう、この話、まだフィーには言わないで。		Oh, right - don't tell Fi about this yet.
+1240	今日…		Today...
+1241	報告書で、シンシアは撃墜されたことにしました。だから、あなたも		in my report, I wrote that Cynthia was shot down. So please,
+1242	彼女は死んだことにしてください。お願いします。これが、		you too, treat her as dead. I'm begging you. This is
+1243	馬鹿な姉を持った妹にとって		the last thing I can do
+1244	できる最後のことなんです。でも、私が今度会ったら		as the sister of a foolish sister. But the next time I see her,
+1245	今度会ったら撃ち落としますから。それだけです。お願い。		But the next time I see her, I'll shoot her down myself. That's all. Please.
+1246	ニューコムの事故、ニュースで見た？あれ…		Did you see the news about the Neucom accident? That was...
+1247	あれ、絶対陰謀だと思う。[?]		That was a conspiracy, I'm sure of it. [?]
+1248	だから言ったのに。誘ったのに。		I told her. I invited her.
+1249	ウロボロスに、ずっとずっと言ってたのに、いつも意地張って。		I kept telling her, over and over, about Ouroboros, but she was always so stubborn.
+1250	バカな、バカなことばっかり。		Stupid. Always so stupid.
+1251	肉体に固執するから、死んだら何も残らなくなっちゃうのに。		She clings to her body, so when she dies, nothing will be left.
+1252	私と一緒にここでサブリメーションしようって言った。		I told her to undergo sublimation here with me.
+1253	私の言うことを聞いてれば、こんなことにはならなかった。		If she'd listened to me, this never would have happened.
+1254	ニューコムの奴ら…		Those Neucom people...
+1255	結局ゼネラルと変わらない。		In the end, they're no different from General.
+1256	やはり革命はしなければいけない。		We have to have the revolution after all.
+1257	この世界はダメになる。ねえ、		Otherwise this world is finished. Hey,
+1258	君と私の二人で、ディジョンの革命を完成させて、肉体を捨てて、		let's complete Dision's revolution together, you and me, cast off our bodies,
+1259	エレクトロスフィアの海で、人の新しいあり方を手に入れましょう。		and find a new way of being human in the sea of the Electrosphere.
+1260	久しぶりだな。		It's been a while.
+1261	君がUPEOにいた頃に一度誘ったことを覚えているだろう。よく来てくれた。		You'll remember I once invited you, back when you were at UPEO. I'm glad you've come.
+1262	実は、あの頃からこの革命は計画されていた。その時から		In truth, this revolution was being planned even then. From that moment,
+1263	君はもう私の手の中にいたというわけだ。君も分かっただろう。		you were already in my hands. You understand now, surely.
+1264	UPEOもニューコムも、所詮は同じ穴の狢だったということなのだよ。		UPEO and Neucom are birds of a feather after all.
+1265	治安維持だの科学振興だのと、いろいろと御託だけは並べるが、[?]		They spout all kinds of fine words - "keeping the peace," "advancing science" - [?]
+1266	実行力のない臆病な連中だからな。		but they're cowards who can't act.
+1267	私は違う。		I am different.
+1268	私には恐れるものなど何もない。		I fear nothing.
+1269	世界はすでに私を認めたようなものだ。さあ、		The world has all but acknowledged me already. Now,
+1270	世間を見返してやろう。		let's show them all.
+1271	今まで私を馬鹿にしてきた奴らを、血祭りにあげてやろうじゃないか。		Let's make an example of everyone who's ever looked down on me.
+1272	肉体に固執した人類など、滅びてしまえ。		Let humanity, clinging to its flesh, perish.
+1273	ごめん。もう、		I'm sorry. I...
+1274	私、どこにも行くとこなくなっちゃった。		I have nowhere left to go.
+1275	ここは私の思っていた場所だと信じてたのに。		I believed this was the place I'd been looking for.
+1276	いろいろなくしちゃった。		I've lost so much.
+1277	なんだか、バカなのはフィーじゃなくて私だったみたい。それでも、		It seems the fool wasn't Fi, it was me. Even so,
+1278	私は私。		I'm still me.
+1279	自分自身とフィーのため、		For my own sake and for Fi's,
+1280	この戦いにケリをつけるつもりで。それから、		I mean to bring this fight to an end. And then...
+1281	君のことも必ず。だから、		you, too, I promise. So
+1282	私の最後のわがままを許して。		please forgive my last selfish wish.
+1283	ここから消える。そして、何がこの戦いの真実だったのか、		I'm disappearing from here. And until I've seen with my own eyes
+1284	それだけは自分の目で見るまで戦う。そのつもり。		what the truth of this war was, I'll keep fighting. That's my plan.
+1285	だから、私を信じて。お願いだから。		So trust me. Please.
+1286	それじゃ。		Goodbye.
+1287	今のニュース…		That news just now...
+1288	ウロボロスって、姉さんの言ってたやつなの。		Ouroboros - that's what my sister was talking about.
+1289	まさか本当に		I can't believe they'd actually
+1290	こんなこと始めるなんて。		start something like this.
+1291	確かに私も、ニューコムだけじゃなくて、ゼネラルもUPEOも信じられないけど、		Sure, I don't trust Neucom either, or General, or UPEO,
+1292	だからってこんなテロもどきの戦いで		but does she really think a terrorist war like this
+1293	この世界が、歴史が本気で変わるとでも思ってるの。バカみたい。		is actually going to change the world, change history? It's ridiculous.
+1294	私、姉さんと一緒にいたかったから		I stayed here
+1295	ここに残ってたのに。		because I wanted to be with my sister.
+1296	私、必ず彼女を連れ戻すつもり。あなたにも助けてほしい。		I'm going to bring her back, no matter what. I want you to help me.
+1297	きっとわかってくれるって、今でも信じてる。		I still believe she'll understand.
+1298	こんなに朝早くからごめん。でも、		Sorry for contacting you so early. But
+1299	ニュースを見続けてたから全然眠れなくて。		I kept watching the news and couldn't sleep at all.
+1300	サブリメーションの希望者のリストに姉さんの名前		Ever since I found my sister's name
+1301	見つけちゃった時から、何がいけなかったんだろうってずっと考えてる。		on the list of sublimation volunteers, I keep wondering what went wrong.
+1302	もう止められないのかな。でも、姉さんにもう一度会ってちゃんと伝えたい。		Maybe it can't be stopped anymore. But I want to see her once more and tell her properly
+1303	自分の気持ち。もう止められなくてもいい。ただ、もう一度…		how I feel. It's okay if I can't stop her. I just want, one more time...
+1304	ねえ、元気？私たち、		Hey, how are you? We...
+1305	シンシア殺しちゃった。あんまりバカだから、しょうがないでしょう。ね。		We killed Cynthia. She was such an idiot, there was nothing else we could do. Right?
+1306	私が悪いんじゃないでしょ。ね、そうだって答えて。もう…		It's not my fault, is it? Tell me it isn't. I...
+1307	これからどうしたらいいんだろう。でも、		What am I supposed to do now? But
+1308	一つだけはっきりしてることがある。私、あの男、		one thing is clear. I'm going to take down that man -
+1309	ウロボロスのディジョンを倒す。		Ouroboros's Dision.
+1310	姉さんの夢を弄んで騙したあいつ。それだけは分かってる。		The one who toyed with my sister's dreams and deceived her. That much I know.
+1311	やっとまた会えたな。どうだ？		We finally meet again. Well?
+1312	もう気がついているのかもしれないが、		You may have realized it already, but
+1313	お前は私によって作られたプログラムだったのだ。そしてこれまで		you were a program I created. And everything
+1314	お前が見てきた全ての出来事、この私が		you've witnessed so far - every possibility
+1315	お前をAIとしてプログラムした全ての可能性。それが		I programmed into you as an AI -
+1316	私に答えを教えてくれた。		gave me my answer.
+1317	ここまでたどり着いたお前は、		Having made it this far, you
+1318	多くのパターンによって変化し続ける全ての世界で、		should have been able to completely eliminate that man
+1319	あの男を完璧に抹殺することができたはずだ。		in every world, as it kept changing through countless patterns.
+1320	私からヨーコを奪ったあの男。		The man who took Yoko from me.
+1321	デッドコピーとして自分だけはぬけぬけと生き残ったあの男、ディジョン。		The man who brazenly survived alone as a dead copy - Dision.
+1322	奴の思考を複製したプログラムの全てを、[?]		Every program that copied his thoughts, [?]
+1323	完全に消去してやった。		I have erased completely.
+1324	可能性はすべて見せてもらった。それでは、		You've shown me every possibility. And so,
+1325	これから真実の世界へお前を放つことにしよう。さあ、		I will now release you into the true world. Go -
+1326	今までの出来事、記憶を全て忘れ、その目で		forget everything that has happened, every memory, and see with your own eyes
+1327	この世界の現実をしっかりと知るがいい。この世界が		the reality of this world. Learn
+1328	誰が何のために作ったものなのか。		who made this world, and for what purpose.
+1329	業務連絡を口頭で伝えます。		I'll relay an official notice verbally.
+1330	正式な署名は追って伝送されます。		The formal signature will be transmitted later.
+1331	UPEO所属の搭乗員は、本日付けで無期限の待機命令。		As of today, all UPEO flight crew are on indefinite standby.
+1332	まあ、簡単に言えば、かなり雲行きが怪しくなってきたってこと。じゃあ。		Put simply, things are getting pretty ominous. See you.
+1333	あ、いた。伝えておくことがあります。		Oh, you're there. I have something to tell you.
+1334	今日付けで、UPEOの治安維持活動についての指揮全権がパーク司令に一任されました。		As of today, full command of UPEO's peacekeeping activities has been handed to Commander Park.
+1335	これからはUPEO特別航空部隊SARFのメンバーとして、		From now on, as members of SARF, UPEO's special air unit,
+1336	常にレナと共同で行動することになります。		we'll always be operating together with Rena.
+1337	まあ、彼女のようなUPEOのスターと一緒なら中継も多くなるし、下手な失敗はできないってこと。		With a UPEO star like her, we'll be on the broadcasts a lot, so we can't afford any sloppy mistakes.
+1338	聞いたか。		Did you hear?
+1339	今さっき、フランカーの…彼女のエンジンシステムがぶっ壊れたらしい。しかも、		Apparently the engine system on her Flanker just got wrecked. And
+1340	それが整備不良のチェックやってた時のミスでだ。		it happened because of a mistake during a maintenance check.
+1341	お前も整備には気を使った方がいい。全く、		You'd better keep an eye on your maintenance too. Honestly,
+1342	いくら最近出撃が増えたからって、そりゃない話だろう。		I know we've been sortieing a lot lately, but that's just unacceptable.
+1343	こんなことだから、UPEOは張り子の虎だとか軍隊ごっことか言われるんだよ。		This is why people call UPEO a paper tiger and a pretend army.
+1344	この状態じゃ、レナの奴、当分出撃できないことになるだろうな。こんな時に。		At this rate, Rena won't be flying for a while. At a time like this, too.
+1345	あなたの判断は正しかったと思う。彼は危険だわ。		I think you made the right call. He's dangerous.
+1346	それに、こんな紛争、長く続くはずがないし。		Besides, a conflict like this can't last long.
+1347	そのためにUPEOがあるんだもの。		That's what UPEO is for.
+1348	SARFのエース。		Hey, SARF ace.
+1349	どうやら俺たち、停戦のタイミングで救われたってことだ。		Looks like the ceasefire timing saved us.
+1350	これで当分UPEOの出番もないといいけどな。		I hope UPEO won't be needed for a while now.
+1351	追い込んでごめん、出撃命令です。いよいよニューコムの連中、本気で歴史を変える気みたいね。		Sorry to rush you - we have sortie orders. Looks like Neucom is finally serious about changing history.
+1352	タイミング悪いけど、UPEOの大スターは欠席。私たちだけでなんとかしましょう。じゃあ、あとで上で。		Bad timing, but UPEO's big star is out. We'll have to manage on our own. See you up there.
+1353	全く、らしいやり口じゃないか。		Typical move, isn't it.
+1354	もともとUPEOはゼネラルの下請けみたいな仕事ばかりしてたくせに、		UPEO's always done nothing but General's dirty work,
+1355	そのくせ、ニューコムにもいい顔をしておきたいんだってことだろうなあ。		and yet it wants to stay on Neucom's good side too.
+1356	本当の戦争屋はどこにいるのかってことを、俺たちもっと考えた方がいいのかな。		Maybe we should think harder about who the real warmongers are.
+1357	ニューコムの次はゼネラル。		After Neucom comes General.
+1358	誰が私たちにとって本当の敵。		Who's our real enemy?
+1359	そうやってどっちも自分が可愛いから、こっそりいろいろやるのに。		Both of them only care about themselves, so they scheme behind the scenes -
+1360	外側の平和を守ってる私たちみたいな組織が必要だってこと。		and that's why an organization like ours, guarding the outward peace, is needed.
+1361	そうそう、世間が言うようにUPEOは張りぼての虎なんだろう。		Sure, maybe UPEO really is the paper tiger everyone says it is.
+1362	理想だけの治安維持なんて誰が欲しいと思う？さあね。本当、考えても無駄ね。		Who wants peacekeeping that's nothing but ideals? Who knows. It's pointless to think about.
+1363	命令を伝えます。		Here are our orders.
+1364	不審な航路で索敵中のゼネラル偵察機を捕捉、追跡します。		We'll catch and tail a General recon plane searching along a suspicious route.
+1365	今回は少数での確認任務のため、		This is a small-scale confirmation mission,
+1366	私とあなただけでとのことです。あ、これは…		so it'll be just you and me. Oh, and this is...
+1367	久しぶりに飛ぶ		since it's my first flight in a while,
+1368	私のリハビリってことみたいです。なので、		it seems it's meant as my rehab. So,
+1369	よろしくお願いします。		I'm counting on you.
+1370	よう、いたんだ。フランカーはどう？ニュース見たろ。		Hey, you're there. How's the Flanker? You saw the news, right?
+1371	あれ、事故だってな。それで、		They're calling it an accident. So
+1372	あれから俺、考えたんだ。あの時		I've been thinking since then. About that time -
+1373	何が行われたのか、どうして俺とお前だけであの任務についたのか。		what really happened, why only you and I were on that mission,
+1374	なぜレナはあんな後になってついたのか、誰がいて、		why Rena only showed up so late, who was there,
+1375	誰がいなかったのか、誰にとって		who wasn't, and who
+1376	あれは必要だったのか。		needed it to happen.
+1377	俺たち、利用されたんだ。クラクソン代表をやるため。パーク司令は…		We were used - to take out Representative Claxon. Commander Park...
+1378	両企業で拡大し続ける紛争のせいで、		Because of the ever-growing conflict between the two corporations,
+1379	ユージアっていうもの自体が危ないらしいって、ニュースで言ってた。パークの奴…		the news says USEA itself might be in danger. Park...
+1380	UPEOどころか国が消えたらどうする気なんだろうな。それでも俺は		What does he plan to do if not just UPEO but the whole country disappears? Even so,
+1381	最後まで見届けるつもりだ。そして、		I mean to see it through to the end. And
+1382	一体誰が何のためにこんなことを始めたのか知る。		find out who started all this, and why.
+1383	それが自分にとって、		I think that's what SARF means
+1384	現時点でSARFの持つ意味だと思う。		to me right now.
+1385	最近の命令って、		The orders we've been getting lately -
+1386	治安の維持としては変じゃない。		don't they seem strange for peacekeeping?
+1387	こんな状況でそれって絶対おかしい。近いうちに		In a situation like this, it's definitely off. Soon,
+1388	必ず何かあるはず。あの男、パーク司令には		something's going to happen. That man - Commander Park -
+1389	気をつけた方がいい。		you should watch out for him.
+1390	あの作戦は罠だったんだ。パークの奴、俺たちに世界大戦を起こさせやがった。		That operation was a trap. Park used us to start a world war.
+1391	確かなの？		Are you sure?
+1392	ニューコムとゼネラルを戦わせるだけ戦わせて、どうする気。		What's he going to do after making Neucom and General fight it out?
+1393	もちろん、ユージア全土、いや、世界をパークが統治するつもりだろう。		Obviously, Park intends to rule all of USEA - no, the whole world.
+1394	さて、		Now then.
+1395	君たち精鋭が心血を注いできた活躍には感謝している。		I'm grateful for everything you elite pilots have poured your hearts into.
+1396	今までの我々は、		Until now, we've
+1397	平和などという曖昧で見えない心の報酬を求めていたため、		sought an invisible, ambiguous reward of the heart called "peace,"
+1398	無益な血を流した者も多く、苦しい時もあったはずだ。しかし、		and many of us shed blood for nothing, and times were hard. But
+1399	今日、そんな時代はあっけなく幕を閉じた。		today, that era came to an abrupt end.
+1400	そして、ここからは		And from here,
+1401	私から個人的に、SARF所属のエース諸君に言葉を贈ろう。		I have a personal message for the aces of SARF.
+1402	今こそ立ち上がり、我々の革命に参加したまえ。		Now is the time to rise up and join our revolution.
+1403	本日をもってSARFは解散。		As of today, SARF is disbanded.
+1404	ウロボロスの革命家であり、指導者アビサル・ディジョンの指揮下で…		Under the command of Abyssal Dision, revolutionary and leader of Ouroboros...
+1405	嘘、あの男が…		No way. That man...
+1406	クーデターの指導者ですって。嘘でしょ。		He's the leader of the coup? You've got to be kidding.
+1407	この戦い、全ての元凶が…ディジョン…		The cause of this whole war... Dision...
+1408	みんなごめん、私…		I'm sorry, everyone. I...
+1409	この目で確かめてくる。		I'm going to see for myself.
+1410	急に割り込んで済まなかった。		Sorry to cut in like this.
+1411	ちょっと緊急で確認したいことがあってな。		There's something urgent I need to check.
+1412	お前ならもしかしたらディジョンの行方を知ってるんじゃないかと思ったんだ。実はな、		I thought you might know where Dision is. See,
+1413	今日の午後から、奴が正規のフライトプランを出さずに飛んでるらしいんだ。		since this afternoon, he's apparently been flying without filing a flight plan.
+1414	それはまあいいんだが、		That's one thing, but
+1415	たった今、新しい任務が俺たちに通達されて…ああ、もう時間か。		we just got new orders and - ah, is it time already?
+1416	仕方がない。今回は俺とお前だけで任務を遂行する。		Can't be helped. It'll be just you and me this time.
+1417	作戦の詳細は空に上がるまでにチェックしておけ。では、頼んだ。		Check the mission details before you take off. I'm counting on you.
+1418	あ、いたいた。ちゃんとニューコムに転職できたみたいね。		Oh, there you are. Looks like your transfer to Neucom went through.
+1419	それで、こっちでも私たち、また同じチームに決まったから、よろしく。まあ、		And it's been decided we'll be on the same team again here, so - nice to work with you. Well,
+1420	とりあえずそれだけ。		that's all for now.
+1421	わかってる、ちゃんと言いますから。えっと…		I know, I know, I'll say it properly. Um...
+1422	まあ、さっき議員から聞いたんだけど…		Well, I just heard from the councilor...
+1423	ありがとう。心から感謝するわ。あなたの決断が議員とフィーの命を救ってくれた。		Thank you. I'm truly grateful. Your decision saved the councilor's life, and Fi's.
+1424	その決断と行動力に、これからも期待してる。		I'm counting on that decisiveness and drive from now on too.
+1425	あ、そうそう、私はシンシア。		Oh, right - I'm Cynthia.
+1426	NEUチーフコンサルティングパイロット、つまりあなたの上司です。		NEU Chief Consulting Pilot. In other words, your boss.
+1427	はじめまして、よろしく。		Nice to meet you.
+1428	もう、姉さん、代わってよね。—それから、フィーはね、		Come on, sis, give it back. - And Fi is...
+1429	私にとってたった一人の妹でもあるの。		...my one and only little sister.
+1430	だから、個人的にもあなたにはすごく感謝してる。		So I'm personally very grateful to you too.
+1431	それじゃあ、次は任務でね。		Well, see you on the next mission.
+1432	ちょっと、なんで切るの？		Hey, why'd you hang up?
+1433	割り込みで失礼。出動要請です。詳しくはブリーフィングで。		Sorry to interrupt. We've got a sortie request. Details at the briefing.
+1434	新しいRナンバーも配備してあります。		New R-number aircraft have been deployed too.
+1435	自分に合ったCOFFINを見つけるためにも、いろいろと試して。では、上で会いましょう。		Try out a few to find the COFFIN that suits you. See you up there.
+1436	私だ。サイモンだ。		It's me. Simon.
+1437	お前、ちゃんとそこにいるのか。まあいい。		Are you actually there? Well, never mind.
+1438	いやいや、なあ、それにしてもだ。		Well, well. I must say,
+1439	お前の今までの働きには、		your work up to now
+1440	正直感心してるぞ。		has honestly impressed me.
+1441	大体からしてだな、		To begin with,
+1442	UPEOから移籍した後も、		even after you transferred from UPEO -
+1443	お前が何者なのかわからなかったぞ。		could figure out what you really are.
+1444	なんと言っても、この私自身が気がつかなかったぐらいなんだからな。しかし、		After all, even I didn't notice. But
+1445	それでいい。それでいいんだ。		that's fine. That's just fine.
+1446	お前はそのままでいいのだ。お前は、		You can stay as you are. You
+1447	誰にも気づかれず、		should go unnoticed by anyone,
+1448	何も知らずにいればいい。		knowing nothing.
+1449	そのためにお前は…		That's why you...
+1450	新しい時代の新しい科学、		A new science for a new era -
+1451	特にエレクトロスフィアによる世界で目覚ましい成果を上げた		it's well known that a group of General Resource researchers
+1452	ゼネラルリソースの研究者グループが、ニューコムの母体となったのはよく知られていることです。		who achieved remarkable results, especially in the world of the Electrosphere, became the core of Neucom.
+1453	そして、彼らが宇宙開発への着手を発表した2032年から、		And since 2032, when they announced their move into space development,
+1454	事実上、ゼネラルリソースとの緊張状態が続いているのです。		tensions with General Resource have effectively continued.
+1455	すでにエレクトロニクス、バイオテクノロジー、ナノテクノロジー、		It's even rumored that in electronics, biotechnology, nanotechnology -
+1456	あらゆる科学分野でも、ニューコムの科学者たちはゼネラルリソースのそれを超えているとも噂され、		in every field of science - Neucom's scientists have surpassed General Resource's,
+1457	長年にわたって、その経済力で巨大な権力を誇示してきたゼネラルの時代が…		and the era in which General flaunted vast power through its economic might...
+1458	はい、お休みの日ですか？		Oh, my days off?
+1459	公園で散歩はできないんで、		I can't go for walks in the park, so
+1460	本を読んだり、映画を見たり。普通ですよ、全然。		I read books, watch movies. Perfectly ordinary.
+1461	こうしてパイロットになっていることが		Just being a pilot like this
+1462	もう夢みたいな話ですから。ただ、最近		is like a dream come true for me. It's just that lately
+1463	思うのは、		I've been thinking...
+1464	体なんて人間にとって、		if, for people, the body
+1465	心の入れ物でしかないのなら、		is nothing more than a container for the heart,
+1466	私には意味のないものだなって。		then it's meaningless to me.
+1467	いつも心で飛んでるんです。		I always fly with my heart.
+1468	体には翼がないけど、		My body has no wings,
+1469	心の翼が私に空をくれたから。このまま		but the wings of my heart gave me the sky. So I wish
+1470	心ごと翼になってしまいたい。		my whole heart could just become wings.
+1471	ただ今入りましたニュースをお伝えします。		We bring you some breaking news.
+1472	フェイスパーク地方において、かねてから緊張状態が続いていたゼネラルリソースとニューコムが、		General Resource and Neucom, long at odds in the Faith Park region,
+1473	交戦状態に突入した模様です。		appear to have entered a state of war.
+1474	ニューコムからの公式発表によりますと、		According to an official statement from Neucom,
+1475	この攻撃はあくまでもゼネラルリソース側が行った違反行為への報復であるとのことです。		the attack is purely retaliation for violations committed by General Resource.
+1476	この事態を受け、UPEOのクラクソン代表は先ほど緊急会見を開き、		In response, UPEO's Representative Claxon held an emergency press conference a short while ago
+1477	治安維持部隊の現地への緊急派遣を…		and announced the emergency dispatch of peacekeeping forces to the area...
+1478	ニューコムとUPEO間の対話に対して、ゼネラルリソース側からの反発が		Many fear that General Resource's backlash against the dialogue between Neucom and UPEO
+1479	混乱の火種となることを危惧する声も多いようですが。		could spark further turmoil.
+1480	あ、はい。UPEOのクラクソン代表のような指導者は、		Ah, yes. A leader like UPEO's Representative Claxon
+1481	前時代的な政治家タイプと言えますね。		is what you'd call an old-fashioned politician type.
+1482	ゼネラルリソースによるユージア統一以降はですよ、		Ever since General Resource unified USEA,
+1483	経済の力が政治や司法を駆逐したこの時代で、		in this era where economic power has driven out politics and law,
+1484	彼の行動は、私にとっては時代錯誤としか言いようがない。		his actions strike me as nothing but anachronistic.
+1485	それでは、ニューコムとゼネラルリソースの戦闘はこれからも避けられないと…		So, you're saying fighting between Neucom and General Resource is unavoidable from here on...
+1486	ただ、私が言いたいのは—あ、すいません、ここでCMです。		What I'm trying to say is - oh, sorry, we have to go to commercial.
+1487	エキスポシティを発端にした今回の紛争は、NUN新国際連合所属の		The conflict that began in Expo City appears to be calming down thanks to
+1488	UPEO特別航空部隊SARFを中心にした		peacekeeping forces led by SARF, the special air unit of UPEO
+1489	治安維持部隊の活躍によって沈静化に向かっている模様です。		under the NUN, the New United Nations.
+1490	しかし、ゼネラルリソースとニューコムの対立自体は、ユージア全域への広がりを見せています。		However, the conflict between General Resource and Neucom is spreading across all of USEA.
+1491	UPEOのクラクソン代表が提唱したスナイダーズ会談の開催は、		The Snyders Conference proposed by UPEO Representative Claxon
+1492	両企業間での紛争を解決する糸口となるでしょう。次のニュースです。		may be the key to resolving the conflict between the two corporations. Next story.
+1493	かつてゼネラルリソースが多国籍企業体として誕生した結果、		When General Resource was born as a multinational conglomerate,
+1494	国家という枠組みは崩れ去り、歴史は新しいフェーズを迎えることになりました。そして、		the framework of the nation-state crumbled and history entered a new phase. And
+1495	この巨大な海上移動都市メガフロートの姿は今、		this giant floating city, Megafloat,
+1496	今やニューコムのシンボルであり、それは彼らの新しい力を我々に見せつけているかのようです。		is now a symbol of Neucom, as if flaunting their new power before us.
+1497	今、各地で始まった紛争を事実上仕掛けているニューコムは、		What does Neucom, which is effectively behind the conflicts breaking out everywhere,
+1498	何を求め、何を望んでいるのでしょう。		seek? What does it want?
+1499	我々はこの紛争がやがて歴史をどのように変えるのか、まだ知らされてはいません。		We have not yet been told how this conflict will eventually change history.
+1500	ただ、どんな結果になるにせよ一つだけ言えるのは、		But whatever the outcome, one thing can be said:
+1501	両企業に挟まれた形のUPEOには、現状の治安維持はできても、		UPEO, caught between the two corporations, may be able to keep the peace for now,
+1502	歴史に新たな結果を残すことはできないであろうということでしょう。		but it will not be able to leave its mark on history.
+1503	このように、ニューコムの先端技術は、今までゼネラルリソースにとって苦手とされてきた		In this way, Neucom's cutting-edge technology has steadily built real power
+1504	バイオテクノロジー、ナノテクノロジーの実用化、		through practical biotechnology and nanotechnology - fields General Resource has long struggled with -
+1505	世界規模でのエレクトロスフィア環境の整備、		the development of a worldwide Electrosphere environment,
+1506	そして、宇宙開発への積極的な着手によって確実な力を生み出していった。		and an aggressive push into space development.
+1507	どちらにしても、長年UPEOの顔として代表委員を務め、		Either way, losing Representative Claxon - a moderate who served for years as the face of UPEO
+1508	新勢力のニューコムとも強力なパイプを持っていた穏健派のクラクソン代表を失ったことは、		and had strong ties to the rising power, Neucom -
+1509	今後大きな影響が出るのは間違いないですね。		will undoubtedly have major consequences.
+1510	特に、UPEOの体質自体が変化するのは避けられないでしょう。		In particular, a change in UPEO's very nature seems inevitable.
+1511	具体的にはどんな変化が起こるのですか？		What kind of changes, specifically?
+1512	クラクソン代表の死後、		After Representative Claxon's death,
+1513	UPEO内部で強硬派として知られるパーク氏が事実上の最高司令官となることで、		with Mr. Park, known as a hard-liner inside UPEO, effectively becoming supreme commander,
+1514	以前のUPEOではほとんど見られなかった、武力介入による治安維持や紛争解決といった		UPEO is far more likely to use methods rarely seen before,
+1515	手段を取る可能性が高くなるでしょう。		like keeping the peace and settling conflicts through armed intervention.
+1516	続きまして、本日の午後3時56分、		Next: at 3:56 this afternoon,
+1517	ゼネラルリソースのアルデア・カルロス・ナシメント常務が急性心不全のため亡くなりました。		General Resource Managing Director Aldea Carlos Nasimento died of acute heart failure.
+1518	75歳でした。		He was 75.
+1519	ナシメント常務は、ここ数年にわたって数回の心臓移植を受けていたそうです。		Managing Director Nasimento reportedly underwent several heart transplants in recent years.
+1520	つい最近も、同社が開発した人工心臓を自らの希望で移植していたとのこと。		Just recently, at his own request, he received an artificial heart developed by his company.
+1521	しかし、どうやら人工心臓のネットワークに接続されていた自動制御プログラムが、		However, it appears the automatic control program connected to the artificial heart's network
+1522	何らかの原因で暴走したことによるものとみられ、関係者の間でも大きな波紋を呼んでいます。		malfunctioned for unknown reasons, sending shockwaves through those involved.
+1523	事故の他にテロの可能性も含め、同社では大規模な調査が現在も行われています。		The company is conducting a large-scale investigation, including the possibility of terrorism.
+1524	繰り返しお伝えします。たった今入った情報によりますと…		To repeat: according to information just received...
+1525	メリトン地域の今後1時間以内の降水確率は76.		In the Meriton area, the chance of rain within the next hour is 76.
+1526	5%。予想最高気温は20度、		5 percent. Expected high: 20 degrees.
+1527	予想最低気温は15度。—始まりはキャッシュディスペンサーでした。		Expected low: 15 degrees. - It all started at a cash machine.
+1528	エレクトロスフィアの基幹ルートの制御システムに大量のインターラプトが発生し、		A massive number of interrupts have hit the control systems of the Electrosphere's backbone routes,
+1529	スフィアを流れる全ての情報が混乱している模様です。		and all information flowing through the Sphere appears to be in chaos.
+1530	このため、ゼネラルリソース、ニューコムの利用者に関連する銀行など、多くの施設が機能停止に至ったので…		As a result, many facilities, including banks used by General Resource and Neucom customers, have shut down...
+1531	原理的に、スフィアでこのような事故は起こり得ないはずですが、		In principle, such an accident shouldn't be possible on the Sphere,
+1532	原因の究明を待ちたいと思います。		so we'll wait for the cause to be determined.
+1533	これは事故ではありません。		This is not an accident.
+1534	たった今入った情報によりますと、ウロボロスと名乗る集団から、		According to information just received, a group calling itself Ouroboros
+1535	この一連のパニックを仕掛けたとの犯行声明がゼネラルリソース本社に届いたとのことです。		has sent a claim of responsibility for this chain of panics to General Resource headquarters.
+1536	ただし、同社の広報では、この件についての情報公開を拒否しています。		However, the company's PR department has refused to release information on the matter.
+1537	我々にとって、		For us,
+1538	この攻撃は必然である。		this attack is inevitable.
+1539	肉体という呪縛にしがみついた物欲の支配する世界。		A world ruled by material greed, clinging to the curse called the body.
+1540	合弁型巨大多国籍企業の経済力が、		When the economic might of giant joint-venture multinationals
+1541	政治や司法制度といった旧世代の権力構造を凌駕していった時点で、		surpassed the old power structures of politics and law,
+1542	我々は目覚めるべきだったか。		should we have awoken then?
+1543	我々に肉体がある限り、		It's also true that as long as we have bodies,
+1544	物欲からの支配を拒絶するのは難しいのもまた事実である。		rejecting the rule of material greed is difficult.
+1545	そう。		Yes.
+1546	肉体という越え難い境界によって維持される我々の生命は、		Our lives, sustained within the insurmountable boundary called the body,
+1547	常に欲によって縛られているからだ。食欲、性欲、		are always bound by desire. Hunger, lust,
+1548	睡眠への欲。		the need for sleep.
+1549	これら生命を維持するために必要な最低限のものですら、		Even the bare minimum needed to sustain life
+1550	貨幣によって手に入れねばならない我々人類は、		must be bought with money - and we humans
+1551	未だかつて一度もこの呪縛から		have never once
+1552	完全に解放されたことはないことからも分かるはずだ。		been completely freed from this curse. That alone makes it clear.
+1553	人類の限界とは、		The limit of humanity is
+1554	あまたの欲望に縛られた肉体なのだ。		the body, bound by countless desires.
+1555	はい、空港です。		Yes, we're at the airport.
+1556	こちらでは、各地を結ぶエアラインが全面欠航となっています。		All airline flights connecting cities have been cancelled here.
+1557	その理由についての発表はまだありません。		No reason has been announced yet.
+1558	一部地区でゼネラルリソースの制空権が完全に奪取されたとの噂もあり、		There are also rumors that General Resource has completely lost control of the skies in some areas,
+1559	空港は混乱の極みを見せています。皆さん、		and the airport is in total chaos. Everyone,
+1560	私はジオフロントから50キロほど離れた場所からお送りしています。		I'm reporting from about fifty kilometers from Geofront.
+1561	ご覧いただけるでしょうか。私の上空では、多数の戦闘機の編隊が		Can you see it? Above me, our cameras have repeatedly caught
+1562	ジオフロント方面に向かっていく姿を、何度もカメラで捉えています。		formations of fighters heading toward Geofront.
+1563	我々の決起を、多くの人々はまだ誤解していることだろう。		Many people likely still misunderstand our uprising.
+1564	確かに、現時点で人々が目にしているものは、		It's true that what people are seeing at the moment
+1565	人類にとっておなじみの殺し合いに過ぎないからだ。		is nothing more than the killing humanity knows so well.
+1566	これだけは言っておこう。ゼネラルリソース、ニューコム、		But let me say this: the battles being fought right now
+1567	UPEOといった組織が保持している軍隊と、たった今も行われている交戦は、		against the armies of organizations like General Resource, Neucom, and UPEO
+1568	我々が望む革命にとって入り口。そう、		are only the entrance to the revolution we seek. Yes -
+1569	我々にとって真実の敵とは、ゼネラルリソースにニューコム、		our true enemy is not General Resource or Neucom,
+1570	まして UPEOなどといった権力ではない。		let alone a power like UPEO.
+1571	この革命が完成するとき、我々が、いや、		When this revolution is complete, what we - no,
+1572	人類全体が掴むものは、このような権力ではない。		what all of humanity grasps - will not be power like this.
+1573	ゼネラルリソース系列の報道機関では、現在、放送内容についての		General Resource-affiliated news outlets have announced that
+1574	キーワード検閲が配信システムに組み込まれたとの発表がありました。		keyword censorship has been built into their broadcast systems.
+1575	このような大規模な報道規制が施行されるのは初めてのことです。		This is the first time such large-scale press restrictions have been imposed.
+1576	現在、この番組は独立系パーソナルベースの放送局からお送りしています。		This program is currently coming to you from an independent personal broadcaster.
+1577	それではここで、我々が独自に傍受した映像を無検閲でご覧いただきます。		We'll now show you uncensored footage we intercepted ourselves.
+1578	すでに我々は、		We already possess
+1579	全ての人類に限界を超えてもらうための技術を持ち、		the technology to let all of humanity surpass its limits,
+1580	その準備もできている。		and we are ready.
+1581	「肉体を捨てよ」は、		"Cast off the flesh" -
+1582	生命を解放するために行われる革命である。今こそここに		this is a revolution carried out to set life free. Here and now,
+1583	我々は宣言しよう。全人類のサブリメーション、それこそが		we declare it: the sublimation of all humanity.
+1584	我々の生命を次世代に進化させる、		It is the one and only truth
+1585	唯一無二の真実である。この技術は		that will evolve our lives into the next generation. This technology
+1586	夢ではない。その証拠に、		is no dream. As proof,
+1587	一つの例をご覧いただくことにしよう。ディジョン。		let us show you an example. Dision.
+1588	この男は十年前に		Ten years ago, this man
+1589	ゼネラルリソースの謀略によって完全に肉体を失っているにもかかわらず、		completely lost his body through a General Resource conspiracy, and yet
+1590	エレクトロスフィアで生命として、今も確かに存在している。		he still truly exists as life in the Electrosphere.
+1591	そう。		Yes.
+1592	もともと我々すべてが平等に秘めている生命、精神、		The life, the spirit that all of us equally hold within -
+1593	意識という名で呼ばれてきた力で構成される意志は、肉体などといった		the will, made of the power we've called consciousness - was never limited
+1594	脆弱な存在を限界とはしていなかったのだ。		by something as fragile as the body.
+1595	この事実を我々は有史以前から知識として伝承してきた。		We have passed this truth down as knowledge since before recorded history.
+1596	歴史を振り返ってみるまでもない。		There's no need to look back through history.
+1597	肉体の限界を持たない生命の存在について、我々は		We have long told of life free from the body's limits,
+1598	こう伝承してきた。それこそは[?]		and this is what we've said: [?]
+1599	新たな人類の姿である。そして、人類史上		it is the new form of humanity. And
+1600	最初に肉体を持たない生命として生まれ変わったディジョン。我々は彼を		Dision, reborn as the first bodiless life in human history. Him, we
+1601	彼を		him,
+1602	始まりの指導者として迎え、この革命を実行する。		we welcome as the leader of the beginning, and we carry out this revolution.
+1603	我々にとって、科学の力は大いなる繁栄をもたらし、		The power of science has brought us great prosperity
+1604	多くの恩恵を与えてくれた。しかし同時に、		and many blessings. But at the same time,
+1605	科学の暴走は地球環境の破壊や災害を引き起こし、		science run amok can destroy the environment and cause disasters,
+1606	人類全体を滅ぼすほどの力を秘めている。今回のレポートでもご覧いただいたように、		and it holds the power to wipe out humanity itself. As you saw in today's report,
+1607	ニューコムが掲げている科学者の夢は、ナノテクノロジーや宇宙開発、		the scientists' dreams Neucom champions - nanotechnology, space development,
+1608	マイクロ波発電などという具体的な脅威となって、人類全体を巻き込もうとしている。		microwave power - are becoming real threats that will drag all of humanity in.
+1609	私たちグローバルウェイは、		We at Global Way
+1610	何も新しい技術の全てを否定しているわけではありません。		are not rejecting all new technology.
+1611	その証拠に、私は車にも乗るし、スフィアのアカウントも取得しています。		The proof is that I drive a car and I have an account on the Sphere.
+1612	しかし、		However,
+1613	ニューコムの科学者たちは、自分たちの夢を実現するためには手段を選ばない。		Neucom's scientists will stop at nothing to make their dreams come true.
+1614	ニューコムの科学者たちは、ゼネラルリソースで異端児集団と言われていたことからもわかるように、		As shown by the fact that they were called a band of heretics at General Resource,
+1615	十分な実験期間も取らずに、		Neucom's scientists are trying to put new technologies to practical use on a vast scale
+1616	大規模な範囲で新しい技術を実用化しようとしている。		without allowing enough time for testing.
+1617	その危険性に対して、		It's against that danger
+1618	情報公開を求めて活動しているのです。そうです、私たちは		that we campaign for disclosure. That's right - we are
+1619	何にでも反対することを生きがいにするような団体ではありません。		not a group that lives to oppose everything.
+1620	それだけは分かってほしいと思っています。		I want you to understand that much.
+1621	さて、本日はUPEOを代表して、ガブリエル・W・クラクソン氏をゲストにお迎えし、		Today, we welcome Gabriel W. Claxon, representing UPEO, as our guest,
+1622	番組内容を一部変更して放送しております。		and have changed part of our scheduled program.
+1623	では、引き続きクラクソンさんにお聞きしたいのですが、		Let's continue, Mr. Claxon.
+1624	こちらで掴んだ情報によりますと、UPEOでは先日のフェイスパーク紛争以降の		According to information we've obtained, since the recent Faith Park conflict,
+1625	ゼネラルリソース、ニューコムの両者に対話の場を模索しているそうですが。		UPEO has been seeking a forum for dialogue between General Resource and Neucom.
+1626	公式、非公式に関わらず、		Whether officially or unofficially,
+1627	一刻も早い両者の関係改善を願うのは、		wishing for the two sides to repair their relationship as soon as possible
+1628	UPEOとして当然のことではないでしょうか。		is only natural for UPEO, wouldn't you say?
+1629	しかし、具体的な提示がUPEO側からなされる前に戦闘が行われたことは、		But the fact that fighting broke out before UPEO made any concrete proposal
+1630	両者の停戦協定が単なる机上の空論に過ぎなかったことを証明しているように思うのですが。		seems to prove that the ceasefire agreement was nothing more than a theory on paper.
+1631	それぞれの社内で一部防衛部隊の暴走がありますが、		There have been some defense units within each company acting on their own,
+1632	大きな会社レベルでの対話による関係改善は常に続けられています。		but efforts to improve relations through dialogue at the corporate level continue at all times.
+1633	国家レベルでの政治が意味をなさない現在において、		In this day and age, when politics at the national level is meaningless,
+1634	ゼネラルリソースとニューコムが全面的に戦っていれば、		if General Resource and Neucom were in all-out war,
+1635	経済も含め、とっくに大恐慌になっているでしょう。		the economy and everything else would already be in a great depression.
+1636	まだはっきりしたことを言える段階ではないので、明言は控えさせてもらいます。		It's too early to say anything definite, so I'll refrain from making any statements.
+1637	ごく近い将来に、		But I can promise that in the very near future,
+1638	両者のトップが同じテーブルにつく可能性のあることだけはお約束しましょう。		the leaders of both sides may sit down at the same table.
+1639	なるほど、今後もUPEOの尽力に期待しています。		I see. We look forward to UPEO's continued efforts.
+1640	今日は本当にありがとうございました。		Thank you very much for joining us today.
+1641	ニューコムが、		It's well known that Neucom
+1642	元はゼネラルで異端の烙印を押された一部の科学者たちによって発展したことはよく知られています。		grew out of a group of scientists who were branded heretics at General.
+1643	しかし、そのニューコムを、老舗のゼネラルと肩を並べるほど巨大な組織に		But why were the brilliant scientists who built Neucom into an organization
+1644	成長させた優秀な科学者たちが、なぜゼネラルでは異端とされていたのか。		big enough to rival the long-established General considered heretics there?
+1645	それについては、今までもさまざまな説が入り乱れ、はっきりとしたことは分かりませんでした。しかし、		Many theories have circulated, but nothing was ever certain. However,
+1646	ここにその謎を解く一つの手がかりになるような事実が、ついに明るみに出たのです。		a fact has finally come to light that may provide a clue to this mystery.
+1647	それは、		It is
+1648	なんと、その科学者たちが非道な人体実験を密かに行っていたのではないかという、		the astonishing allegation that those scientists may have
+1649	驚くべきものでした。		secretly conducted inhumane experiments on people.
+1650	これは、先日から行われている、グローバルウェイがニューコムを提訴した、いわゆる		This appears in documents the plaintiffs submitted as evidence
+1651	ナノ公害訴訟の席上で原告側が証拠として提出した資料に記載されており、		in the so-called nano-pollution lawsuit Global Way recently filed against Neucom,
+1652	このSOC文書には、確かに人体実験が行われていたととれる記述が存在します。		and this SOC document contains passages suggesting human experiments did take place.
+1653	こちら、		This is
+1654	スフィア放送大学です。さて、		Sphere Open University. Now,
+1655	今月の近代史への招待は、		this month's "Invitation to Modern History"
+1656	「政治と経済の交差点」と題してお送りしています。		is titled "The Crossroads of Politics and Economics."
+1657	第三回のテーマは、		The theme of part three
+1658	ゼネラルリソースの誕生とその台頭にスポットを当て、		focuses on the birth and rise of General Resource.
+1659	国家レベルでの政治と司法が権力構造の頂点だった時代が		We'll explore how the era when national politics and law sat atop the power structure
+1660	いかにして終焉を迎え、		came to an end,
+1661	現在のような多国籍企業による企業権力の時代に突入したのかを		and how we entered today's era of corporate power wielded by multinationals.
+1662	探っていくことにしましょう。しかし、		However,
+1663	ここで忘れてはならないのは、		what we mustn't forget here is that
+1664	歴史を古代にまで遡ってみると、		if we trace history back to ancient times,
+1665	常に、直接的な形ではないにしろ、		there has always been some kind of economic power structure,
+1666	経済による何らかの権力構造はあったということです。		even if not in a direct form.
+1667	宗教、司法、政治の影に隠れてはいても、		Hidden though it may have been behind religion, law and politics,
+1668	我々人間が貨幣という流通方式を使用した時点で、		from the moment we humans began using currency,
+1669	時代の権力は		the power of each era
+1670	経済状態の優劣に左右されていたと言えるでしょう。		was shaped by economic strength.
+1671	特に顕著なのは、		The most striking example is
+1672	共産主義の衰退と資本主義の時代。それはまさに、		the decline of communism and the age of capitalism. Wasn't that
+1673	理想的な思想が経済によって駆逐された歴史的な瞬間ではないでしょうか。		the historic moment when idealism was driven out by economics?
+1674	しかも今、		And now,
+1675	時代はその経済でさえ脅かす科学技術の登場によって、		with the arrival of science and technology that threaten even the economy,
+1676	また、新たな火種を世界に広げているのです。		the age is spreading new sparks of conflict across the world.
+1677	今日は予定されていた内容を大幅に変更して、		Today we're making major changes to our scheduled program
+1678	現在、NUN新国際連合本部で行われている、		to bring you live coverage of the emergency press conference
+1679	UPEO代表ギルバート・パーク氏の緊急記者会見の模様を生中継でお送りします。		by UPEO Representative Gilbert Park, now under way at NUN headquarters.
+1680	今回の会見は、ますます激化する最近のゼネラルリソースとニューコムの紛争に対して、		The press conference was called to clarify UPEO's position
+1681	UPEOとしての立場を明確にするために開かれたもので、		on the escalating conflict between General Resource and Neucom,
+1682	今では半ば形骸化してしまっている治安維持活動に対し、		in response to the many protests from the public
+1683	一般から多数寄せられている抗議に答える形で…		over peacekeeping efforts that have become largely hollow...
+1684	中継がつながったようです。ではご覧ください。		It looks like we're connected. Let's go live.
+1685	皆さんよくご存知のように、今や両者間の争いはすでに紛争というレベルを超え、		As you all know, the fight between the two sides has gone beyond a mere conflict
+1686	ユージア全土に広がっております。		and has spread across all of USEA.
+1687	もはや、我々UPEOのような、NUNの管轄に属する治安維持活動		It is no longer possible for peacekeeping operations under NUN jurisdiction,
+1688	活動では、事態を収拾することは不可能です。		such as ours at UPEO, to bring the situation under control.
+1689	これが、誠に遺憾ではありますが、		Regrettably, this is the official position of those of us
+1690	常にさまざまな国際紛争の最前線の現場に立ち続けてきた我々の		who have always stood on the front lines
+1691	公式の見解であります。まさに、時代は変わったのです。		of every kind of international conflict. Truly, the times have changed.
+1692	かつてのような対話による解決の時代はもはや終焉を迎え、我々UPEO、いや、		The era of resolution through dialogue has come to an end, and for UPEO - no,
+1693	NUN全体にとっても、行動の時が来たのだと。		for all of the NUN - the time for action has come.
+1694	今後の我々は、そのような自覚を胸に、		From now on, with that awareness in our hearts,
+1695	かつてないほどの大胆な行動を、勇気を持って実行していく所存であります。		we intend to carry out bolder actions than ever before, with courage.
+1696	つきましては、		Accordingly,
+1697	国民の皆様にも、我々の立場を十分にご理解していただきたく…		I ask the public to fully understand our position...
+1698	この全面戦争で、どちらかに加担するとでも言うつもりか！		Are you saying you'll take a side in this all-out war?!
+1699	具体的にね！[?]		Be specific! [?]
+1700	人殺しでも拾ってきた態度が火に油を注いでいるんじゃないのか。[?]		Isn't your bloodthirsty attitude just adding fuel to the fire? [?]
+1701	それでは、我らがウロボロスの指導者、アビサル・ディジョンを紹介しよう。		Now, allow me to introduce the leader of Ouroboros, Abyssal Dision.
+1702	我々の決起を、多くの人々はまだ誤解していることだろう。		Many people likely still misunderstand our uprising.
+1703	確かに、現時点で人々が目にしているものは、人類にとっておなじみの殺し合いに過ぎないからだ。		It's true that what people are seeing at the moment is nothing more than the killing humanity knows so well.
+1704	ただ、これだけは言っておこう。		But let me say this:
+1705	ゼネラルリソース、ニューコム、UPEOといった組織が保持している軍隊と、		the battles being fought right now
+1706	たった今も行われている交戦は、我々が望む革命にとって入り口。そう、		against the armies of General Resource, Neucom and UPEO are only the entrance to our revolution. Yes -
+1707	我々にとって真実の敵とは、ゼネラルリソース、ニューコム、		our true enemy is not General Resource or Neucom,
+1708	ましてUPEOなどといった権力ではない。		let alone a power like UPEO.
+1709	この革命が完成する時、		When this revolution is complete,
+1710	我々が、いや、人類全体が掴むものは、このような権力ではない。		what we - no, what all humanity grasps - will not be power like this.
+1711	なに、マイク？マイク？はい、皆さん。		What, the mic? Is the mic on? Yes - everyone,
+1712	はい、皆さん、今、私はメガフロートの上からお送りしています。		Yes, everyone, I'm reporting from on top of Megafloat.
+1713	ウロボロスを名乗るクーデター一派の参加によって、ゼネラルリソース、ニューコム、UPEOの三つ巴状態は、		With the coup faction calling itself Ouroboros joining in, the three-way struggle between General Resource, Neucom and UPEO
+1714	じわじわとその戦闘範囲を広げ、いよいよこのメガフロートやジオフロント周辺の上空でも		has steadily widened, and now fierce fighting has begun
+1715	激しい争いが始まっています。		in the skies around Megafloat and Geofront as well.
+1716	実は先ほども、ニューコムのものらしい機体が		In fact, just a moment ago, an aircraft that appeared to be Neucom's
+1717	メガフロートの上に墜落したようで。		seems to have crashed onto Megafloat.
+1718	ここからは見ることはできなかったのですが、		I couldn't see it from here,
+1719	ドンという大きな音だけが聞こえてきました。		but we heard a loud boom.
+1720	というわけで、続いての話題は、ニューコムのみならず他社でも注目の新技術、		Our next topic is a new technology drawing attention not only at Neucom but at other companies too:
+1721	サブリメーションによる人間の意識の複製。		copying human consciousness through sublimation.
+1722	まずは、実際に現場で指揮を取って開発を進めていらっしゃる、ニューコムのサイモン博士と		First, we're connected via Data Swallow with Neucom's Dr. Simon,
+1723	データスワローでつながっておりますので、そちらから。こんにちは。		who's personally leading the development. Hello, Doctor.
+1724	もう喋っていいのか。		Can I talk now?
+1725	じゃあ、まあ、歴史についてから話そうか。		Well, let's start with some history.
+1726	まだ政治が権力を握っていた頃、コンピュータ技術は人間の道具に過ぎなかった。		Back when politics still held power, computer technology was nothing more than a human tool.
+1727	そして私たちは、SF小説や映画、		And we, in science fiction novels, movies
+1728	テレビゲームといった空想の中だけで、コンピューターや機械に人格を持たせて、		and video games - only in fantasy - gave computers and machines personalities
+1729	ロボットやサイボーグといった夢を見ていた。		and dreamed of robots and cyborgs.
+1730	しかし、未だに人間の複雑な感情を持った賢いコンピュータや人工生命に、私は		But I have yet to meet an intelligent computer or artificial life
+1731	お目にかかったことがない。それはなぜか？		with complex human emotions. Why is that?
+1732	もともとの発想が間違ってた。そう、まだ無から生命を作るのは		Because the original idea was wrong. Creating life from nothing
+1733	神だけができること。そうではなく、私たち人間の方が		is something only God can do. Instead, if we humans
+1734	機械やコンピューターになるのなら、可能性がある。例えばだ、		become machines or computers, then there's a chance. For example,
+1735	私は眼鏡をかけていますが、		I wear glasses,
+1736	これも考え方によっては、一部を機械化したサイボーグと…		and depending on how you look at it, that makes me a partially mechanized cyborg...
+1737	こうした、人間の能力を補うための機械が…		Machines like this that supplement human ability...
+1738	その延長にある究極の世界が、		The ultimate world at the end of that line is
+1739	人間の脳を構成している人格を		to take the personality that makes up the human brain,
+1740	そのままデータとして数値化し、コンピュータ上にコピーする。いわば		digitize it as data, and copy it onto a computer. In other words,
+1741	脳のデッドコピー開発。		developing a dead copy of the brain.
+1742	それが私の研究です。いいですか？		That's my research. Understand?
+1743	これはかつての夢物語ではありません。		This is no longer a pipe dream.
+1744	実際、この計画に賛同し、実験参加希望者もニューコムから続々と申し出があるくらいで。		In fact, so many people at Neucom support this project that volunteers keep coming forward.
+1745	一部のマスコミが		Some in the media
+1746	私と私の実験のことを叩いておりますがね、そりゃ、昔の人が		have been bashing me and my experiments, but that's just like how people long ago
+1747	飛行機の姿を見て、		looked at airplanes
+1748	あんなに重い鉄の塊が空を飛ぶのかと非難していたようなもんで。		and scoffed, "How can a heavy lump of iron fly?"
+1749	馬鹿げた憶測も—[?]		Ridiculous speculation - [?]
+1750	ああ、すいません。何か回線の状態が悪いようですね。博士、聞こえますか？		Oh, I'm sorry. It seems we're having connection problems. Doctor, can you hear me?
+1751	では、ここで一度CMに。		Let's take a short commercial break.
+1752	トップニュース・セブンの時間です。		It's time for Top News Seven.
+1753	まず初めに、フェイスパーク紛争以後、緊張状態が続いている		First, there's been a new development in the General-Neucom situation,
+1754	ゼネラル、ニューコム情勢について新たな動きがありました。		which has remained tense since the Faith Park conflict.
+1755	ゼネラルリソース広報部で行われた緊急記者会見によりますと、		According to an emergency press conference held by General Resource's PR department,
+1756	ゼネラルリソースの人工衛星がニューコムの攻撃によって破壊された模様です。		a General Resource satellite appears to have been destroyed in a Neucom attack.
+1757	ゼネラルリソース側の発表では、この衛星はもともと民間利用目的で使われていたものであり、		General Resource says the satellite was used for civilian purposes,
+1758	今回の攻撃はニューコムの一方的な破壊行為であると激しく非難しました。		and it fiercely condemned the attack as unilateral destruction by Neucom.
+1759	しかし、この会見に応える形で続いて行われたニューコム側の会見では、		However, in a press conference Neucom held in response,
+1760	攻撃に関しては認めたものの、この衛星は軍事目的で使われていたものだったとしており、		the company admitted to the attack but claimed the satellite was used for military purposes.
+1761	両者の発表には大きな食い違いが見られ、今後の両社の動向が注目されます。		The two statements differ greatly, and all eyes are on what both companies do next.
+1762	続いて、本日未明にワイアポロ山脈にあるニューコム航空基地で起きた爆発事故の続報です。		Next, an update on the explosion early this morning at Neucom's air base in the Wyapolo Mountains.
+1763	原因については、現在もニューコムインフォと現地警察による共同調査が続いている状況です。		The cause is still under joint investigation by Neucom Info and local police.
+1764	死亡が確認された方の氏名がニューコム広報から発表になっています。		Neucom's PR office has released the names of those confirmed dead.
+1765	その氏名は次の通り。		They are as follows:
+1766	NEU所属整備士、ロバート・サンダーソンさん、ジョージ・トムソンさん。		NEU mechanics Robert Sanderson and George Thomson.
+1767	ニューコム総務の田所さん、[?]		Mr. Tadokoro of Neucom General Affairs - [?]
+1768	まだ名前が分かっていません。		first name not yet known.
+1769	同じくニューコム総務のスタークさん、まだ名前が分かっていません。[?]		Also from Neucom General Affairs, Mr. Stark - first name not yet known. [?]
+1770	NEU所属パイロット、フィオナ・クリス・フィッツジェラルドさん。		NEU pilot Fiona Chris Fitzgerald.
+1771	同じくパイロット、ケビン・ジョーンズさん…		Also pilot Kevin Jones...
+1772	ああ、はいはい、そうですか。		Ah - yes, yes, I see.
+1773	ニュースの途中ですが、たった今、先ほどまで不通だった衛星回線がつながったようです。		We interrupt the news: the satellite link, which had been down, has just been restored.
+1774	それでは、軍事クーデターが発生したとみられる現地近くの空港からと、		Let's go live to an airport near the site of what appears to be a military coup,
+1775	現場周辺に向かった特派員からの中継をご覧ください。		and to our correspondent heading to the area.
+1776	我々にとって、		For us,
+1777	この攻撃は必然である。		this attack is inevitable.
+1778	肉体という呪縛にしがみついた物欲の支配する世界。		A world ruled by material greed, clinging to the curse called the body.
+1779	合弁型巨大多国籍企業の経済力が、政治や司法制度といった		When the economic might of giant joint-venture multinationals
+1780	旧世代の権力構造を凌駕していった時点で、		surpassed the old power structures of politics and law,
+1781	我々は目覚めるべきだった。しかし、		we should have awoken. However,
+1782	我々に肉体がある限り、		it's also true that as long as we have bodies,
+1783	物欲からの支配を拒絶するのは難しいのもまた事実である。		rejecting the rule of material greed is difficult.
+1784	そう。		Yes.
+1785	肉体という越え難い境界によって維持される我々の生命は、		Our lives, sustained within the insurmountable boundary called the body,
+1786	常に欲によって縛られているからだ。食欲、		are always bound by desire. Hunger,
+1787	性欲、		lust,
+1788	睡眠への欲。		the need for sleep.
+1789	これら生命を維持するために必要な最低限のものですら、		Even the bare minimum needed to sustain life
+1790	貨幣によって手に入れねばならない我々人類は、		must be bought with money - and we humans
+1791	未だかつて一度も、		have never once
+1792	この呪縛から完全に解放されたことはないことからもわかるはずだ。		been completely freed from this curse. That alone makes it clear.
+1793	人類の限界とは、		The limit of humanity is
+1794	あまたの欲望に縛られた肉体なのだ。		the body, bound by countless desires.
+1795	この声明は、ウロボロスと名乗る組織から出されたものです。		This statement was issued by an organization calling itself Ouroboros.
+1796	このウロボロスに関して詳細な情報は分かっていませんが、		Little is known about Ouroboros,
+1797	ゼネラルリソース、ニューコム、UPEOに所属していた隊員が多数参加しているという情報が入ってきています。		but we're receiving reports that many personnel from General Resource, Neucom and UPEO have joined it.
+1798	彼らは全人類のコンピューターを使ったデータ化を要求しており、		They are demanding that all of humanity be digitized using computers,
+1799	死亡者の中には、すでにサブリメーションした者もいると言われています。		and it's said some of the dead had already undergone sublimation.
+1800	クーデターの参加者たちのリストもスフィアで公開されています。		A list of the coup's participants has also been published on the Sphere.
+1801	ご覧のように、各部隊からエリート社員が参加しているようです。		As you can see, elite staff from every unit appear to have joined.
+1802	中でもニューコム側からの参加者が多く、		Many of the participants come from Neucom,
+1803	特徴としては、革新的な実験の被験者リストにも名前が上がっている人が多いようです。		and notably, many of their names also appear on the subject lists of cutting-edge experiments.
+1804	実際に彼らが肉体を捨ててサブリメーションしているのか詳細は不明ですが、		Whether they have actually cast off their bodies through sublimation is unclear,
+1805	このテロ集団の目的ははっきりしてきました。		but the goal of this terrorist group has become clear.
+1806	はい、聞いてください。ここで確認のため、もう一度テーマを整理しておきます。		All right, listen, everyone. Let me go over today's theme once more to be clear.
+1807	今月の情報詰め会議はですね、[?]		This month's "Information Summit" - [?]
+1808	もともと革新的なニューコムの中でも、さらに進んだ技術として注目されている、		is about the technology drawing attention as especially advanced even for innovative Neucom:
+1809	人間の人格をデータ化し、エレクトロスフィア上で		digitizing human personality and separating body and mind
+1810	肉体と精神を分離する実験についてだけってことじゃ—		on the Electrosphere - so it's just about that experiment, is it -
+1811	ないんですよ。—だからさ、どうしてそういう持って回った言い方するんだかな。		No, it's not. - See, why do you always talk around the issue like that?
+1812	分かってますよ。		I know, I know.
+1813	エレクトロスフィアの可能性と危険性について、でしょう。		It's about the possibilities and dangers of the Electrosphere, right?
+1814	そのテーマを考えると、現状でさ、一番いい事例がさ、		If you think about that theme, right now, the best example is
+1815	たまたま人間をコンピュータ化するってことなんだよ。		turning humans into computers, as it happens.
+1816	だから、どうしても話題がそうなるだろう。		So of course that's what we end up talking about.
+1817	それはでも、例の一つでしょう。		But that's just one example.
+1818	なんか避けてるみたいだな。		Sounds like you're dodging it.
+1819	人間の脳をコンピューター上にデッドコピーするってのが、あんたの問題の本質なの。		Dead-copying the human brain onto a computer - that's the heart of the problem for you.
+1820	一言いいですか。		May I say something?
+1821	あの、もともとこのテーマに無理があるでしょう。だって、いいですか、		This theme is flawed to begin with. I mean, look -
+1822	可能性っていうのを科学や技術が追求するっていうことは、常に危険性を孕んでいるわけでしょう。		whenever science and technology pursue possibility, there's always danger involved.
+1823	それを、まだ実験前の計画での是非や問題点を話すのは、全く無意味ではないですか。		So isn't it utterly pointless to argue the pros, cons and problems of a plan that hasn't even been tested yet?
+1824	じゃ、追求のためになら、人間をさ、その実験台にしてもいいと。		So you're saying it's fine to use people as guinea pigs, for the sake of progress?
+1825	ほら、やっぱり視野が保守的なんだよ。—たかさない！[?]		See? Your outlook really is conservative. - [?] [?]
+1826	すいません、シンシアさん、質問に…はい。		Excuse me, Cynthia, about the question - go ahead.
+1827	ですから、もともとエレクトロスフィアの可能性を素晴らしい夢と希望のように語る資格があるのは、		My point is, the only people with the right to talk about the Electrosphere's potential as a wonderful dream and hope
+1828	危険を覚悟した者だけでしょって思いませんか。		are those prepared to face the danger. Don't you think?
+1829	そういう意味で、誰かが実験台にならないのなら、私は被験者になるでしょうね。		In that sense, if no one else will be a test subject, I'll volunteer myself.
+1830	それがニューコムで戦う者でしょう。		That's what it means to fight for Neucom.
+1831	なんか、それも極論だな。		That's a bit extreme, too.
+1832	さあ、		Now,
+1833	あらかじめ仕組まれた物語など存在しないゲームを始めよう。		let us begin a game in which there is no story written in advance.

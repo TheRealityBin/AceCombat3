@@ -1,0 +1,17 @@
+# 354/001/000.u.tim
+3.00	お……急に割り込んですまなかった。	Oh... sorry to cut in out of nowhere.
+3.01	ちょっと緊急で確認したい事があってな。	There's something urgent I need to check.
+3.02	オマエなら、もしかしたら	I thought maybe you might know
+3.03	ディジョンの行方を知ってるんじゃないかと	where Dision has gone.
+3.04	思ったんだ。	That's all.
+3.05	実はな……今日の午後から奴が、	Thing is... since this afternoon
+3.06	正規のフライト・プランを出さずに	he's apparently been flying
+3.07	飛んでるらしいんだ。	without filing a flight plan.
+3.08	それはまぁいいんだが、たった今、	That's fine and all, but just now
+3.09	新しい任務が俺達に通達されて──。	we got word of a new mission --.
+3.10	……お、もう時間か。	...Oh, time's up already.
+3.11	仕方がない。	Can't be helped.
+c.00	今回は俺とオマエだけで任務を遂行する。	This time it's just you and me.
+c.01	作戦の詳細は、空に上がるまでに	Check the mission details
+c.02	チェックしておけ。	before you're airborne.
+c.03	では、頼んだ。	Okay, I'm counting on you.

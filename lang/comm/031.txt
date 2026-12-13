@@ -1,0 +1,8 @@
+# 031/015.u/001.tim — General route: shuttle landing
+3.00	相棒！	Partner!
+3.01	どうやら、白雪姫のお出ましだ！	Looks like Snow White has arrived!
+3.02	シャトルの着陸を確認。	Shuttle landing confirmed.
+3.03	積み荷が降ろされる前に、	Before the cargo is unloaded,
+3.04	施設もろとも殲滅せよ！	wipe it out, facility and all!
+3.05	ちっ、姫がお城に帰っちまった！	Tch, the princess made it home!
+3.06	仕方ねぇ……城ごと吹きとばすぞ！	Fine... we blow up the castle too!

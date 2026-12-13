@@ -1,0 +1,16 @@
+# 299/001/000.u.tim
+3.00	キミには……	There's something I want
+3.01	ここで明確にしておきたい事がある。	to make clear to you here.
+3.02	──確かに、	-- Certainly, I was moved
+3.03	キミの仲間を想う気持ちには、感銘した。	by how you care for your comrades.
+3.04	しかし……今回のような、奴の失態は、	But... a blunder like his this time
+3.05	キース自身で解決すべき問題だろう。	is a problem Keith should solve himself.
+3.06	キミには、あの時、キミにしか出来ない	At that moment, you had a mission
+3.07	任務があったはずだ。	that only you could do.
+3.08	情に流されるのもよいが、	Being swayed by feelings is fine,
+3.09	今の私は、キミに対して	but now I cannot help
+3.10	疑問を感じざるを得ない。	having doubts about you.
+3.11	我々は、仲間の情などというモノですら	We are in a situation where we must
+c.00	捨てねばならない現状がある。	discard even feelings for comrades.
+c.01	それをしっかりと胸に刻んでから、	Carve that into your heart,
+c.02	次の任務に就いてくれ。	then take on your next mission.

@@ -1,0 +1,12 @@
+# 149/003/000.u.tim
+3.00	ニューコムの生産能力を低下させるため、	To cut Neucom's production, we will
+3.01	エネルギープラント区域に対し、	carry out a night raid on
+3.02	夜間強襲作戦を決行する。	the energy plant district.
+3.03	電力供給の要であるマイクロ波発電所を破壊すれば、	Destroying the microwave power station
+3.04	敵戦力に多大なる損害を与える事になる。	will deal heavy damage to the enemy.
+3.05	ただし、作戦空域はマイクロ波による電波干渉のため	But microwave interference in the area
+3.06	ミサイルの誘導が効かない事が予想される。	will likely stop missiles from guiding.
+3.07	その場合は機銃による直接攻撃を行うしかない。	Then your guns are the only option.
+3.08	諸君の技量ならば、	With your skill, I believe we can
+3.09	戦果は十分に期待できるものと信じている。	expect excellent results.
+3.10	──健闘を祈る。	-- Good luck.

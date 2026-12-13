@@ -1,0 +1,11 @@
+# 028/015.u/001.tim — General route: Neucom production line
+3.00	やはり、ディジョンは参加しない。	As expected, Dision isn't joining us.
+3.01	初のコンビだ。	Our first time as a pair.
+3.02	この施設にゃミサイルの誘導が効かん。	Missiles won't guide on this place.
+3.03	機銃で撃て！	Use your guns!
+3.04	お、いい調子だな。	Oh, nice going.
+3.05	奴なしでも出来る実力を見せてみろ。	Show me you can do it without him.
+3.06	よう……いい出来じゃないか。	Hey... not bad at all.
+3.07	帰ったら、放蕩社員に自慢してやれ！	Go brag to the slackers back home!
+3.08	目標の破壊に成功。	Target destroyed.
+3.09	ニューコムの生産ラインを大きく攪乱する事が出来た。	Neucom's production line is badly disrupted.

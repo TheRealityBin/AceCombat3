@@ -1,0 +1,10 @@
+# 274/001/000.u.tim
+3.00	お疲れさま。	Good work.
+3.01	ニューコムのロケット、見た？	Did you see Neucom's rocket?
+3.02	科学によって……	Through science...
+3.03	人を空の向こうにまで飛ばそうとする輝き。	a light trying to send people past the sky.
+3.04	いつか誰かが創造した世界。	A world someone created long ago.
+3.05	わたしたちって、	We're just small beings
+3.06	そこに創られただけの小さな存在だけど。	that were made in it.
+3.07	その力が私に翼をくれたって事だけは、	But I can believe that power
+3.08	信じられるから。	gave me my wings.

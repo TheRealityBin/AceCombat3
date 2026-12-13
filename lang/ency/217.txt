@@ -1,0 +1,5 @@
+Coffin: short for Connection For Flight Interface. Formally, a system for flying military weapons by neural link.
+
+The neurally linked pilot lies alone in a one-seat cockpit, sight fully shut out, and because of this coffin-like cockpit, people call it by that name.
+
+Coffins share the ENSI standard, so by swapping device drivers they can be fitted to any weapon: fighters, tanks and more.

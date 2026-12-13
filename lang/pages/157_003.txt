@@ -1,0 +1,10 @@
+# 157/003/000.u.tim
+3.00	緊急事態だ!!	Emergency!!
+3.01	ウロボロスの攻撃によってメガフロートが壊滅した。	Ouroboros has destroyed the Megafloat.
+3.02	それも……たった一機の戦闘機によってだ。	And with... just a single fighter.
+3.03	問題の機体ナイトレーベンは、メガフロート攻撃後、	After the attack, the Night Raven returned
+3.04	ウロボロスの実質的中枢である空中空母に帰還。	to the air carrier, the true heart of Ouroboros.
+3.05	おそらくは第二次攻撃に備え、	It is probably being readied
+3.06	装備を整えているものと思われる。	for a second strike.
+3.07	もはや一刻の猶予も許されない。	There is not a moment to lose.
+3.08	ただちに出撃し、この空中空母を撃墜せよ！	Scramble at once and shoot down the carrier!

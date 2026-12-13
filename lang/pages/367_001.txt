@@ -1,0 +1,23 @@
+# 367/001/000.u.tim
+3.00	かつてゼネラルリソースが、	When General Resource was born
+3.01	多国籍企業体として誕生した結果、	as a multinational conglomerate,
+3.02	国家という枠組みは崩れ去り、	the framework of nations collapsed,
+3.03	歴史は新しいフェイズを	and history entered
+3.04	迎える事になりました。	a new phase.
+3.05	そして、この巨大な海上移動都市	And now this vast mobile sea city,
+3.06	『メガフロート』の姿は、	the "Megafloat", is a symbol
+3.07	今やニューコムのシンボルであり、	of Neucom, as if
+3.08	それは彼らの新しい力を	showing off their new
+3.09	我々に見せつけているかのようです。	power to us all.
+3.10	今、各地で始まった紛争を	Neucom, which in effect started
+3.11	事実上、仕掛けているニューコムは、	the conflicts breaking out everywhere -
+c.00	何を求め……何を望んでいるのでしょう。	what does it seek... what does it want?
+c.01	我々は……この紛争が	We... have not yet been told
+c.02	やがて歴史をどのように変えるのか	how this conflict will
+c.03	まだ、知らされてはいません。	eventually change history.
+c.04	ただどんな結果になるにせよ、	But whatever the outcome,
+c.05	ひとつだけ言えるのは、	one thing can be said:
+c.06	両企業に挟まれたカタチのＵＰＥＯには、	UPEO, caught between the two companies,
+c.07	現状の治安維持は出来ても、	may keep the present peace,
+c.08	歴史に新たな結果を残す事は	but will probably never leave
+c.09	出来ないであろうという事でしょう。	a new mark on history.

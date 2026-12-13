@@ -1,0 +1,24 @@
+# 396/001/000.u.tim
+3.00	『トップ・ニュース７』の時間です。	It's time for "Top News 7".
+3.01	まず始めに、フェイス・パーク紛争以後	First, there has been a new development
+3.02	緊張状態が続いているゼネラル、	in the tense situation between
+3.03	ニューコム情勢について	General and Neucom since
+3.04	新たな動きがありました。	the Faith Park conflict.
+3.05	ゼネラルリソース広報部で行われた	According to an emergency press conference
+3.06	緊急記者会見によりますと、	by General Resource's PR department,
+3.07	ゼネラルリソースの人工衛星が	a General Resource satellite
+3.08	ニューコムの攻撃によって	appears to have been destroyed
+3.09	破壊された模様です。	by a Neucom attack.
+3.10	ゼネラルリソース側の発表は、	General Resource's statement said,
+3.11	「この衛星はもともと民間利用目的で	"This satellite was originally
+c.00	使われていたものであり、	for civilian use, and
+c.01	今回の攻撃は、ニューコムの一方的な	this attack was a one-sided act
+c.02	破壊行為である。」	of destruction by Neucom,"
+c.03	と、激しく非難しました。	in fierce condemnation.
+c.04	しかし、この会見に答えるカタチで	But at Neucom's press conference,
+c.05	続いて行われたニューコム側の会見では、	held next in response,
+c.06	攻撃に関しては認めたものの	they admitted the attack
+c.07	この衛星は軍事目的で	but said the satellite
+c.08	使われていたものだったとしており、	had a military purpose.
+c.09	両社の発表には大きな食い違いが見られ、	The two accounts differ greatly,
+c.10	今後の同社の動向が注目されます。	and all eyes are on what comes next.

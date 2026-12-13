@@ -1,0 +1,35 @@
+# 012/015.u/001.tim — Rena takes the Night Raven
+3.00	では、行きます。	Then, here I go.
+3.01	緊急事態だ！	Emergency!
+3.02	匿名の犯行声明による事件が発生した。	An attack by an anonymous group.
+3.03	ただちに帰還せよ！	Return at once!
+3.04	ごめんなさい……わたしは行きます。	I'm sorry... I'm going.
+3.05	今ならまだ戻れます。大丈夫、気にしないで。	You can still turn back. Don't worry.
+3.06	ひとりで大丈夫だから……。	I'll be fine on my own...
+3.07	ついて来てくれるの？	You're coming with me?
+3.08	ありがとう……。	Thank you...
+3.09	データでは、この地点に……。	According to the data, it's here...
+3.10	こんな時、こんな所で	Why now, why here -
+3.11	どうしてゼネラルが出てくるのぉ！	why does General have to show up?!
+3.12	邪魔、邪魔……邪魔！	In my way... in my way... in my way!
+3.13	待て！	Wait!
+3.14	やはり、お前……レナか?!	So it is you... Rena?!
+3.15	誰？	Who's there?
+3.16	まさか、どうしてここに今、	No way... why, right here, right now,
+3.17	あなたなんかがいるの?!	would someone like you be here?!
+3.18	翼を取り戻しに来た。	I came to take back the wings.
+3.19	あれは私の……アナタのモノじゃない。	They're mine... not yours.
+3.20	また、そうやって……	There you go again...
+3.21	あなたは、いつも、そうやって……！	you always, always do this...!
+3.22	絶対、渡さない。もう。	I won't give it up. Not ever again.
+3.23	誰にもナイトレーベンは渡さない！	No one gets the Night Raven!
+c.00	偵察機の撃退を確認。	Recon planes driven off.
+c.01	ただちに帰還せよ。	Return to base at once.
+c.02	着陸します。	Landing.
+c.03	ディジョン……。	Dision...
+c.04	停戦空域にゼネラルリソースの	General Resource recon planes
+c.05	偵察機を確認した。	spotted in the ceasefire zone.
+c.06	攻撃してくるようなら反撃し、	If they attack, return fire
+c.07	制圧せよ！	and take them down!
+c.08	レーダーが新たな機影をキャッチ。	Radar has new contacts.
+c.09	ただちに迎撃態勢をとれ！	Move to intercept at once!

@@ -1,0 +1,9 @@
+# 348/001/000.u.tim
+3.00	命令を伝えます。	Relaying orders.
+3.01	不審な航路で索敵中の	We'll catch... and track
+3.02	ゼネラル偵察機を捕捉……追跡します。	a General recon plane on an odd route.
+3.03	今回は、敵機少数での確認任務の為、	With few enemies, it's a confirmation mission,
+3.04	わたしとあなただけで、との事です。	so it's only you and me.
+3.05	あ……これは、久しぶりに飛ぶ	Oh... it seems this is my rehab,
+3.06	わたしのリハビリって事みたいです。	flying again after a while.
+3.07	なので──よろしくお願いします。	So -- I'm counting on you.

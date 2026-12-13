@@ -1,0 +1,9 @@
+# 146/003/000.u.tim
+3.00	戦況が我々ゼネラルリソース優位に	Taking advantage of the war turning
+3.01	傾いているこの機に乗じ、	in General Resource's favor,
+3.02	ニューコムの航空基地を強襲する。	we will storm a Neucom air base.
+3.03	停戦下での作戦行動となるため、	As this operation breaks the ceasefire,
+3.04	攻撃開始後は、ニューコムはもとより	once it begins, fighting not just Neucom
+3.05	ＵＰＥＯとも交戦状態に入る事は	but UPEO as well
+3.06	まぬがれ得ない。	will be unavoidable.
+3.07	各員そのつもりで作戦に臨んでもらいたい。	Go in prepared for that.

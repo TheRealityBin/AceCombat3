@@ -1,0 +1,9 @@
+# 306/001/000.u.tim
+3.00	悪いな……緊急出動だ。	Sorry... emergency scramble.
+3.01	今回も俺達だけで処理する事になった。	Again it's down to just us two.
+3.02	ただ……まぁ、今となっては二人で十分だと	But... well, by now I think
+3.03	俺は思っている。	the two of us are plenty.
+3.04	しかし、現地は濃霧に	But the site seems to be
+3.05	閉ざされているらしい。	shrouded in thick fog.
+3.06	互いに連絡をとりながら、任務にあたろう。	Let's keep in touch as we work.
+3.07	では、後でな。	See you later.

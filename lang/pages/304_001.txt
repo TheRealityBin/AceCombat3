@@ -1,0 +1,25 @@
+# 304/001/000.u.tim
+3.00	パーク、か……。	Park, huh...
+3.01	奴の欲深さと身軽さには、	I can only marvel at his greed
+3.02	敬服するしかないな。	and his nimbleness.
+3.03	奴こそ、まさに人間の業そのものだ。	He is human sin incarnate.
+3.04	私利私欲──自分の地位の為なら、	Self-interest -- for his own position,
+3.05	治安維持の名を騙り、	he will claim to keep the peace,
+3.06	戦争という人殺しですら	and gladly use even the murder
+3.07	喜んで取り引きの材料にする。	that is war as a bargaining chip.
+3.08	ふっふっふ……。	Heh heh heh...
+3.09	人の欲とは、かくも愚かなものだと	Don't you think human greed
+3.10	思わないか？	is such a foolish thing?
+3.11	しかし、どんな人間も、己の肉体が滅ぶまで	But no human can escape that greed
+c.00	この欲からは逃れられないのだからな。	until their own body perishes.
+c.01	まさにこの世は生き地獄としか	This world can only be called
+c.02	言いようがない。	a living hell.
+c.03	私は、そんな全世界にはびこる	I must awaken the rotten people
+c.04	腐りきった連中を目覚めさせて	who infest this whole world.
+c.05	やらねばならない。	I have to.
+c.06	それは、ゼネラルの一社員としての	It is a noble purpose beyond my duties
+c.07	義務、業務を超越した崇高なる目的である。	and work as a General employee.
+c.08	キミにこんな事を話すのも、	I tell you this because this
+c.09	今回の作戦は通常の業務を	operation will go beyond
+c.10	逸脱した行動となるからだ。	ordinary duty.
+c.11	──近々、ニューコムでロケットの	-- Soon, at Neucom, a rocket's

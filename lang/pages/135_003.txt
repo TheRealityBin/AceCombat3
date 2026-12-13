@@ -1,0 +1,12 @@
+# 135/003/000.u.tim
+3.00	ゼネラルリソースとニューコムを	To mediate a ceasefire between
+3.01	一時停戦させた、	General Resource and Neucom,
+3.02	我がＵＰＥＯのクラークソン代表が、	UPEO's Director Clarkson will fly
+3.03	停戦調停のため、	to Cape Rainey
+3.04	専用機でレイニー岬に向かう事になった。	aboard the UPEO plane.
+3.05	エリックと共に同機の護衛を命ずる。	You and Erich will escort that plane.
+3.06	また、機内の護衛として	Fiona will accompany the Director
+3.07	フィオナが代表と同行する。	as on-board security.
+3.08	本作戦は極秘任務であるため、	As this is a top-secret mission,
+3.09	少数精鋭による隠密行動を旨とする。	a small elite team will act covertly.
+3.10	……以上。	...That is all.

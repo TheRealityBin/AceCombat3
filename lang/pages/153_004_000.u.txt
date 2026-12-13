@@ -1,0 +1,3 @@
+# 153/004/000.u.tim
+3.00	ニューコムの迎撃に成功した。	The Neucom interception succeeded.
+3.01	素早い作戦の遂行を評価する。	Your swift execution is commendable.

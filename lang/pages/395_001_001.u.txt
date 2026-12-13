@@ -1,0 +1,25 @@
+# 395/001/001.u.tim
+3.00	まだ政治が権力を握っていた頃の	Back when politics still held power,
+3.01	コンピュータ技術は、	computer technology
+3.02	人間の道具にすぎなかった。	was just a human tool.
+3.03	そして、私たちはＳＦ小説や映画、	And only in our fantasies - SF novels,
+3.04	テレビ・ゲームといった空想の中だけで、	films, video games - did we dream
+3.05	コンピュータや機械に人格を持たせて	of giving computers and machines
+3.06	ロボットやサイボーグといった	personalities, of robots
+3.07	夢を見ていた。	and cyborgs.
+3.08	しかし、未だに人間の複雑な感情を持った	But I have yet to meet a smart computer
+3.09	賢いコンピュータや人工生命には	or artificial life with complex
+3.10	私、お目にかかった事がない。	human emotions.
+3.11	それはなぜか？	Why is that?
+c.00	もともとの発想が間違ってた。	The original idea was wrong.
+c.01	──そう。まだ無から生命を創るのは、	-- Yes. Creating life from nothing
+c.02	神だけが出来る事。	is something only God can do.
+c.03	そうではなく、私たち人間の方が	Instead, if we humans become
+c.04	機械やコンピュータになるのなら	machines and computers,
+c.05	可能性がある。	then it's possible.
+c.06	──例えばだ。	-- For example.
+c.07	私はメガネをかけていますが、	I wear glasses, and
+c.08	これも考え方によっては	depending on how you see it,
+c.09	一部を機械化したサイボーグともいえる。	that makes me a partly mechanized cyborg.
+c.10	こうした人間の能力を補う為の機械群。	Machines that supplement human abilities.
+c.11	その延長にある究極の世界が、	The ultimate world at the end of that

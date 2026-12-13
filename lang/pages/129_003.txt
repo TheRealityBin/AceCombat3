@@ -1,0 +1,7 @@
+# 129/003/000.u.tim
+3.00	ニューコムの勢いは弱まってきたようだが	Neucom seems to be losing momentum,
+3.01	油断は出来ない。	but we can't let our guard down.
+3.02	そこで、今後の展開に備え、	To prepare for what comes next,
+3.03	ゼネラルリソースの部隊と	a joint training flight with
+3.04	共同の訓練飛行を行なう運びとなった。	General Resource units has been set.
+3.05	実戦ではないからといって手を抜くな！	It isn't real combat, but don't slack!

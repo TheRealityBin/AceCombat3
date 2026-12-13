@@ -1,0 +1,19 @@
+# 405/001/000.u.tim
+3.00	まったく用意周到な行動だな。	Very well prepared, I must say.
+3.01	当時、ゼネラルからニューコムへの独立を図ろうとした	Back then you got close to the group trying to break
+3.02	グループに接触。	away from General to form Neucom.
+3.03	公式だけの頭しか持たない科学バカたちに、	Clever, too, teaching those formula-only
+3.04	組織の取り引きってヤツを教えたのも巧い。	science geeks how organizations deal.
+3.05	しかし、科学バカどもは、ニューコムとして	But once the geeks officially left General
+3.06	正式にゼネラルから離れる事になると、	as Neucom, they started
+3.07	暗い過去を清算し始めた。	settling their dark past.
+3.08	そして、アンタは	And you were sold out
+3.09	ゼネラルを裏切った主犯として売られた。	as the ringleader who betrayed General.
+3.10	なぜこんなモノが…、誰だ。な、何者だ。	Why do you have this? Who... who are you?
+3.11	裏切り者には、復讐がよく似合う。	Revenge suits a traitor well.
+c.00	……どうだい。	...How about it?
+c.01	あんたの持ちゴマで、前時代のルールを	Care to join a revolution using your pieces
+c.02	ひねり潰す革命に参加してみる気はないか？	to crush the rules of the old age?
+c.03	……誰なんだ。	...Who are you?
+c.04	ディジョン。	Dision.
+c.05	……かつてゼネラルに殺された事のある男さ。	...A man General once killed.

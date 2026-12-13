@@ -1,0 +1,8 @@
+# 272/001/000.u.tim
+3.00	今日は、悪かったと思ってる。	I'm sorry about today.
+3.01	あんな事言うつもりじゃなかったんだ。	I didn't mean to say those things.
+3.02	もしよかったら、レナにも伝えてくれ。	Could you tell Rena that too?
+3.03	わかってるつもりだった。	I thought I understood.
+3.04	彼女のせいじゃないし、これは戦争だって。	It's not her fault; this is war.
+3.05	それでも俺、フィーの事……	But still, about Fi...
+3.06	もういい、忘れてくれ。	Never mind, forget it.

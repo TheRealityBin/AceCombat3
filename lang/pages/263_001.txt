@@ -1,0 +1,22 @@
+# 263/001/000.u.tim
+3.00	これから話す事とお願いは、	What I'm about to tell and ask you -
+3.01	聞いた後にあなたが賛成してくれても、	whether you agree after hearing it
+3.02	もしも反対したとしても、	or whether you're against it -
+3.03	何も尋ねないで、誰にも言わないで	please don't ask anything, don't tell
+3.04	黙っていてほしいんです。	anyone. Just keep it to yourself.
+3.05	それが、とても都合のいい話なのは、	I know very well that it's
+3.06	自分でもわかっています。	a very selfish thing to ask.
+3.07	でも、それでも他に頼める人も	But even so, I have no one else
+3.08	相談できる人も……いないから。	to ask or talk to... so
+3.09	聞いてください。	please, listen.
+3.10	それは、わたしにとって、	It's something as precious to me
+3.11	生きる意味と同じぐらい大切な物。	as my reason for living.
+c.00	──ナイトレーベン。	-- The Night Raven.
+c.01	それを探しに行きたいんです。	I want to go looking for it.
+c.02	前回の作戦で、私たち二人が偶然発見して、	It's tied to the facility we two found
+c.03	あなたが破壊してしまった施設に	by chance on the last mission,
+c.04	関係がある事です。	the one you destroyed.
+c.05	今は、それだけしか言えません。	That's all I can say for now.
+c.06	でも……一緒に来て欲しい。	But... I want you to come with me.
+c.07	もちろんこれは、無断行動で規約違反。	It's unauthorized, against the rules.
+c.08	それを知った上でも来てほしいんです。	I want you to come knowing that.

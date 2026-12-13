@@ -1,0 +1,25 @@
+# 384/001/002.u.tim
+3.00	今回、我々の警戒システムが	Our warning systems did not
+3.01	作動しなかったのは、	go off this time
+3.02	我々と着陸した戦闘機の	because the landing was fully
+3.03	パイロットとの間で、	planned, arranged in advance
+3.04	事前に連絡を取った上での、	between us and the pilot
+3.05	あくまで計画的な着陸だったからであり、	of the fighter that landed.
+3.06	ゼネラルの防空には	There is no problem at all,
+3.07	報道されているような問題は	as reported, with General's
+3.08	何も生じていませんので	air defense, so
+3.09	安心して下さい。	please rest assured.
+3.10	今回のゴタゴタは、	This mess started
+3.11	空港に設置されたカメラの捉えた映像が	when footage from an airport camera
+c.00	一部の報道機関に流出してしまったのが	leaked to some
+c.01	発端と言えるでしょう。	media outlets.
+c.02	我々としては、	We consider the leak
+c.03	このような映像が流出していた事こそ	of such footage to be
+c.04	大きな問題であると考えており、	the real problem, and are
+c.05	現在この原因を調査しています。	investigating its cause now.
+c.06	──という事は、この移籍劇は	-- So this defection
+c.07	最初から計画的なものだったんですか？	was planned from the start?
+c.08	ゼネラルリソースとしては、	For General Resource,
+c.09	ＵＰＥＯとの協力関係もあるワケですから、	since we work with UPEO,
+c.10	この移籍劇は極秘のうちに	we likely wanted this defection
+c.11	終わらせたかったのでしょう。	finished in secret.

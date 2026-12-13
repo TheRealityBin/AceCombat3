@@ -1,0 +1,9 @@
+# 137/003/000.u.tim
+3.00	ゼネラルリソースが	General Resource has attacked
+3.01	ニューコムの宇宙開発基地に対し攻撃を開始した。	Neucom's space development base.
+3.02	ロケット発射準備の隙を	It appears to be a move to strike
+3.03	突く作戦と思われる。	during launch preparations.
+3.04	我々ＵＰＥＯはニューコムの要請を受け、	At Neucom's request, UPEO will
+3.05	同基地の防衛にあたる。	defend the base.
+3.06	ただちに出撃し、	Scramble at once and stop
+3.07	ゼネラルリソースの侵攻を阻止せよ。	the General Resource invasion.

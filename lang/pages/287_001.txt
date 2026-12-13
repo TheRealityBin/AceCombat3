@@ -1,0 +1,25 @@
+# 287/001/000.u.tim
+3.00	最初に断っておく。	Let me say this first.
+3.01	このメールは、	This mail is compressed
+3.02	我が社のデフォルトではない暗号で	and sent with a cipher that is
+3.03	圧縮して送っている。	not our company's default.
+3.04	というのは、メガフロートの一件で、	That's because detailed search results
+3.05	私が手に入れた情報について、	are in on the information I obtained
+3.06	詳しい検索結果が出たのだ。	in the Megafloat affair.
+3.07	それによると以前、ゼネラル側が	They confirm that General once secretly
+3.08	極秘のうちにＵＰＥＯに譲渡していた	handed over to UPEO
+3.09	特殊兵器の存在が確認された。	a special weapon.
+3.10	その兵器の存在は、	That weapon seems to be
+3.11	忌まわしい過去のようなものらしいのだが、	something of a cursed past, but
+c.00	現在の我々──いや私にとって、	for us now -- no, for me -
+c.01	来たるべき未来世界を築く為に	I sense it could be a useful power
+c.02	有益な力である可能性を感じる。	for building the world to come.
+c.03	もちろんこの事実の発覚は、	Of course, for General's leadership,
+c.04	ゼネラルの上層部にとっては	this coming to light is a past
+c.05	触れられたくない過去だ……。	they'd rather not have touched...
+c.06	しかし、連中にとっての過去が、	But if their past can become
+c.07	我々の未来になるのなら、	our future,
+c.08	私は手に入れたい。	I want it.
+c.09	──そう。	-- Yes.
+c.10	あえて私は、今回、ゼネラルの公式任務とは	This time I intend to deliberately act
+c.11	離れた行動に出ようと思っている。	outside General's official orders.

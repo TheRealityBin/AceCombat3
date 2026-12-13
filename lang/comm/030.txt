@@ -1,0 +1,38 @@
+# 030/015.u/001.tim — General route: space launch, Keith blacks out
+3.00	ＲＦ－１２Ａ２、射出準備クリア。	RF-12A2, clear for launch.
+3.01	射出！	Launch!
+3.02	高度５０……高度１００……高度１５０……	Alt 50... Alt 100... Alt 150...
+3.03	高度２００……高度２５０……高度３００。	Alt 200... Alt 250... Alt 300.
+3.04	ブースター分離……高度３５０……機体安定確認。	Booster off... Alt 350... airframe stable.
+3.05	迎撃態勢を取れ！	Move to intercept!
+3.06	風の乗り心地はどうだ？	How do you like riding the wind?
+3.07	上空からの眺めは、さぞかし爽快だろう！	The view from up there must be grand!
+3.08	ちっ、上をとられた！	Tch, they've got the high ground!
+3.09	まずったかっ。	Did I screw up?
+3.10	くそっ、墜ちるかよっ……この俺がっ！	Damn, I won't go down... not me!
+3.11	誰か、頼む……後ろの！	Someone, please... on my six!
+3.12	うおぉぉぉっ。	Whoaaaa!
+3.13	キースっ！　ブラック・アウトか?!	Keith! Did you black out?!
+3.14	高々度攻撃機から子機が発射された。	The high-alt attacker launched drones.
+3.15	これらに十分注意し、迎撃態勢を取れ。	Watch them closely and intercept.
+3.16	すまんっ、フォロー頼む！	Sorry, cover me!
+3.17	いや、駄目だ。自力で何とか逃げ切れ、キース。	No. Get yourself out of it, Keith.
+3.18	作戦は、あの上空の奴を墜とす事を優先する。	Priority is downing the one up there.
+3.19	んっ、わかったよ。	Mm, fine.
+3.20	いや、墜ちる！	No, I'm going down!
+3.21	くっ……もう大丈夫だ。	Ugh... I'm okay now.
+3.22	すまなかった。	Sorry about that.
+3.23	オマエに大きな借りが一つ、出来ちまったな。	Guess I owe you big for that one.
+3.24	これより帰還する。	Returning to base.
+c.00	キース……らしくもないな。	Keith... that's not like you.
+c.01	悪かったな。	Sorry.
+c.02	どうやら自力で生き残らせてもらったようだな。	Seems I had to survive on my own.
+c.03	みんな、すまなかった。	Sorry, everyone.
+c.04	らしくないセリフだな、キース。	Not like you to say that, Keith.
+c.05	これより帰還する。	Returning to base.
+c.06	作戦任務終了。	Mission complete.
+c.07	着艦を許可する。	You are cleared to land on deck.
+c.08	では、着陸する。	Then I'll land.
+c.09	ふ……フッフフフハハっ！	Heh... hehehe, hahaha!
+c.10	高度５０……高度１００……高度１５０……	Alt 50... Alt 100... Alt 150...
+c.11	高度２００……高度２５０……高度３００。	Alt 200... Alt 250... Alt 300.

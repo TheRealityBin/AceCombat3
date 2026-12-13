@@ -1,0 +1,25 @@
+# 390/001/000.u.tim
+3.00	──今日は、	-- Today,
+3.01	予定されていた内容を大幅に変更して、	we're greatly changing our schedule
+3.02	現在ＮＵＮ──	to bring you live coverage of
+3.03	新国際連合本部で行われている	UPEO chief Gilbert Park's
+3.04	ＵＰＥＯ代表ギルバート・パーク氏の	emergency press conference, now under way
+3.05	緊急記者会見の模様を	at the headquarters of the NUN --
+3.06	生中継でお送りします。	the Neo United Nations.
+3.07	今回の会見は、ますます激化する	The conference was called to make clear
+3.08	最近のゼネラルリソースと	UPEO's position on the ever-intensifying
+3.09	ニューコムの紛争に対して、	conflict between General Resource
+3.10	ＵＰＥＯとしての立場を明確にする為に	and Neucom,
+3.11	開かれたもので、	and to respond
+c.00	今では半ば形骸化してしまっている	to the many public protests against
+c.01	治安維持活動に対し、	peacekeeping that has become
+c.02	一般から多数寄せられている抗議に	an empty shell --
+c.03	答えるかたちで──	in response to them --
+c.04	あっ！中継が繋がったようです。	Oh! We seem to be connected.
+c.05	では、ご覧ください。	Please watch.
+c.06	よって、皆さん良くご存じのように、	So, as you all well know,
+c.07	今や両社間の争いは	the dispute between the two companies
+c.08	既に紛争というレベルを超え、	has gone beyond mere conflict
+c.09	ＵＳＥＡ全土に広がっております。	and spread across all of USEA.
+c.10	もはや我々ＵＰＥＯのような、	Peacekeeping under NUN jurisdiction,
+c.11	ＮＵＮ管轄に属する治安維持活動では	like that of us at UPEO, can no longer

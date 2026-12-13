@@ -1,0 +1,17 @@
+# 336/001/000.u.tim
+3.00	今のニュース……ウロボロスって、	That news just now... is Ouroboros
+3.01	姉さんの言ってた奴なの？	what my sister was talking about?
+3.02	まさか本当に、こんな事始めるなんて……。	I can't believe they really started this...
+3.03	確かに私もニューコムだけじゃなくて、	Sure, I can't trust Neucom, or General,
+3.04	ゼネラルもＵＰＥＯだって	or UPEO for that matter,
+3.05	信じられないけど……。	but...
+3.06	だからって、こんなテロもどきの戦いで	does she really think a terror-like war
+3.07	この世界が、歴史が本気で変わるとでも	like this will truly change the world,
+3.08	思ってるの!?	change history?!
+3.09	──馬鹿みたい！	-- That's stupid!
+3.10	私、姉さんと一緒にいたかったから	I only stayed here because
+3.11	ここに残ってたのに……。	I wanted to be with her...
+c.00	私、必ず彼女を連れ戻すつもり。	I'm going to bring her back, no matter what.
+c.01	あなたにも助けてほしい。	I want you to help me.
+c.02	きっとわかってくれるって	I still believe
+c.03	今でも信じてる。	you'll understand.

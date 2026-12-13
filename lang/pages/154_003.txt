@@ -1,0 +1,6 @@
+# 154/003/000.u.tim
+3.00	ニューコムのミサイル基地の情報をキャッチした。	We've got word of a Neucom missile base.
+3.01	これを探し出して破壊せよ！	Find it and destroy it!
+3.02	霧深い峡谷に隠されたミサイル基地は	Hidden in a foggy canyon, the base
+3.03	探し出すのに困難が予想される。	will likely be hard to find.
+3.04	十分注意して任務に臨んでほしい。	Approach the mission with great care.

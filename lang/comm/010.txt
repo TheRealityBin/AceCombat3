@@ -1,0 +1,7 @@
+# 010/015.u/001.tim
+3.00	航空基地と飛行部隊の防衛は	Defense of the air base and squadron
+3.01	ほぼ完了した。	is nearly complete.
+3.02	しかし、	However,
+3.03	増援部隊の接近を確認している。	enemy reinforcements are approaching.
+3.04	作戦を変更し、	Change of plan:
+3.05	この増援部隊の侵攻を阻止せよ。	stop the reinforcements' advance.

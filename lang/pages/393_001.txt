@@ -1,0 +1,21 @@
+# 393/001/000.u.tim
+3.00	ご覧いただけますでしょうか!?	Can you see this?!
+3.01	これが、あのメガフロートの現在の姿です。	This is what the Megafloat looks like now.
+3.02	私、全く信じられません。	I simply can't believe it.
+3.03	まだ黒煙が上がっています。	Black smoke is still rising.
+3.04	まるでこの世の終わりのようです。	It's like the end of the world.
+3.05	しかし、どうやら戦闘自体の方は	But the fighting itself seems
+3.06	終結に向かっている模様です。	to be coming to an end.
+3.07	先程の情報では、	Earlier reports said
+3.08	すでにクーデター側は壊滅状態で、	the coup side is already shattered,
+3.09	各地で投降しているとの……あ、あれ？	surrendering everywhere... huh, what's that?
+3.10	ちょっと待ってください。	Wait a moment.
+3.11	カメラさん、ズームして！	Camera, zoom in!
+c.00	あそこ……ほら！	Over there... look!
+c.01	え……ズーム出来ないの!?	What... you can't zoom?!
+c.02	あぁっ、ほら、あっ！	Aah, look, ah!
+c.03	たった今、	Just now,
+c.04	正体不明の銀色の……しかも沢山──。	unidentified silver... and lots of them --.
+c.05	くそ、何だ!?　おい、こっち来るぞ！	Damn, what?! Hey, they're coming this way!
+c.06	逃げろ！　ほら、来てるだろ！　右だ！	Run! Look, they're coming! Right side!
+c.07	あっ……何か撃った!!	Ah... it fired something!!

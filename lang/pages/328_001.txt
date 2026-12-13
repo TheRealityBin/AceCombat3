@@ -1,0 +1,16 @@
+# 328/001/000.u.tim
+3.00	えー、また居ないみたいなので	Um, you seem to be out again,
+3.01	メールで残します。	so I'll leave a mail.
+3.02	実は、相談したい事があって……。	There's something I want to ask you...
+3.03	といっても、いつもの事なんだけど。	well, it's the usual thing.
+3.04	シンシア姉さんの事で……。	It's about my sister Cynthia...
+3.05	実は、電脳化の被験者リストに	I happened to find her name on
+3.06	彼女の名前を偶然見つけたんだけど。	the list of cyberization test subjects.
+3.07	科学やコンピュータの世界に対して	There's nothing wrong with dreaming
+3.08	夢を持つのは、別に悪いことじゃないし、	about science and the computer world,
+3.09	だから、ニューコムを彼女が	and I know that's why
+3.10	選んだのも知っている。	she chose Neucom.
+3.11	だけど……まだ実験段階の技術を	But... why does she have to go and
+c.00	なんでわざわざ姉さんが受ける必要が	undergo a technique still in
+c.01	あるのって。	the experimental stage?
+c.02	──どうしたらいい？	-- What should I do?

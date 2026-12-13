@@ -1,0 +1,14 @@
+# 311/001/000.u.tim
+3.00	くそ……くそ。	Damn... damn.
+3.01	やっぱり、俺の予感が当たっちまった。	My hunch was right after all.
+3.02	それにしてもディジョンの奴、	But Dision - where the hell
+3.03	これからどこへ行くっていうんだ。	does he think he's going now?
+3.04	まさか、ニューコムにでも	Don't tell me he means
+3.05	転職する気じゃねぇだろうな。	to switch to Neucom.
+3.06	チーム解散とか抜かしやがって	"The team's finished," he says -
+3.07	こっちはな、とっくの昔に	I've been thinking that
+3.08	そう思ってたってなぁ。	for ages already.
+3.09	──相棒。	-- Partner.
+3.10	くそ……くそぉ！	Damn... damn it!
+3.11	何が起こってんだ！　誰か教えてくれ！	What's going on?! Somebody tell me!
+c.00	モヤモヤしてしょうがねぇ！	This is driving me nuts!

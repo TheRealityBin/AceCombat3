@@ -1,0 +1,13 @@
+# 291/001/000.u.tim
+3.00	おい、オマエ……。	Hey, you...
+3.01	ちゃんとメール見てんのか!?	Are you even reading your mail?!
+3.02	これで、いよいよニューコムの連中も	Now the Neucom lot will finally
+3.03	本気でかかってくるだろうからな。	come at us for real.
+3.04	もうちょっと手際よくかませ。	Hit them a bit more efficiently.
+3.05	まだまだ思い切りが足りない。	You still don't commit enough.
+3.06	機銃でも気合で当てろ。	Hit them with guns on guts alone.
+3.07	ただ、ま……ディジョンが	Still... for a mission without
+3.08	いなかったって割には、上出来だった。	Dision, not bad at all.
+3.09	この次は、バシッと決めろよ。	Next time, nail it.
+3.10	しかし……なぁ。	But... man.
+3.11	奴はどこで油売ってんだか。	Where is he goofing off, anyway?

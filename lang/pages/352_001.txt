@@ -1,0 +1,17 @@
+# 352/001/000.u.tim
+3.00	さて、キミたちＳＡＲＦが心血を注いできた	I thank you of SARF for all the work
+3.01	活躍には感謝している。	you have poured your hearts into.
+3.02	今までの我々は平和などという	Until now, we sought an ambiguous,
+3.03	曖昧で見えない心の報酬を求めていた為、	invisible reward of the heart called peace,
+3.04	無益な血を流した者も多く、	so many shed blood in vain,
+3.05	苦しいときもあったはずだ。	and there were hard times.
+3.06	しかし、今日……そんな時代は	But today... that era
+3.07	あっけなく幕を閉じた。	came to an abrupt close.
+3.08	そして、ここからは、私から個人的に	And now, personally, I offer a word
+3.09	ＳＡＲＦ所属のエース諸君に言葉を贈ろう。	to the aces of SARF.
+3.10	今こそ立ち上がり、	Now is the time to stand
+3.11	我々の革命に参加したまえ。	and join our revolution.
+c.00	本日をもってＳＡＲＦは解散。	As of today, SARF is dissolved.
+c.01	ウロボロスの革命家であり、	Even under the command of
+c.02	指導者アビサル・ディジョンの	Abyssal Dision, revolutionary
+c.03	指揮下にでも……。	and leader of Ouroboros...

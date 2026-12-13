@@ -1,0 +1,13 @@
+# 140/003/000.u.tim
+3.00	ゼネラルリソースの内紛が、	General Resource's internal strife
+3.01	両社の全面戦争へ	may now escalate into all-out
+3.02	発展する可能性が出てきた。	war between the two companies.
+3.03	大事に至る前に兵器工場を攻撃し、	Before it gets serious, attack their arms
+3.04	ゼネラルリソースの行動を牽制する。	plant to keep General in check.
+3.05	なお、本作戦では実戦投入テストを兼ねて、	This mission doubles as a combat test:
+3.06	新たに配備されたニューコム製戦闘機	you will fly the newly deployed
+3.07	『オルシナス』に搭乗してもらう。	Neucom fighter "Orcinus".
+3.08	またレーダー網の撹乱用に	The ECM air carrier "Sphyrna" will
+3.09	ＥＣＭ空中空母『スフィルナ』を同行させ、	come along to disrupt their radar,
+3.10	ジャミングとの同時攻撃を展開する。	attacking together with the jamming.
+3.11	……以上、諸君の健闘を祈る。	...That is all. Good luck to you.

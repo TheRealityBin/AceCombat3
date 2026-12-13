@@ -1,0 +1,24 @@
+# 334/001/000.u.tim
+3.00	久しぶりだな。	It's been a while.
+3.01	キミがＵＰＥＯにいた頃に、	You remember I once invited you,
+3.02	一度誘った事を覚えているだろう？	back when you were at UPEO?
+3.03	──よく来てくれた。	-- I'm glad you came.
+3.04	実はあの頃から、	In fact, this revolution was
+3.05	この革命は計画されていた。	planned even back then.
+3.06	その時から、キミは	From that moment on,
+3.07	もう私の手の中にいたというワケだ。	you were already in my hands.
+3.08	キミもわかっただろう。	You understand now, surely.
+3.09	ＵＰＥＯもニューコムも、	UPEO and Neucom were, in the end,
+3.10	所詮は同じ穴のムジナだった	birds of a feather
+3.11	──という事なのだよ。	-- that's all there is to it.
+c.00	治安維持だの、科学選民だのと	Keeping the peace, a scientific elite -
+c.01	色々と御託だけは並べるが、	they spout all kinds of drivel,
+c.02	実行力のない臆病な連中。	cowards with no power to act.
+c.03	だがな、私は違う。	But I am different.
+c.04	私には恐れるものなど、何もない。	I fear nothing.
+c.05	くっ……くっくっくっ！	Heh... heh heh heh!
+c.06	世界は既に私を認めたようなものだ。	The world has all but accepted me.
+c.07	さぁ、世間を見返してやろう。	Now, let's show the world.
+c.08	今まで私を馬鹿にしてきた奴らを	Let's offer up as a blood sacrifice
+c.09	血祭りにあげてやろうじゃないか。	all those who have mocked me.
+c.10	──肉体に固執した人類など滅びてしまえ！	-- Let a humanity clinging to flesh perish!

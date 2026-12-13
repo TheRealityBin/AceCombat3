@@ -1,0 +1,12 @@
+# 290/001/000.u.tim
+3.00	よう、相棒。	Hey, partner.
+3.01	──またいないのか。	-- Not here again?
+3.02	まぁいいけど。	Well, whatever.
+3.03	今回は、ご苦労だった。	Good work this time.
+3.04	全く、いいコンビネーションだったな。	That was some fine teamwork.
+3.05	これなら、奴がまた無断欠勤しても安心だ。	Now I can relax if he skips out again.
+3.06	それにしても、最近のディジョンは	Still, Dision's been
+3.07	どっかおかしいんだ。	acting weird lately.
+3.08	オマエ、心あたりないか。	Any idea why?
+3.09	ま、奴の事だから……どっかで女とでも	Well, knowing him... he's probably
+3.10	イチャついてるんだろうけどな。	off canoodling with some woman.

@@ -1,0 +1,8 @@
+# 020/015.u/001.tim — Erich: this is a real war
+3.00	こりゃ、本物の戦争だ！	This is a real war!
+3.01	でも、戦うしか……。	But all we can do is fight...
+3.02	何がＵＰＥＯだ……！	Some UPEO this is...!
+3.03	人殺し以外に、	Besides killing people,
+3.04	何が出来るっていうんだ。	what can we even do?
+3.05	レーダーが新たな機影をキャッチ！	Radar has new contacts!
+3.06	総数不明、警戒せよっ！	Numbers unknown, stay alert!

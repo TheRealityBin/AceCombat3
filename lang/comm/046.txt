@@ -1,0 +1,19 @@
+# 046/015.u/001.tim — Neucom route: shuttle escort
+3.00	シャトルには当然、武器がないので	The shuttle has no weapons,
+3.01	我々が盾になるつもりで。	so we act as its shield.
+3.02	出ます！	Taking off!
+3.03	横にだけじゃなくて、	Let's spread out vertically,
+3.04	縦にも展開して護衛しましょ。	not just side by side.
+3.05	行きます！	Here I go!
+3.06	シャトルを肉眼でも確認。	Shuttle in visual range.
+3.07	あっちのお出迎えも上がってきた！	Their welcoming party is up too!
+3.08	大至急、救援を請うっ！	Urgent, request assistance!
+3.09	エンジン部直撃！	Direct hit to the engines!
+3.10	着陸不能、墜落するぅっ！	Can't land, we're going down!
+3.11	盾になると言ったでしょう！	I said we'd be its shield!
+3.12	護衛に成功しました。	Escort successful.
+3.13	引き続き残存兵力を掃討してください。	Please keep mopping up the remainder.
+3.14	さぁ、でしゃばりどもの始末！	Now, deal with the busybodies!
+3.15	後は蹴散らすだけ！	All that's left is to scatter them!
+3.16	任務完了。我々も帰還する。	Mission complete. We're heading back.
+3.17	シャトルに続いて着陸。	Landing after the shuttle.

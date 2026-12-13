@@ -1,0 +1,9 @@
+# 267/001/000.u.tim
+3.00	大丈夫か。	You okay?
+3.01	それにしたって、	Even so, against one-off terror
+3.02	その場限りのテロが相手じゃ、	like that, there's not much
+3.03	俺たちにもどうしようもないよな。	even we can do, right?
+3.04	紛争がやっと沈静化してきたと	Just when I thought the conflict
+3.05	思ったらこれだ。	was finally calming down.
+3.06	ま、お互い、休める時に	Well, let's both rest up
+3.07	しっかり休もうや。	while we can.

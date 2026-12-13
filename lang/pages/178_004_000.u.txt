@@ -1,0 +1,3 @@
+# 178/004/000.u.tim
+3.00	ウロボロスの戦力を低下させる事に成功しました。	We have weakened Ouroboros's forces.
+3.01	しかし、スフィルナはまだ落ちていません！	But the Sphyrna has not fallen yet!

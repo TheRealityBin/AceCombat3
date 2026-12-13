@@ -1,0 +1,7 @@
+# 025/015.u/001.tim — General route: Neucom strike
+3.00	さぁ、ニューコムの力とやらを	Now, let's go see this
+3.01	見に行こうか！	"power of Neucom"!
+3.02	ニューコム戦闘部隊の離陸を確認！	Neucom fighters are taking off!
+3.03	施設を含め、これら全てを破壊せよ。	Destroy them all, facilities included.
+3.04	ＵＰＥＯの雑魚など気にするな。	Never mind the UPEO small fry.
+3.05	……もう、キミはゼネラルだろう！	...You're with General now, aren't you!

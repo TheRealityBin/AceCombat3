@@ -1,0 +1,5 @@
+# 052/015.u/001.tim — 
+3.00	逃げたコウモリを追う！	Chasing the escaped bat!
+3.01	これで終わりにするっ。	I'll end it with this.
+3.02	また素早くなった?!	It got faster again?!
+3.03	どこ……?!	Where...?!

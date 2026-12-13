@@ -1,0 +1,10 @@
+# 293/001/000.u.tim
+3.00	もう格納庫はチェックしたか？	Checked the hangar yet?
+3.01	俺達の部署に新しい２タイプの戦闘機が	Two new types of fighter
+3.02	届いているそうだ。	arrived for our section.
+3.03	まぁ……これまでの戦闘機でも十分だったが、	Well... the old ones were fine,
+3.04	これからの戦いに備えて、	but for the fights ahead
+3.05	新装備の機体を試しておくべきだな。	we should try out the new gear.
+3.06	いやいや……技術部の連中も、	My, my... the tech guys must be
+3.07	本腰いれてきたようだな。	getting serious too.
+3.08	奴等のデータ採集でも手伝ってやるとするか。	Guess I'll help them collect some data.

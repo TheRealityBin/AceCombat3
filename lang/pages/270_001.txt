@@ -1,0 +1,21 @@
+# 270/001/000.u.tim
+3.00	今回の速やかな任務遂行には、	I am truly grateful for the swift
+3.01	心から感謝している。	completion of this mission.
+3.02	そして、同僚の死は、	And the death of a colleague
+3.03	あくまでも哀しむべき事である。	is something to be mourned.
+3.04	そこで私は、	For her sake and that of her
+3.05	彼女自身や残された家族の為にも	surviving family, I have
+3.06	ＵＰＥＯ側から、	already decided that UPEO
+3.07	今後一切彼女の行なったスパイ行為について	will never again mention
+3.08	何も言及しない事を既に決定した。	the spying she did.
+3.09	彼女は優秀だった。	She was excellent.
+3.10	しかし、事故で死んだ。	But she died in an accident.
+3.11	私もキミも同僚の思い出には、	For our memories of a colleague,
+c.00	それだけで十分だ。	that is enough for us both.
+c.01	……いいな？	...Understood?
+c.02	ところで、今後は今まで以上に	Incidentally, there will be more
+c.03	キミの力が必要になる機会も	occasions than ever when
+c.04	増えてくる事だろう。	we need your skills.
+c.05	私は、働きに見合った待遇を	I believe in rewarding work
+c.06	惜しまない主義だ。	as it deserves.
+c.07	──期待している。	-- I'm counting on you.

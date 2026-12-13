@@ -1,0 +1,12 @@
+# 033/015.u/001.tim — General route: silo in the fog, cruise missile
+3.00	まったく、何も見えやしない。	Jeez, I can't see a thing.
+3.01	そっちは大丈夫か？	You okay over there?
+3.02	サイロは霧の中だ。	The silo is in the fog.
+3.03	峡谷に潜り込んで叩け！	Dive into the canyon and hit it!
+3.04	残った施設の一箇所から射出された熱源を確認！	Heat source launched from a remaining site!
+3.05	長距離巡航ミサイルだと思われる。	Likely a long-range cruise missile.
+3.06	被害が及ぶ前に、大至急ミサイルを撃ち落とせ。	Shoot it down before it does damage!
+3.07	くそっ、こっちは俺に任せてくれ！	Damn, leave this to me!
+3.08	オマエはミサイルを追ってくれ！	You go after the missile!
+3.09	おい……マジかっ?!	Hey... seriously?!
+3.10	くっ、間にあわねぇ！	Ugh, we won't make it!

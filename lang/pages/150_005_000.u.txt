@@ -1,0 +1,3 @@
+# 150/005/000.u.tim
+3.00	目標の破壊に成功。	Target destroyed.
+3.01	ニューコムの生産ラインを大きく撹乱する事が出来た。	Neucom's production line is badly disrupted.

@@ -1,0 +1,25 @@
+# 394/001/001.u.tim
+3.00	整理したいと思います。	let's sum up.
+3.01	代表を乗せたＵＰＥＯ専用機からの無線を	Neucom received a radio call from the UPEO
+3.02	ニューコムが受けたのが、	plane carrying the Director
+3.03	本日の午前１１時頃。	at about 11 a.m. today.
+3.04	同機は、明日からレイニー岬で	The plane, carrying the Director
+3.05	開催される	to the Meriton détente talks
+3.06	メリトン地域緊張緩和協議会へ	opening tomorrow at Cape Rainey,
+3.07	出席する代表を乗せ、	was en route to Cape Rainey airport
+3.08	ケイプ・レイニー空港へ向かう途中、	when, over the Rampart mountains,
+3.09	ランパート山脈地区上空で	it was attacked by fighters believed
+3.10	ゼネラルリソース所属と思われる	to belong to General Resource
+3.11	戦闘機からの攻撃を受け、	and its escorts
+c.00	同機の護衛機と交戦状態に。	engaged them.
+c.01	その直後、同機は続いてあらわれた	Right after, it seems the plane was
+c.02	ＵＰＥＯ所属らしい別部隊からも	also attacked by another unit,
+c.03	攻撃された模様……。	apparently from UPEO...
+c.04	そして、同機と護衛機は	The plane and its escorts then
+c.05	コースをニューコム制空権へと変更。	changed course into Neucom airspace
+c.06	午後４時、デニス空港に	and made an emergency landing
+c.07	緊急着陸したのです。	at Dennis Airport at 4 p.m.
+c.08	ニューコム側の情報筋ではこの事件を、	Neucom sources say the incident
+c.09	かねてから穏健派として	was aimed at assassinating
+c.10	ニューコムとも友好関係にあった	Director Clarkson, a longtime moderate
+c.11	クラークソン代表を暗殺する目的で	on friendly terms with Neucom,

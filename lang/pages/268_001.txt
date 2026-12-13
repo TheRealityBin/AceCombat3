@@ -1,0 +1,25 @@
+# 268/001/000.u.tim
+3.00	あ……あの。	Um... hey.
+3.01	ここだけの話ってやつ、	Can I tell you something
+3.02	ここでしてもいいかな？	just between us?
+3.03	私、ここのところ、	There's something I've been
+3.04	ずっと悩んでる事があって。	worrying about lately.
+3.05	ね……聞いてもらうだけでいい。	You... only have to listen.
+3.06	少し勝手に喋らせて？	Let me ramble a bit, okay?
+3.07	実は、私にとって	It's about my sister,
+3.08	たった一人の肉親といえる姉の事。	the only family I really have.
+3.09	両親を失ってから、	After we lost our parents,
+3.10	どんどん二人で会う事が	we saw each other
+3.11	少なくなっていったんだけど。	less and less.
+c.00	最近になって連絡が来て、	Recently she got in touch and
+c.01	突然、私にＵＰＥＯを	suddenly told me to
+c.02	辞めろって言い出して……。	quit UPEO...
+c.03	そうそう。	Oh, right.
+c.04	実は、姉さん──今ニューコムにいて、	My sister -- she's at Neucom now,
+c.05	お互いがいつ殺し合う事になるかもしれない	and she doesn't want us to be on sides
+c.06	関係でいたくないって。	that might end up killing each other.
+c.07	確かにそれは私もそう。	I feel the same, of course.
+c.08	けど、今はまだＵＰＥＯというか	But I don't want to leave UPEO,
+c.09	ＳＡＲＦを抜けてしまいたくもないから。	or rather SARF, just yet.
+c.10	で、チームのあなたに──。	So, to you, my teammate --.
+c.11	あ……誰か来た。	Oh... someone's here.

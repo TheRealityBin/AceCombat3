@@ -1,0 +1,11 @@
+# 141/003/000.u.tim
+3.00	緊急事態だ！	Emergency!
+3.01	ゼネラルリソースとニューコムが全面戦争に突入した。	General and Neucom are now at all-out war.
+3.02	都市防衛のため、侵攻するすべての勢力を撃退せよ。	Defend the city: repel every invading force.
+3.03	現在、戦闘空域は非常に混乱しており	The combat airspace is in chaos;
+3.04	報道ヘリなども飛行している。	news helicopters are flying too.
+3.05	任務遂行に際し、これら民間機には十分注意する事。	Take great care with these civilian craft.
+3.06	なお、今回の任務より	From this mission on, you will fly
+3.07	最新鋭機『ベルクト』に搭乗してもらう。	the state-of-the-art "Berkut".
+3.08	諸君の働きに期待する。	We expect great things of you.
+3.09	……以上。	...That is all.

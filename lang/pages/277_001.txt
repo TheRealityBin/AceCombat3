@@ -1,0 +1,13 @@
+# 277/001/000.u.tim
+3.00	だけど……ね。	But... you know.
+3.01	わたし、少しわかった。	I understand a little now.
+3.02	今までずっとわたしにとって翼が、	I always thought my wings
+3.03	心のすべてだと思っていたんだ。	were all of my heart.
+3.04	でも、それは違うよね。	But that's not true, is it.
+3.05	わたしが人間でいる限り	As long as I'm human,
+3.06	心はちゃんとここにあるって。	my heart is right here.
+3.07	だから……これからわたし、	So... from now on,
+3.08	少し強くなろうと思う。	I'm going to try to be a bit stronger.
+3.09	翼がなくても空は飛べるってね。	You can fly even without wings.
+3.10	今日は、聞いてくれて……	Thank you for listening
+3.11	ありがとう。	today...

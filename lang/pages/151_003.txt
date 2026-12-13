@@ -1,0 +1,8 @@
+# 151/003/000.u.tim
+3.00	先の作戦に対し	Neucom has launched a counterattack
+3.01	ニューコムが報復攻撃を展開してきた。	in retaliation for our last operation.
+3.02	既に先発隊が迎撃に向かったが、	An advance team went to intercept, but
+3.03	敵の高々度攻撃機を相手に苦戦を強いられている。	is struggling against their high-alt attacker.
+3.04	そこで、増援部隊として	So you will sortie as reinforcements
+3.05	新たに用意した特殊機体で出撃、	in a specially prepared aircraft
+3.06	この高々度攻撃機を撃墜してもらいたい。	and shoot down the high-alt attacker.

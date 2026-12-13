@@ -1,0 +1,19 @@
+# 310/001/000.u.tim
+3.00	なぁ、ナシメントの件	Hey, the Nascimento thing -
+3.01	──どっかおかしくないか？	-- isn't something off about it?
+3.02	ここ最近、まるで誰かが	Lately it really looks like someone
+3.03	俺達とニューコムをどうにかして	is trying to drag us and Neucom
+3.04	全面戦争に持っていきたがっている	into an all-out war,
+3.05	としか思えない。	by any means.
+3.06	まったく誰が、何の為にこんな事を。	Who on earth, and why?
+3.07	どう考えたってこんな偶然が、	No matter how you look at it, coincidences
+3.08	何度も続くなんておかしいんじゃないか。	this many times in a row are strange.
+3.09	なぁ、そう思うだろ？	Hey, don't you think?
+3.10	もちろん俺たちが、幾らそんな事を言っても	Of course, no matter what we say,
+3.11	ただの戦闘機乗りにゃ、	it's not like a mere fighter jock
+c.00	世界が変えられるって	can change
+c.01	ワケでもないだろうけどな。	the world.
+c.02	おう……そうだ、今回の任務は	Oh... right, this mission Dision's
+c.03	久しぶりにディジョンもそろって登場だ。	showing up too, for once.
+c.04	だから、色々あるけど……	So, there's a lot going on, but...
+c.05	ま、楽しくやろうぜ。	let's have fun with it.

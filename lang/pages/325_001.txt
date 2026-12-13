@@ -1,0 +1,11 @@
+# 325/001/000.u.tim
+3.00	まだ、帰ってませんか。	Not back yet?
+3.01	シャトルの件……	About the shuttle...
+3.02	何とか彼らが降りられてよかった。	I'm glad they managed to land.
+3.03	これでニューコムが続けてきた	This way the space experiments
+3.04	宇宙での実験は無駄にならなかったし、	Neucom has done weren't wasted,
+3.05	ただゼネラルの始末にちょっと	though it's a shame we fumbled
+3.06	モタついたのは、残念。	dealing with General a bit.
+3.07	今日のフライト・データを私なりに考えて	I'll think over today's flight data
+3.08	今度、伝えます。	and tell you next time.
+3.09	次の出撃時に参考にして。	Use it on your next sortie.

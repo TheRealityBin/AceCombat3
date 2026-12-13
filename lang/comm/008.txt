@@ -1,0 +1,27 @@
+# mission texture 008/015.u/001.tim — Keith's training flight, Neucom chemical test
+3.00	さて、ＵＰＥＯの若造！	Well now, UPEO rookie!
+3.01	ゼネラルのエースについて来られるか?!	Can you keep up with General's ace?!
+3.02	……ま、見せてくれ。	...Well, show me.
+3.03	まだまだっ！	Not yet!
+3.04	このまま真っ黒んなって墜ちんな?!	Don't black out and crash on me!
+3.05	もっと、ぶつけるつもりでいい。	Closer. Like you mean to ram me.
+3.06	ついて来い！	Follow me!
+3.07	次、射撃！	Next, gunnery!
+3.08	休む暇ないぞっ！	No time to rest!
+3.09	推力に頼るな。空力を生かせ。	Don't lean on thrust. Use the air.
+3.10	正確に狙え！	Aim precisely!
+3.11	勘ではなく、	Not by instinct -
+3.12	ＨＵＤから機動を読み取れ！	read my moves off the HUD!
+3.13	その腕、覚えておこう。	I'll remember those skills.
+3.14	各機、緊急指令！	All aircraft, emergency orders!
+3.15	ゼネラルリソース領空内において	In General Resource airspace,
+3.16	ニューコム機による認可されていない	unauthorized Neucom aircraft
+3.17	化学物質の散布実験を確認。	are testing chemical dispersal.
+3.18	訓練を中止、ただちに現場に急行し、	Abort training, head there at once
+3.19	投下された落下傘コンテナを破壊せよ。	and destroy the dropped containers.
+3.20	ったく！　良い加減で、お出ましときた。	Figures! They show up right on cue.
+3.21	ニューコムのトンボども。	Neucom's dragonflies.
+3.22	タッチダウンさせるなっ！	Don't let them touch down!
+3.23	この手際が、ＵＰＥＯの限界だな。	So this is the best UPEO can do.
+3.24	ミサイルの誘導が効かん。機銃で撃て！	Missiles won't track. Use guns!
+c.00	実力を見せてみろ！	Show me what you've got!

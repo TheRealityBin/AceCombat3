@@ -1,0 +1,9 @@
+# 275/001/000.u.tim
+3.00	今のＵＰＥＯは、	Do you think UPEO today is
+3.01	本気で治安維持をしようとしてると思うか？	really trying to keep the peace?
+3.02	このままじゃＳＡＲＦは、	At this rate SARF will just
+3.03	パーク司令の手先となっていくだけだろう。	become Commander Park's tool.
+3.04	俺はまだレナのように	I don't want to think about
+3.05	自分が飛ぶ為の目的なんて	a reason to fly like Rena
+3.06	考えたいとは思わない。	does, not yet.
+3.07	ただ、誰かの私欲の為に、死ぬのは嫌だ。	I just don't want to die for someone's greed.

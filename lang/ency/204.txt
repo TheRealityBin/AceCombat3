@@ -1,0 +1,3 @@
+ENSI ("en-see"): short for Electro-Neuron-Synapse-Interface. The bus standard for circuits linking a pilot's nerve cells to a computer.
+
+Fighters today are generally flown with the electrode part that reads the pilot's motor and reflex nerve cells cabled, by the ENSI standard, to the main computer in the COFFIN.

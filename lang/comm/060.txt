@@ -1,0 +1,26 @@
+# 060/015.u/001.tim — Fi route: Cynthia lost; chasing Dision
+3.00	撃墜したスフィルナから脱出する機影を二機、	Two craft escaping from the downed
+3.01	確認しました。	Sphyrna have been spotted.
+3.02	一機は例の正体不明機です！	One is that unknown aircraft!
+3.03	ジオフロントの通路へ逃げ込んだ二機を	Pursue the two that fled into
+3.04	追撃してください。	the Geofront tunnels.
+3.05	姉さんが出て来ない……。	My sister isn't coming out...
+3.06	私達が殺したの？　シンシアを。	Did we kill her? Cynthia?
+3.07	私、何も出来なかった。まだ信じられない……。	I couldn't do anything. I still can't believe it...
+3.08	何であの時、何も言ってくれなかったのかって。	Why didn't she say anything back then?
+3.09	こんな事が彼女の夢だったとでもいうの?!	Was this really her dream?!
+3.10	私は信じない……騙されてた！	I won't believe it... she was deceived!
+3.11	彼女のメーリング・リストに	I found Dision's name
+3.12	ディジョンの名前見つけたの。	on her mailing list.
+3.13	覚えてるでしょ？	You remember, right?
+3.14	一度、あなたの事をゼネラルに誘っていた……。	He once invited you to General...
+3.15	私、確かめたい。あの男とウロボロスを叩く！	I want to know. We hit him and Ouroboros!
+3.16	あのどちらかに……	In one of those two...
+3.17	絶対、ディジョンが乗っている。	Dision is definitely aboard.
+3.18	元凶めっ！	You're behind all this!
+3.19	何処へ行ったの?!　アイツ……！	Where did he go?! That...!
+c.00	撃墜したスフィルナから脱出する機影を二機、	Two craft escaping from the downed
+c.01	確認しました。	Sphyrna have been spotted.
+c.02	一機は例の正体不明機です！	One is that unknown aircraft!
+c.03	ジオフロントの通路へ逃げ込んだ二機を	Pursue the two that fled into
+c.04	追撃してください。	the Geofront tunnels.

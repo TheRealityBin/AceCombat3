@@ -1,0 +1,9 @@
+# 150/003/000.u.tim
+3.00	ニューコム空域に向かって	We've caught an aircraft flying covertly
+3.01	隠密飛行中の機体の動きを捉えた。	toward Neucom airspace.
+3.02	ニューコム側にとって	On board is someone holding
+3.03	重要な情報を握る人物が搭乗しており、	information vital to Neucom,
+3.04	その接触は是非とも阻止しておかなければならない。	and that contact must be stopped at all costs.
+3.05	なお、少数ではあるが護衛機の存在を確認しており、	A small escort has been confirmed,
+3.06	交戦も予想される。	so expect a fight.
+3.07	速やかに行動し、任務を遂行してもらいたい。	Act quickly and complete the mission.

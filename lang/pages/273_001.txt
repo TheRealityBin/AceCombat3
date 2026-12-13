@@ -1,0 +1,14 @@
+# 273/001/000.u.tim
+3.00	今のＵＰＥＯは、	Do you think UPEO today is
+3.01	本気で治安維持をしようとしてると思うか？	really trying to keep the peace?
+3.02	クラークソン亡き後、	Since Clarkson died, aren't we
+3.03	俺達は、ただパーク司令の	just Commander Park's
+3.04	手先となっているだけじゃないのか？	errand boys?
+3.05	そんな事さえ、今までの俺は、	Until now, I never even
+3.06	考えた事がなかった。	thought about that.
+3.07	レナのように、自分が飛ぶ為の	I didn't even have a reason to fly
+3.08	目的なんて持ってすらなかった。	like Rena does.
+3.09	ただ、少しずつ、見えはじめた。	But little by little, I'm starting to see:
+3.10	この戦いが……討つべきもの持つべきもの。	in this war... what to fight, what to keep.
+3.11	遅すぎたのかもしれない。	Maybe it's too late.
+c.00	でも……！	But...!

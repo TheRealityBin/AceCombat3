@@ -1,0 +1,4 @@
+# 176/004/000.u.tim
+3.00	貴君の活躍により、ゼネラルリソースの妨害を	Thanks to you, General Resource's
+3.01	食い止める事が出来ました。	interference has been stopped.
+3.02	なお、クーデターに関する詳細は不明です。	Details of the coup remain unknown.

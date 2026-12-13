@@ -1,0 +1,51 @@
+# 014/015.u/001.tim — escorting Clarkson's plane; Rena with Neucom
+3.00	な、なんか変じゃないか。	H-hey, isn't something off?
+3.01	なんで俺達だけしか護衛機が	Why are we the only
+3.02	いないんだ！	escorts here?!
+3.03	いくら極秘にしても、	Top secret or not,
+3.04	おかしいと思うだろ?!	you'd think that's weird, right?!
+3.05	しっかりしなさい！	Pull yourself together!
+3.06	クラークソン代表は、	I'll guard Director
+3.07	しっかりガードするから、	Clarkson closely,
+3.08	二人は空を頼むわよ。	so you two watch the skies.
+3.09	これより帰還します。	Returning to base.
+3.10	情報が漏洩したようだ。	The information seems to have leaked.
+3.11	ゼネラル機が複数接近しつつある。	Several General aircraft approaching.
+3.12	ただちに迎撃態勢をとれ。	Move to intercept at once.
+3.13	くそっ、こうやってゼネラルにゃ、	Damn it, General knows
+3.14	しっかりバレバレじゃねぇか。	all about us anyway!
+3.15	フィー！	Fi!
+3.16	くそっ……ジャミングかよ！	Damn... jamming?!
+3.17	こちら、ニューコムＮＥＵ。	This is Neucom NEU.
+3.18	ＵＰＥＯ専用機の護衛に参りました。	We're here to escort the UPEO plane.
+3.19	助かった……。	Thank god...
+3.20	目標に接近しました。	Approaching the target.
+3.21	レナ！　来てくれたのか。	Rena! You came!
+3.22	作戦の変更だ。	Change of plan.
+3.23	今回の専用機の行動は、	This flight of the UPEO plane
+3.24	クラークソン代表とフィオナによる	has proven to be spying
+c.00	スパイ活動だという事が明らかになった。	by Director Clarkson and Fiona.
+c.01	護衛の任務を解除、専用機を撃墜せよ。	Escort duty cancelled. Shoot it down.
+c.02	了解しました。	Understood.
+c.03	ま、待てよ……あそこにゃフィーがいるんだ！	W-wait... Fi is on that plane!
+c.04	本気か、レナ?!	Are you serious, Rena?!
+c.05	待て、撃つなっ！　やめろぉっ！	Wait, don't shoot! Stop!
+c.06	その事実の確認は不可能。	That cannot be confirmed.
+c.07	命令を優先します。	Orders take priority.
+c.08	い、いや通信機はジャミングで壊れてんだ。	N-no, the jamming wrecked her radio.
+c.09	なっ、フィー！　答えろ！	Fi! Answer me!
+c.10	目標は、あなたにまかせます。	I'll leave the target to you.
+c.11	俺は、フィーを助ける！	I'm saving Fi!
+c.12	目標に攻撃を開始します。	Commencing attack on the target.
+c.13	目標消滅、確認。	Target destroyed. Confirmed.
+c.14	……了解。	...Roger.
+c.15	空中給油を受け、帰還せよ。	Refuel in the air and return.
+c.16	給油機の接続準備が整いました。	The tanker is ready to connect.
+c.17	適正位置まで前進願います。	Please move up into position.
+c.18	命令違反！	Insubordination!
+c.19	こちら、ＮＥＵ。	This is NEU.
+c.20	ＵＰＥＯ専用機を制空権内へ誘導します。	Guiding the UPEO plane to our airspace.
+c.21	空中給油を受けてください。	Please take on fuel.
+c.22	機体を適正な位置に合わせ	Bring your aircraft into position
+c.23	安定させてください。	and hold it steady.
+c.24	フィー！　気をつけろっ！　答えろ！	Fi! Look out! Answer me!

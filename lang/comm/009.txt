@@ -1,0 +1,40 @@
+# 009/015.u/001.tim — Keith invites you to General (branch)
+3.00	ＳＡＲＦのエース……。	SARF's ace...
+3.01	また、会ったな。	We meet again.
+3.02	目標の沈黙を確認。	Target silenced.
+3.03	引き続き残存戦力の掃討に移れ！	Now mop up the remaining forces!
+3.04	機動艦隊はドックに収容された。	The fleet has pulled into the dock.
+3.05	ドック内への攻撃を許可する。	You are cleared to attack the dock.
+3.06	ただちに追撃せよ！	Pursue at once!
+3.07	現在作戦遂行中の全機に伝える。	To all aircraft on this operation:
+3.08	クラークソン代表の停戦交渉により、	through Director Clarkson's talks,
+3.09	ニューコムとゼネラルリソースの間に	Neucom and General Resource
+3.10	停戦協定が結ばれた。	have signed a ceasefire.
+3.11	全機、攻撃を中止し、帰還せよ！	All aircraft, cease fire and return!
+3.12	どうにも……間の悪い話じゃないか。	Well... bad timing, isn't it?
+3.13	ここでの停戦など、老人どもが決めたまやかし。	A ceasefire here is an old men's sham.
+3.14	時代は既に変化を望んだ。	The times already demand change.
+3.15	そう思わないか？	Don't you think?
+3.16	ディジョン……?!	Dision...?!
+3.17	一度しか言わない。	I'll say this only once.
+3.18	お前がこの世界で何かをしたいのなら、	If you want to matter in this world,
+3.19	ＵＰＥＯはただの階段に過ぎない。	UPEO is only a stepping stone.
+3.20	もしその気があるのなら、このままゼネラルに来い。	If you're willing, come over to General now.
+3.21	その勇気がお前にあるのなら、私が新しい道をつくる。	If you have the nerve, I'll make you a new path.
+3.22	ゼネラルのエース……気でも違ったの?!	General's ace... are you insane?!
+3.23	ね、これは罠よっ！	Hey, this is a trap!
+3.24	コイツを移籍させる気か！	You want to poach this one?!
+c.00	危険だっ！	It's dangerous!
+c.01	危険のない賭けなど……。	A gamble without danger...
+c.02	ＳＡＲＦのエース、どうする？	SARF's ace, what will it be?
+c.03	ゼネラルに来るか？	Will you come to General?
+c.04	行ってはダメっ！	Don't go!
+c.05	あなたはＵＰＥＯの	You are a UPEO
+c.06	パイロットなんだから！	pilot!
+c.07	そうか……残念だ。	I see... a pity.
+c.08	ＳＡＲＦのエース。	SARF's ace.
+c.09	じ、冗談?!	Y-you're kidding?!
+c.10	何を言ってんだか！	What are you talking about?!
+c.11	空母に着艦するわよ。	We're landing on the carrier.
+c.12	よし、このままついて来い。	Good. Stay with me.
+c.13	空港に着陸するぞ。	We're landing at the airport.

@@ -1,0 +1,5 @@
+Opto-Neuron (artificial optical nerve): an artificial nerve network developed as part of General Resource's "DOE program", begun in 2028, to fly fighters faster, more precisely and more finely.
+
+It enabled next-generation fighters like the "Night Raven", impossible to fly on the old ENSI standard.
+
+But the implant has many problems. The artificial nerves are grafted straight onto nerve cells and left exposed, so a strong shock to the pilot risks fatal brain or mental damage.

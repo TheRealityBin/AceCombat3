@@ -1,0 +1,10 @@
+# 156/003/000.u.tim
+3.00	ディジョンの蜂起後、戦局は急激に悪化しつつある。	Since Dision's uprising, the war has turned fast.
+3.01	混乱に乗じ、ニューコムはメガフロートに艦艇を集結。	Neucom used the chaos to mass ships at the Megafloat,
+3.02	同時に空軍機の編隊も確認されている。	and air formations have been seen too.
+3.03	これら戦力の殲滅が今回の任務だ。	Your mission: wipe out these forces.
+3.04	新たに最新鋭戦闘機『ゲイム』を配備した。	We have deployed the new fighter "Game".
+3.05	なお、戦局の悪化により前線の情報が錯綜しており、	With the war worsening, front-line intel is
+3.06	これより先は十分なサポートが	confused, and from here on we may not
+3.07	出来なくなる恐れがある。	be able to support you fully.
+3.08	各員慎重に行動してもらいたい。	All of you, act with caution.

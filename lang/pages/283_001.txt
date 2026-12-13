@@ -1,0 +1,25 @@
+# 283/001/000.u.tim
+3.00	どうやら、ゼネラル製のコフィンにも	You seem to be getting used to
+3.01	慣れてきたようだな。	General's COFFIN.
+3.02	我々の戦闘機のフォルムは、	Our fighters' form may look
+3.03	ニューコム・タイプと比較すれば	old-fashioned next to
+3.04	前時代的だが、	the Neucom types,
+3.05	その分安定した飛行が出来るのが	but you'll have seen they fly
+3.06	わかっただろう。	all the more steadily.
+3.07	ところで、ここからは個人的な用件だ。	Now, on to a personal matter.
+3.08	実は今回の作戦で	On this mission, from the wreck
+3.09	メガフロートから脱出した高速艇の残骸から	of a speedboat that fled the Megafloat,
+3.10	興味深い情報を掴んだ。	we obtained some interesting data.
+3.11	それは、かつて……	It dates from...
+c.00	ニューコム誕生以前に我々が	the days before Neucom was born,
+c.01	様々な実験を行なっていた頃のもので、	when we ran many experiments -
+c.02	いわば失われた過去のようなものだ。	a lost past, you might say.
+c.03	だが、どうやらこの遺産には、	But I have reason to think
+c.04	我々の未来が隠されていると	this legacy hides
+c.05	思える節がある。	our future.
+c.06	もう少し調べてみるが、	I'll look into it further,
+c.07	いざとなれば	and if it comes to it,
+c.08	私は独断での行動も考えている。	I'm prepared to act on my own.
+c.09	その時が来たら	When that time comes,
+c.10	キミにも協力してもらいたい。	I want your help.
+c.11	──また連絡する。	-- I'll be in touch.

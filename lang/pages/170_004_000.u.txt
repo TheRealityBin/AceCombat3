@@ -1,0 +1,4 @@
+# 170/004/000.u.tim
+3.00	貴君の活躍により、作戦は無事完了しました。	Thanks to you, the mission went smoothly.
+3.01	レーザー攻撃衛星の消滅により、	With the laser satellite gone,
+3.02	宇宙規模の攻防戦において優位に立ちました。	we have the upper hand in the space war.

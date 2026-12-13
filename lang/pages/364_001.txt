@@ -1,0 +1,15 @@
+# 364/001/000.u.tim
+3.00	エキスポ・シティを発端にした今回の紛争は	The conflict that began in Expo City
+3.01	ＮＵＮ……新国際連合所属の	seems to be calming down thanks to
+3.02	ＵＰＥＯ特別航空部隊	peacekeeping units led by "SARF",
+3.03	『ＳＡＲＦ』を中心にした	UPEO's special air unit under
+3.04	治安維持部隊の活躍によって、	the NUN... the New Union
+3.05	沈静化に向かっている模様です。	of Nations.
+3.06	しかし、ゼネラルリソースと	However, the rivalry between
+3.07	ニューコムの対立自体は、	General Resource and Neucom
+3.08	ＵＳＥＡ全域への広がりを見せています。	is spreading across all of USEA.
+3.09	ＵＰＥＯのクラークソン代表が提唱した	The Snyders Conference proposed by
+3.10	スナイダーズ会議の開催は、	UPEO's Director Clarkson should
+3.11	両企業間での紛争を解決する	offer a way to settle
+c.00	糸口となるでしょう。	the conflict between the two companies.
+c.01	……次のニュースです。	...Next, the news.

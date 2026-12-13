@@ -1,0 +1,18 @@
+# Windows build (cross: x86_64-w64-mingw32, or native MinGW-w64 on Windows)
+CC=x86_64-w64-mingw32-gcc
+CFLAGS=-O2 -w -I../src/runtime -Igen -D_WIN32_WINNT=0x0601
+GEN=$(wildcard gen/jp_funcs_*.c) gen/jp_table.c $(wildcard gen/jpo1_funcs_*.c) gen/jpo1_table.c $(wildcard gen/jpo2_funcs_*.c) gen/jpo2_table.c
+RT=runtime.c bios.c hw.c interp.c gte.c gpu_soft.c mdec.c subtitles.c card.c gpu_hd.c spu.c subs_draw.c iso.c
+OBJ=$(patsubst %.c,objw/%.o,$(notdir $(GEN))) $(patsubst %.c,objw/%.o,$(RT)) objw/win32_main.o
+vpath %.c gen ../src/runtime ../src/platform
+win/ac3.exe: $(OBJ)
+	@mkdir -p win
+	$(CC) -o $@ $^ -mwindows -lgdi32 -lwinmm -lopengl32 -static
+objw/%.o: %.c ../src/runtime/psx_rt.h
+	@mkdir -p objw
+	$(CC) $(CFLAGS) -c $< -o $@
+
+win/AC3Launcher.exe: ../src/launcher/launcher.c
+	@mkdir -p win
+	$(CC) -O2 -w -o $@ $< -mwindows -lcomdlg32 -lcomctl32 -static
+all: win/ac3.exe win/AC3Launcher.exe

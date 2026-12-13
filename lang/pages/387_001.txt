@@ -1,0 +1,25 @@
+# 387/001/000.u.tim
+3.00	ニューコムが、	It is well known that Neucom grew
+3.01	もとはゼネラルで異端の烙印を押された	from a group of scientists
+3.02	一部の科学者たちによって発展した事は、	once branded heretics
+3.03	よく知られています。	at General.
+3.04	しかし、そのニューコムを	But why were the brilliant scientists
+3.05	古巣のゼネラルと肩を並べるほど、	who made Neucom a giant that rivals
+3.06	巨大な組織にさせた優秀な科学者たちが、	their old home, General,
+3.07	なぜゼネラルでは異端とされていたのか？	considered heretics there?
+3.08	それについては、	On that point,
+3.09	今までも様々な説が入り乱れ、	many theories have swirled,
+3.10	はっきりとした事はわかりませんでした。	and nothing was clear.
+3.11	しかし、ここにその謎を解く、	But now a fact has finally come to light
+c.00	一つの手掛かりになるような事実が、	that may be a clue
+c.01	ついに明るみに出たのです。	to solving that mystery.
+c.02	それは……	It was...
+c.03	なんと、その科学者たちが非道な人体実験を	the shocking claim that those scientists
+c.04	密かに行っていたのではないかという	secretly carried out inhumane
+c.05	驚くべきものでした。	experiments on humans.
+c.06	これは先日から行われている	This was recorded in documents
+c.07	グローバル・ウェイが	the plaintiffs submitted as evidence
+c.08	ニューコム・バイオを提訴した	in the so-called "nano pollution suit"
+c.09	いわゆる『ナノ公害訴訟』の席上で、	brought recently by Global Way
+c.10	原告側が証拠として提出した資料に	against Neucom Bio,
+c.11	記載されており、	and...

@@ -1,0 +1,51 @@
+# 042/015.u/001.tim — Dision route: UPEO HQ, Rena's memory record
+3.00	さぁ、行くか。	Well then, let's go.
+3.01	お前にとって	To the place that is
+3.02	始まりであり終わりの場所へ。	your beginning and your end.
+3.03	ＵＰＥＯの地下空港に突入し、	Storm UPEO's underground airport
+3.04	パークのいるＵＰＥＯ本部を潰す！	and crush Park's UPEO HQ!
+3.05	パークよ、聞こえているか！	Park, can you hear me!
+3.06	この漁夫の利、	I told you that free ride
+3.07	高くつくと言っただろう。	would cost you dearly.
+3.08	お、お前……！	Y-you...!
+3.09	最初からそのつもりだったのか?!	You planned this from the start?!
+3.10	そうだ。	Yes.
+3.11	貴様の命を頂きに来た。	I've come for your life.
+3.12	あぁぁぁぁぁぁ！	Aaaaaaaah!
+3.13	助けて、でぃじょんっ！　頭に入ってくる人が！	Help me, Dision! Someone's in my head!
+3.14	れな……今、わかった。そうだったのか。	Rena... now I see. So that's it.
+3.15	この接触、そして読みとり。そして、消去だと?!	This contact, the reading... and erasing?!
+3.16	オマエ……オマエが、最後のテキなのか？	You... are you the final enemy?
+3.17	ここは一体どこ？　そこに眠るのは、何？	Where is this? What sleeps there?
+3.18	どこかで見た事のある部屋……。	A room I've seen somewhere...
+3.19	でも、知らない子。	But I don't know that girl.
+3.20	……違う、知っている！	...No, I do know her!
+3.21	わたしは、この景色を確かに、見た。	I really did see this scene.
+3.22	でも、いつ？	But when?
+3.23	そう、知ってる。これは、記憶の記録……。	Yes, I know. A record of memories...
+3.24	いつの間にか失われたはずのもの。	something lost long ago.
+c.00	失われた事は知ってる。	I know it was lost.
+c.01	でも、なぜ今、わたしが見る事が出来るの？	So why can I see it now?
+c.02	そう、確かにわたしの笑顔……。	Yes, that really is my smile...
+c.03	ねえ、誰がそこにいるの？	Hey, who's there?
+c.04	ディジョン……。	Dision...
+c.05	そう、あなたに会うのが恥ずかしいから、	Yes, I was too shy to meet you,
+c.06	こんな事したの。	so I did this.
+c.07	そして、初めての翼。楽しい記憶。	And my first wings. A happy memory.
+c.08	でも何で嬉しい事を忘れてた……。	So why did I forget the happy things...
+c.09	ディジョン……。	Dision...
+c.10	……翼がわたしに命をくれた。	...The wings gave me life.
+c.11	……あの人の為だったら、何でも出来た。	...For him, I could do anything.
+c.12	……いつ滅んでもいいと思っていた肉体なんて、	...This body I didn't mind losing,
+c.13	どんなになっても良かった。	it could become anything.
+c.14	たったそれだけの事で、	If just that much would let me
+c.15	彼が持っている翼をわたしも手に出来るのなら。	have the same wings he had.
+c.16	そして、わたしはまた戻った……ディジョンの元へ。	And I went back again... to Dision.
+c.17	でも、この記憶……わたしから奪ったのは誰？	But who stole this memory from me?
+c.18	あ、そうか……。	Oh, I see...
+c.19	それよりもこの記憶を蘇らせたのこそ、ダレ？	But who brought this memory back?
+c.20	そこにいるのはダレ？	Who's there?
+c.21	まさか……そんな、すべて……	No... it can't be, all of it...
+c.22	よし、ゼネラルも墜ち、ニューコムも沈んだな。	Good. General has fallen, Neucom has sunk.
+c.23	最後は……わかっているだろう？	And last... you know, don't you?
+c.24	あなただったの？	Was it you?

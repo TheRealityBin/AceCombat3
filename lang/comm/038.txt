@@ -1,0 +1,40 @@
+# 038/015.u/001.tim — Night Raven finale; Rena's memory
+3.00	どうした？　また調子悪いのか？	What's up? Off your game again?
+3.01	ナイトレーベンが再び姿を現わした。	The Night Raven has reappeared.
+3.02	動きから判断するに、	Judging by its movement,
+3.03	相当のダメージを受けているものと思われる。	it appears to be badly damaged.
+3.04	全機集中攻撃をかけて、	All aircraft, concentrate fire
+3.05	あの有翼の悪魔を叩き落としてもらいたい。	and bring down that winged devil.
+3.06	各員の武運を祈る。	Good luck to you all.
+3.07	これで、成仏しやがれっ！	Now rest in peace!
+3.08	ディジョ……。	Disi...
+3.09	ナイトレーベンと一緒に	We've spotted Dision's fighter,
+3.10	脱出したと思われる	which seems to have escaped
+3.11	ディジョンの戦闘機を確認した。	with the Night Raven.
+3.12	この事件の鎮圧は、	Ending this incident
+3.13	諸君の双肩にかかっている。	rests on your shoulders.
+3.14	何としてでも、	Whatever it takes,
+3.15	あの悪魔に魂を売った男を仕留めろ！	take down the man who sold his soul!
+3.16	やはりまだか……奴め、往生際が悪い！	Still alive... he won't give up!
+3.17	奴を殺る。今、ケリをつけてやる！	He's mine. I'll end this now!
+3.18	その程度でヤラれる俺かよっ!!	Like that's enough to get me!!
+3.19	ディジョンの撃墜を確認。	Dision shot down. Confirmed.
+3.20	困難な作戦をよくぞ遂行してくれた。	You carried out a hard mission.
+3.21	諸君の健闘に対して、栄誉を称える。	We honor your fine efforts.
+3.22	誰？　そこでわたしを見ているのは。	Who's there, watching me?
+3.23	まさか……なぜ……。	No... why...
+3.24	これはわたしの記憶。	This is my memory.
+c.00	誰も知らないはずの、	The one no one should know,
+c.01	わたしが自分でも忘れていたはず……。	that even I had forgotten...
+c.02	なぜ、今になってこんな事思い出させるの？	Why make me remember this now?
+c.03	やめて……やめて！	Stop... stop it!
+c.04	あの人……ディジョンのために翼を！	Wings... for him, for Dision!
+c.05	だからもういいの。	So it's all right now.
+c.06	さぁ、もう消えて。	Now, go away.
+c.07	ここから……。	From here...
+c.08	そう……これが、わたし。	Yes... this is me.
+c.09	だから、もういい？	So, is that enough?
+c.10	じゃ……またどこかで、ね？	Then... see you somewhere, okay?
+c.11	今頃あなたがわたしの心で何を！	What are you doing in my heart now?!
+c.12	わたしは、もう決めたんだから！	I've already made up my mind!
+c.13	これが本当の姿。	This is my true form.

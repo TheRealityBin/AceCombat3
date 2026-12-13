@@ -1,0 +1,9 @@
+# 269/001/000.u.tim
+3.00	ＳＡＲＦに緊急出動だ。	SARF is to scramble at once.
+3.01	詳しい目的に関しては、	For the details, follow
+3.02	暗号化して送っておいた	the encrypted operation info
+3.03	作戦情報に従うように。	I have sent you.
+3.04	今回も些細なミスの許されない	Once again, this is an extralegal
+3.05	超法規的活動である。	operation; no mistakes allowed.
+3.06	心してほしい。	Keep that in mind.
+3.07	……以上。	...That is all.

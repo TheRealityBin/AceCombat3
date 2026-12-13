@@ -1,0 +1,15 @@
+# 349/001/000.u.tim
+3.00	よぉ……居たんだ。フランカーはどう？	Hey... you're in. How's the Flanker?
+3.01	ニュース見たろ。	You saw the news.
+3.02	あれ事故だってな。	They're saying it was an accident.
+3.03	それで……あれから俺、考えたんだ。	So... I've been thinking since then.
+3.04	あの時、何が行われたのか。	What was really going on back then.
+3.05	どうして俺とお前だけで、	Why only you and I
+3.06	あの任務についたのか。	were sent on that mission.
+3.07	なぜ、レナは、	Why Rena
+3.08	あんな後になって着いたのか。	showed up so late.
+3.09	誰が居て誰がいなかったのか。	Who was there and who wasn't.
+3.10	誰にとってあれは必要だったのか。	Who needed it to happen.
+3.11	俺たち利用されたんだ。	We were used.
+c.00	クラークソン代表をヤル為、	To get rid of Director Clarkson,
+c.01	パーク司令は……！	Commander Park...!

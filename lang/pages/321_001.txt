@@ -1,0 +1,8 @@
+# 321/001/000.u.tim
+3.00	初出撃、ご苦労さまでした。	Good work on your first sortie.
+3.01	慣れない環境やこっちのコフィンに	You may be thrown by a new place
+3.02	とまどう事もあるだろうけど、	and our COFFIN, but
+3.03	私たちのメンバーとなったからには	now that you're one of us,
+3.04	これから良い結果を期待しています。	we expect good results from you.
+3.05	──それでは。	-- Well then.
+3.06	次こそキミの実力を見せてください。	Next time, show us what you can do.

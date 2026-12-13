@@ -1,0 +1,14 @@
+# 115/004.u/NNN.tim — game settings / options labels
+035	＊テレビ本体で調整してください。	*Adjust on your TV set.
+047	HUD字幕：オン	HUD Text: On
+048	HUD字幕：オフ	HUD Text: Off
+087	テレビの明るさ調整	TV Brightness
+088	画面位置調整	Screen Position
+089	ゲーム設定	Game Settings
+090	オプション画面に戻る	Back to Options
+103	サウンド設定	Sound Settings
+107	振動機能：オフ	Vibration: Off
+108	振動機能：弱い	Vibration: Weak
+109	振動機能：強い	Vibration: Strong
+110	対地マップ：オン	Ground Map: On
+111	対地マップ：オフ	Ground Map: Off

@@ -1,0 +1,33 @@
+# 043/015.u/001.tim — Dision route finale: Keith's sacrifice
+3.00	レナ！	Rena!
+3.01	オマエ、彼女から私のき、記憶を消したなっ！	You... you erased me from her memory!
+3.02	オマエら仲間割れか。	Falling out among yourselves?
+3.03	いいタイミングだったようだな！	Looks like I came at a good time!
+3.04	ディジョン！	Dision!
+3.05	ならば、ここで俺のケリをつけさせてもらうぞ。	Then I'll settle my score here.
+3.06	キースか！　ふざけるな……消えろ！	Keith?! Don't be absurd... begone!
+3.07	そうだったのか。	So that's how it was.
+3.08	貴様の目的は最初からコレだったんだな……。	This was your goal from the start...
+3.09	なぜだ?!　誰なんだ！	Why?! Who are you?!
+3.10	どこまで俺をナメル気だ！	How far will you mock me?!
+3.11	わたし、だれなの？　たすけて！	Who am I? Help me!
+3.12	わたし、むかし、むかし……。	Me... long, long ago...
+3.13	あぁぁぁぁぁぁっ!!	Aaaaaaaah!!
+3.14	邪魔だっ！　なんだ?!	Out of my way! What?!
+3.15	レナ……くそっ。	Rena... damn it.
+3.16	キース！　貴様に何がわかる！	Keith! What do you know?!
+3.17	わかりたくもない……。	I don't want to know...
+3.18	俺は、オマエとオマエの全てにっ！	I'm done with you and all of you!
+3.19	くそぉ！	Damn it!
+3.20	ふっ、ははははは！　挟まっちまった！	Heh, hahaha! I'm stuck!
+3.21	笑えるじゃねぇか！　まったく俺らしいなぁ。	Isn't that a laugh! So typical of me.
+3.22	おい、聞こえてるか……相棒！	Hey, can you hear me... partner!
+3.23	ディジョンの始末は、オマエに託す。	I'm leaving Dision to you.
+3.24	俺を狙え！	Aim at me!
+c.00	今ならこの化けモノにロックオンできるはずだ！	You can lock on to this monster now!
+c.01	早くしやがれぇっ！	Hurry up, damn it!
+c.02	レナ……ナイトレーベン。	Rena... Night Raven.
+c.03	ウロボロス……ヨーコ。	Ouroboros... Yoko.
+c.04	全て……。	All of it...
+c.05	……相棒。	...Partner.
+c.06	それじゃあ、またな。	Well then, see you.

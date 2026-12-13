@@ -1,0 +1,5 @@
+Peek-a-boom: an application, for Data-swallow ver.3.0.1 and later, that looks up all kinds of terms.
+
+Pick a keyword and it searches the Electrosphere and shows the matching data with color images - a very handy application used everywhere.
+
+It is sold by Glossary Lab, a major academic publisher with its own term-search servers.

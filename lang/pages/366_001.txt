@@ -1,0 +1,22 @@
+# 366/001/000.u.tim
+3.00	この世界に生きる者で	Few pilots living in this world
+3.01	歴史に名を刻む働きを残す事の出来る	can leave a mark that carves
+3.02	パイロットは少ない。	their name into history.
+3.03	彼らがパイロットとして	The physical peak at which they can
+3.04	活躍しうる肉体的なピークは、若いうちだ。	shine as pilots comes when they're young.
+3.05	ただそのピークは、	But that peak comes far too early
+3.06	人間としての精神的な	compared with when
+3.07	熟練を迎えるのに比べても、	they reach maturity
+3.08	あまりにも早すぎる。	of the spirit as people.
+3.09	いつの日か……	Some day...
+3.10	誰もが肉体の限界を感じるだろう。	everyone will feel the body's limits.
+3.11	それは、悪い事ではない。	That is not a bad thing.
+c.00	ただ、その限界を超える精神力を持つ者は、	Those with the will to go beyond them
+c.01	それを口にする必要がないだけなんだ。	just don't need to speak of it.
+c.02	しかし、彼は肉体的にも、	But he is trying to make his name
+c.03	精神的にもピークを迎えたまま	while at his peak in
+c.04	世に名を残そうとしている。	both body and spirit.
+c.05	彼の名はアビサル・ディジョン。	His name is Abyssal Dision.
+c.06	ゼネラルリソースの	He dances in the skies,
+c.07	エースの名を欲しいままに	holding the title of
+c.08	大空を舞う。	General Resource's ace.

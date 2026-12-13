@@ -1,0 +1,12 @@
+# 037/015.u/001.tim — Keith: Geofront collapse
+3.00	コソコソしやがって。	Sneaking around...
+3.01	おいっ！　奴はジオフロントに逃げる気だぞ！	Hey! He's heading for the Geofront!
+3.02	ジオフロント内部に設置してある	We've opened the ten emergency
+3.03	十個の災害用起爆システムを開放した。	demolition charges inside the Geofront.
+3.04	これら全てに機銃を撃ち込んで	Shoot them all with your guns,
+3.05	ジオフロントを崩壊させ、	collapse the Geofront
+3.06	ナイトレーベンを巻き込む作戦を敢行せよ。	and bury the Night Raven with it.
+3.07	俺がヤツを食い止める……	I'll hold him off...
+3.08	オマエは起爆システムを！	you get the charges!
+3.09	まだ堕ちないのか！	Still not down?!
+3.10	なんてヤツを造ったんだ！	What kind of thing did they build?!

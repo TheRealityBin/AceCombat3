@@ -1,0 +1,8 @@
+# 287/001/001.u.tim
+3.00	そこで、キミの腕を見込んで	So, trusting in your skill,
+3.01	参加してもらいたい。	I want you to take part.
+3.02	もちろん、本社にはキミに与える	Of course, I've filed a flight plan
+3.03	ステルス機の訓練飛行という事で	with headquarters as a stealth
+3.04	フライト・プランは申請してあるので	training flight for you,
+3.05	安心してくれ。	so rest easy.
+3.06	では、上空で待っている。	I'll be waiting up there.

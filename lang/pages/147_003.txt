@@ -1,0 +1,8 @@
+# 147/003/000.u.tim
+3.00	今回の作戦は	This mission is the capture of
+3.01	海上移動都市メガフロートの制圧である。	the mobile sea city Megafloat.
+3.02	海上都市の体裁をとってはいるが、	It poses as a city at sea, but it is
+3.03	実質上はニューコム艦隊の作戦基地となっている。	in fact the Neucom fleet's base.
+3.04	この基地が我々の脅威となる前に先制攻撃をかける。	We strike first, before it threatens us.
+3.05	ただちに出撃し、	Scramble at once and destroy
+3.06	メガフロート制御中枢施設を破壊せよ。	the Megafloat's control center.

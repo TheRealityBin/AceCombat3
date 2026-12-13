@@ -1,0 +1,18 @@
+# 350/001/000.u.tim
+3.00	両企業で拡大しつづける紛争のせいで、	The news said that the ever-growing war
+3.01	ＵＳＥＡってもの自体が危ないらしいって	between the companies is putting
+3.02	ニュースで言ってた。	USEA itself at risk.
+3.03	パークのヤツ、ＵＰＥＯどころか	What does Park plan to do if not just UPEO
+3.04	国が消えたらどうする気なんだろうな。	but the whole country disappears?
+3.05	それでも俺は、	Even so, I mean to
+3.06	最後まで見届けるつもりだ。	see it through to the end.
+3.07	そして、一体誰が、何の為に、	And find out who started all this,
+3.08	こんな事を始めたのか、知る。	and why.
+3.09	それが、自分にとって現時点で	I think that's what SARF means
+3.10	ＳＡＲＦの持つ意味だと思う……。	to me right now...
+3.11	最近の命令って、	Don't you think the recent orders
+c.00	治安の維持としては変じゃない？	are strange for peacekeeping?
+c.01	こんな状況でそれって絶対おかしい。	In a situation like this, it's just wrong.
+c.02	近いうちに必ず何かあるはず。	Something's bound to happen soon.
+c.03	あの男……パーク司令には	That man... Commander Park -
+c.04	気をつけたほうがいい。	you'd better watch out for him.

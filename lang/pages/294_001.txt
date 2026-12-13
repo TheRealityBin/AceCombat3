@@ -1,0 +1,13 @@
+# 294/001/000.u.tim
+3.00	──気分はどうだ。	-- How do you feel?
+3.01	鈍重な大型機の撃墜は、	Shooting down a lumbering big plane
+3.02	確かに後味は悪いだろう。	surely leaves a bad aftertaste.
+3.03	しかし、我々は必要な時に血を見るのを	But we must not hesitate to
+3.04	ためらってはいけない。	see blood when it's needed.
+3.05	この刺激は、必ず世界中の	This jolt will surely reach
+3.06	惰眠を貪る連中にも	even the idle sleepers of the world
+3.07	現実の叫びとして届くだろう。	as a cry of reality.
+3.08	まだまだ我々の叫びは続く。	And our cry will go on and on,
+3.09	この世界を変えるまでだ！	until we have changed this world!
+3.10	キミには、私を信じてほしい。	I want you to trust me.
+3.11	──それだけだ。	-- That is all.

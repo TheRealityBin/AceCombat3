@@ -1,0 +1,3 @@
+A text-data news service delivered via the Sphere.
+
+Built into "Data-swallow", the General Resource OS released in 2032; at first 80% of OS buyers subscribed, but users fell sharply the next year when NVS began its broadcast service. It now delivers images as well as text.

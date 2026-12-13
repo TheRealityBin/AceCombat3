@@ -1,0 +1,11 @@
+# 255/001/000.u.tim
+3.00	いやいや。	Well, well.
+3.01	ニュースじゃ世界大戦でも始まったような	The news makes it sound like
+3.02	騒ぎになってるな。	a world war just started.
+3.03	俺たちの戦闘も中継されてたらしいし。	Seems our fight was even broadcast.
+3.04	……そういえば、飛行パターン変えた？	...Hey, did you change your flying?
+3.05	前よりずっといい感じで飛んでたな。	You flew way better than before.
+3.06	そうそうフィーの奴、	Oh, and Fi of all people
+3.07	珍しくお前の事、誉めてたぜ。	actually praised you, for once.
+3.08	ま、次もこの調子が続けば俺も楽出来るし。	Keep it up and I get to take it easy.
+3.09	じゃ！	Later!

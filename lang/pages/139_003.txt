@@ -1,0 +1,11 @@
+# 139/003/000.u.tim
+3.00	ニューコムのナノ・テクノロジー研究所で	Emergency at Neucom's nanotechnology
+3.01	緊急事態発生！	research lab!
+3.02	建設作業用に大量配備されていた	Experimental nanobytes, deployed en
+3.03	実験中のナノバイトが	masse for construction work,
+3.04	原因不明の暴走を起こした。	have gone out of control.
+3.05	現在も増殖を続けており、非常に危険な状態だ。	They keep multiplying. Extremely dangerous.
+3.06	ただちに対処しなければならないが、	We must act now, but the target
+3.07	目標のナノバイトは微小で目視する事が出来ない。	nanobytes are too small to see.
+3.08	レーダーで探知し、	Detect them on radar, drop the
+3.09	ナノバイト中和剤ＡＮＢを投下──駆除せよ。	ANB neutralizer and wipe them out.

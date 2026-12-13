@@ -1,0 +1,8 @@
+# 128/003/000.u.tim
+3.00	本日未明、我が軍の偵察部隊によって、	Early this morning, our recon unit found
+3.01	ワイアポロ山脈のニューコム軍基地より、	that a Neucom base in the Waiapolo
+3.02	ゼネラルリソースの航空路に対して	Mountains is jamming the radio on
+3.03	電波妨害行為が行われている事が判明した。	General Resource's air routes.
+3.04	このニューコムの違反行為を阻止すべく、	To stop this Neucom violation,
+3.05	基地周辺に配備された	neutralize the jamming facilities
+3.06	妨害電波施設を無力化せよ。	deployed around the base.

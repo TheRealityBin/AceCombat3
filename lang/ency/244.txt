@@ -1,0 +1,5 @@
+Technology using nano-scale particles under development at Neucom.
+
+Neucom set out to make tiny particles able to endure any conceivable environment, and in 2033 succeeded in embedding programs directly in them, making robots that do nano-scale work by running a program.
+
+Released by Neucom in 2038 as "Nano-bite", the product's adaptability and self-replication have led to plans for use in construction and space development, and as a new energy source to replace nuclear power.

@@ -1,0 +1,17 @@
+# 357/001/000.u.tim
+3.00	私だ……サイモンだ。	It's me... Simon.
+3.01	オマエ、ちゃんとそこにいるのか？	Are you really there?
+3.02	まぁいい。	Well, never mind.
+3.03	いやいや……なぁ、それにしてもだ。	Well, well... still, I must say,
+3.04	オマエの今までの働きには、	I'm honestly impressed
+3.05	正直、感心してるぞ。	with your work so far.
+3.06	──大体からしてだな。	-- To begin with,
+3.07	ＵＰＥＯから移籍した後も	even after you transferred from UPEO,
+3.08	オマエが何者なのか、わからなかったぞ。	I had no idea who you were.
+3.09	何といってもこの私自身が、	After all, even I myself
+3.10	気が付かなかったぐらいなんだからな。	didn't notice.
+3.11	しかし、それでいい。それでいいんだ。	But that's fine. That's just fine.
+c.00	オマエはそのままでいいのだ。	You're fine just as you are.
+c.01	オマエは誰にも気づかれず、	Go on unnoticed by anyone,
+c.02	何も知らずにいればいい。	knowing nothing.
+c.03	その為にオマエは……。	That's why you...

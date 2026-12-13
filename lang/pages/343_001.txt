@@ -1,0 +1,5 @@
+# 343/001/000.u.tim
+3.00	あなたの判断は正しかったと思う。	I think you made the right call.
+3.01	彼は危険だわ。	He's dangerous.
+3.02	それにこんな紛争、長く続くはずがないし。	Besides, a conflict like this can't last.
+3.03	その為にＵＰＥＯがあるんだもの！	That's what UPEO is for!

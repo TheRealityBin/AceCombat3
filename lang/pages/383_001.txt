@@ -1,0 +1,25 @@
+# 383/001/000.u.tim
+3.00	既に我々は、全ての人類に	We already have the technology to
+3.01	限界を超えてもらう為の技術を持ち、	let all mankind go beyond its limits,
+3.02	その準備も出来ている。	and the preparations are ready.
+3.03	──肉体を捨てよ！	-- Cast off your bodies!
+3.04	これは、生命を解放する為に行われる	This is a revolution waged
+3.05	革命である。	to free life.
+3.06	今こそここに、我々は宣言しよう。	Here and now, we declare:
+3.07	全人類の電脳化──それこそが	the cyberization of all mankind -- that is
+3.08	我々の生命を次世代に進化させる	the one and only truth that will evolve
+3.09	唯一無二の真実である！	our lives into the next generation!
+3.10	この技術は夢ではない。	This technology is no dream.
+3.11	その証拠に一つの例を	As proof, let us show you
+c.00	ご覧いただく事にしよう。	one example.
+c.01	──ディジョン！	-- Dision!
+c.02	この男は、１０年前にゼネラルリソースの	This man lost his body entirely ten years ago
+c.03	謀略によって完全に肉体を失っている。	through a General Resource plot.
+c.04	……にもかかわらず電脳空間で生命として、	...And yet he truly exists, even now,
+c.05	今も確かに存在している。	as life in cyberspace.
+c.06	そう、もともと我々全てが平等に秘めている	Yes - the "will", made of the power called
+c.07	『生命』『精神』『意識』という名で	"life", "spirit" and "consciousness"
+c.08	呼ばれてきた力で構成される『意志』は、	that all of us equally hold within,
+c.09	肉体などといった脆弱な存在を	never had something as frail
+c.10	限界とはしていなかったのだ。	as the body as its limit.
+c.11	そして、この事実を我々は、	And this fact, we...

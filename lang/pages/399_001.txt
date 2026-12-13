@@ -1,0 +1,24 @@
+# 399/001/000.u.tim
+3.00	──この声明は、	-- This statement was issued
+3.01	ウロボロスと名乗る組織から	by an organization calling
+3.02	出されたものです。	itself Ouroboros.
+3.03	このウロボロスに関して、	Little is known in detail
+3.04	詳細な情報はわかっていませんが、	about Ouroboros, but we have
+3.05	ゼネラルリソース、ニューコム、	reports that many members of
+3.06	ＵＰＥＯに所属していた隊員が	General Resource, Neucom
+3.07	多数参加しているという情報が	and UPEO units
+3.08	入ってきています。	have joined it.
+3.09	彼らは全人類のコンピュータを使った	They demand that all mankind be turned
+3.10	データ化を要求しており、	into data using computers,
+3.11	首謀者の中には既に電脳化した者もいると	and some of the ringleaders are said
+c.00	ご覧のように、各部隊から	to be cyberized already.
+c.01	エリート社員が参加しているようです。	As you can see, elite staff from each unit
+c.02	中でもニューコム側からの参加者が多く、	seem to have joined, many from Neucom,
+c.03	特徴としては、	and notably
+c.04	革新的な実験の被験者リストにも	many of them are also named
+c.05	名前が挙がっている人が多いようです。	on lists of subjects for radical experiments.
+c.06	実際に彼らが肉体を捨てて	Whether they have really cast off
+c.07	電脳化しているのか、詳細は不明ですが、	their bodies is unclear, but
+c.08	このテロ集団の目的は、	the aim of this terror group
+c.09	ハッキリしてきました。	is now becoming clear,
+c.10	言われています。	it is said.

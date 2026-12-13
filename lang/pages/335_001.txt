@@ -1,0 +1,20 @@
+# 335/001/000.u.tim
+3.00	ごめん。	I'm sorry.
+3.01	もう……私、	I... have nowhere
+3.02	どこにも行くとこなくなっちゃった。	left to go now.
+3.03	ここは、私の思っていた場所だと	I believed this was
+3.04	信じてたのに……。	the place I hoped for...
+3.05	いろいろ無くしちゃった。	I've lost so much.
+3.06	何だか馬鹿なのは、	Seems the fool wasn't Fi,
+3.07	フィーじゃなくて私だったみたい。	it was me.
+3.08	──それでも、私は、私。	-- Even so, I am who I am.
+3.09	自分自身とフィーの為、	For myself and for Fi,
+3.10	この戦いにケリをつけるつもりで。	I mean to settle this fight.
+3.11	それから、キミの事も必ず……。	And you, too, I'll surely...
+c.00	だから、私の、最後のわがままを許して。	So forgive me my last selfish wish.
+c.01	──ここから、消える。	-- I'm disappearing from here.
+c.02	そして、何がこの戦いの真実だったのか。	And what the truth of this war was -
+c.03	それだけは、自分の目で見るまで戦う。	I'll fight until I see that with my own eyes.
+c.04	そのつもり。	That's my plan.
+c.05	だから、私を信じて、お願い……だから。	So trust me, please... I'm begging you.
+c.06	──それじゃあ。	-- Goodbye.

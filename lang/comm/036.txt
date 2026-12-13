@@ -1,0 +1,18 @@
+# 036/015.u/001.tim — Keith: chasing Dision from the Sphyrna
+3.00	相棒！　やっぱり現れたな。	Partner! Knew you'd show up.
+3.01	さぁ、あのバカでかいフロートを	Let's go take a look at the monster
+3.02	一撃で沈めた化け物でも	that sank that huge float
+3.03	見物に行こうぜ。	in one shot.
+3.04	くそっ、まず空母から沈める！	Damn, sink the carrier first!
+3.05	ディジョン！	Dision!
+3.06	さぁ……そこから出てこいや！	Come on... come out of there!
+3.07	スフィルナからナイトレーベンと	The Night Raven and fighters have
+3.08	戦闘機が脱出したのを確認した。	escaped from the Sphyrna.
+3.09	ただちにこれを捕捉し、追撃せよ。	Acquire and pursue at once.
+3.10	くそっ、これがディジョンか？	Damn, is this Dision?
+3.11	考えてるヒマねぇや。	No time to think.
+3.12	あの黒いデカブツから墜ちやがれや！	Get out of that big black thing!
+3.13	逃げやがった！　奴はボロボロだ。	He ran! He's in pieces.
+3.14	このまま一気に追うぞ！	Let's chase him down!
+3.15	くそっ、逃げ足だけは速い。	Damn, he sure runs fast.
+3.16	いいか、奴を追うからな！	Listen, we're going after him!

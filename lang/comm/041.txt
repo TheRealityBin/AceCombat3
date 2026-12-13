@@ -1,0 +1,12 @@
+# 041/015.u/001.tim — Dision route: Neucom remnants
+3.00	スフィルナと協力し、	Together with the Sphyrna,
+3.01	ニューコムの残存兵力を完璧に叩く。	we crush what's left of Neucom.
+3.02	ここで奴らとは決着をつける。	We settle this with them here.
+3.03	護衛機もあがってきたか。	Their escorts are up too.
+3.04	ふっふっふ……奴等も必死だな！	Heh heh heh... they're desperate!
+3.05	海上の残存艦隊から大型のミサイルが発射された。	The remaining fleet fired a large missile.
+3.06	映像を送る。墜としてみせろ。	Sending visuals. Shoot it down.
+3.07	くっ！　駄目か……！	Ugh! No good...!
+3.08	私もキミを過信したものだ。	I put too much faith in you.
+3.09	これで、欲に溺れた	That sweeps away the false
+3.10	偽りの科学者どもを一掃、だな。	scientists drowning in greed.

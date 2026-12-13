@@ -1,0 +1,3 @@
+# 151/004/000.u.tim
+3.00	作戦は成功した。	The mission succeeded.
+3.01	ニューコムは有益な人材を失って混乱している模様だ。	Neucom has lost key people and is in disarray.

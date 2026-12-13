@@ -1,0 +1,13 @@
+# 329/001/000.u.tim
+3.00	もしかしたら、もうフィーから	Fi may have already said
+3.01	何か言ってきたかもしれないけど、	something to you, but
+3.02	彼女の相談にのってあげてほしい。	please hear her out.
+3.03	──もう私から彼女に	-- There's not much left
+3.04	してあげられる事って、少ないから。	I can do for her myself.
+3.05	なんか姉妹ゲンカに	Sorry, it looks like I've dragged you
+3.06	巻き込んじゃったみたいになってて、	into a fight between sisters...
+3.07	ごめん……。	I'm sorry...
+3.08	ただ正直な話、	But honestly,
+3.09	途中からこっちに来たから、	since she came here partway,
+3.10	相談出来るような人は	I think you're about the only one
+3.11	キミぐらいしかいないと思うし。	she can talk to.

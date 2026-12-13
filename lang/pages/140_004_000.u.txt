@@ -1,0 +1,3 @@
+# 140/004/000.u.tim
+3.00	ニューコムのナノバイトの暴走は	Thanks to you, Neucom's runaway
+3.01	諸君の活躍により食い止める事ができた。	nanobytes have been stopped.

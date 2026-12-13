@@ -1,0 +1,25 @@
+# 386/001/000.u.tim
+3.00	さて、本日はＵＰＥＯを代表して	Today we have changed part of our program
+3.01	ガブリエル・Ｗ・クラークソン氏を	to welcome as our guest
+3.02	ゲストにお迎えし、	Mr. Gabriel W. Clarkson,
+3.03	番組内容を一部変更して放送しております。	representing UPEO.
+3.04	では、引き続きクラークソンさんに	Mr. Clarkson, if I may continue -
+3.05	お聞きしたいのですが、	according to information we have,
+3.06	こちらで掴んだ情報によりますと、	UPEO is seeking a forum for
+3.07	ＵＰＥＯでは、	dialogue between General Resource
+3.08	先日のフェイス・パーク紛争以降の	and Neucom following the recent
+3.09	ゼネラルリソース、ニューコムの両社に	Faith Park conflict.
+3.10	対話の場を模索しているそうですが？	Is that right?
+3.11	──ええ。	-- Yes.
+c.00	公式、非公式にかかわらず、	Officially or unofficially,
+c.01	一刻も早い両社の関係改善を願うのは、	isn't it only natural for UPEO
+c.02	ＵＰＥＯとして	to hope the two companies'
+c.03	当然の事ではないでしょうか。	relations improve as soon as possible?
+c.04	しかし、具体的な提示がＵＰＥＯ側から	But I think the fighting before UPEO
+c.05	成される前に戦闘が行われた事は、	could make any concrete proposal
+c.06	両社の停戦協定が	proves the ceasefire
+c.07	単なる机上の空論に過ぎなかった事を、	between them was nothing but
+c.08	証明しているように思うのですが。	an empty theory on paper.
+c.09	それぞれの社内で	Within each company
+c.10	一部、防衛部隊の暴走がありますが、	some defense units have gone rogue, but
+c.11	大きな会社レベルでの対話による関係改善は	better ties via company-level dialogue

@@ -1,0 +1,30 @@
+# 027/015.u/001.tim — General route: UPEO hidden hangar, Rena
+3.00	これで私は、キミに一つ借りが出来たな。	Now I owe you one.
+3.01	このあたりにＵＰＥＯの	There should be an unofficial
+3.02	非公式施設があるはずだ。	UPEO facility around here.
+3.03	偵察ポッドで可能な限りデータ収集する。	The recon pod will grab all it can.
+3.04	低空で近づきターゲットを捕捉、	Close in low, acquire the target
+3.05	ポイントを確認しろ。	and confirm the point.
+3.06	雑魚を落とすより	Forget the small fry -
+3.07	隠蔽された格納庫を探せ。	find the hidden hangar.
+3.08	気づかれたか?!	Have they spotted us?!
+3.09	ＵＰＥＯから増援部隊が出たようだな。	UPEO has sent reinforcements.
+3.10	急げ！	Hurry!
+3.11	ゼネラルの忌まわしき過去。	General's cursed past.
+3.12	ここか。	So this is it.
+3.13	こんな場所で、ゼネラル？	General? In a place like this?
+3.14	待て……まさか、レナか？	Wait... Rena, is that you?
+3.15	誰？	Who's there?
+3.16	どうして、ここにあなたがいるの？	Why are you here?
+3.17	翼がまだ眠っているのを	I came to make sure the wings
+3.18	確かめに来た。	are still sleeping.
+3.19	……え？　まだ、翼があるの？	...What? The wings still exist?
+3.20	まだ、わからん。	I don't know yet.
+3.21	しかし、もしそれが事実なら	But if it's true, I mean to
+3.22	時が来たらお前に届けるつもりだ。	bring them to you when the time comes.
+3.23	ディジョン、あなた……。	Dision, you...
+3.24	お前は消えろ！	You, get lost!
+c.00	これ以上の接触は危険だ。	Any more contact is too risky.
+c.01	はい……。	Yes...
+c.02	ＵＰＥＯから増援部隊が出たようだな。	UPEO has sent reinforcements.
+c.03	残らず撃ち落とせ！	Shoot down every last one!

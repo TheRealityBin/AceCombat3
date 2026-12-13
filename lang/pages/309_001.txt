@@ -1,0 +1,25 @@
+# 309/001/000.u.tim
+3.00	今、君が見ているこの録画メッセージは、	This recorded message you are watching
+3.01	ゼネラルの上司として伝えるモノではない。	is not from your superior at General.
+3.02	あくまでも個人的なモノだ。	It is strictly personal.
+3.03	これを見て君が何を判断するのかは、	What you decide after seeing it
+3.04	君次第だ。	is up to you.
+3.05	私はＵＰＥＯから君を誘った事を	I am still proud that I recruited
+3.06	今でも誇りに思っている。	you from UPEO.
+3.07	君のこれまでの働きには本当に驚かされた。	Your work so far has truly amazed me.
+3.08	それは、私の予想を遥かに超えた	It went far beyond
+3.09	モノだった。	what I expected.
+3.10	君はこの世界で、唯一私を消す事が出来る	You are probably the only pilot
+3.11	可能性を持ったパイロットだろう。	in this world who could erase me.
+c.00	だからこそ、私は君が敵となる前に	That is exactly why I send this message
+c.01	このメッセージを伝えるワケだ。	before you become my enemy.
+c.02	──話は極めてシンプルだ。	-- It's very simple.
+c.03	私と私に賛同する者たちは、	In a few days, I and those
+c.04	あと数日後に決起し、	who agree with me will rise up
+c.05	この世界に革命による変革を示す。	and show this world change by revolution.
+c.06	この決起に賛同するメンバーには、	The members joining this uprising
+c.07	ゼネラル、ニューコム、ＵＰＥＯから	include select aces from
+c.08	選抜されたエースが揃っている。	General, Neucom and UPEO.
+c.09	その誰もが、次の世界を自らの手で	All of them are reliable young talents
+c.10	切り開こうと志す頼もしい若き力だ。	set on carving out the next world.
+c.11	君も、この世界を見渡してみるといい。	Take a look at this world yourself.

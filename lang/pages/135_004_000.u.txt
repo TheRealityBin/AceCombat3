@@ -1,0 +1,6 @@
+# 135/004/000.u.tim
+3.00	今回の命令違反に関しては、	As for this breach of orders,
+3.01	侵入したゼネラルリソース機撃退の功績により	thanks to your repelling the intruding General
+3.02	特別に不問とする。	planes, it will be overlooked this time.
+3.03	ただし、作戦外行動について、	However, submit a report on your actions
+3.04	早急に報告書を提出せよ。	outside the mission at once.

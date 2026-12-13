@@ -1,0 +1,19 @@
+# 045/015.u/001.tim — Neucom route: new Neucom plane, Remora
+3.00	ＵＰＥＯのエース！　うちの新型、乗り心地はどう？	UPEO's ace! How's our new model?
+3.01	さぁ、実力みせてもらいましょうか。	Now, show us what you've got.
+3.02	さすが新機種。	That's a new model for you.
+3.03	張りコのトラとは違う！	No paper tiger, this one!
+3.04	アタリマエ！	Naturally!
+3.05	これがニューコムの力でしょ。	That's the power of Neucom.
+3.06	本気？　判断が遅い！	Serious? You're slow to decide!
+3.07	時間……リミット、考えて撃つ。	Time... limit. Think before you shoot.
+3.08	燃料タンクをやる！	Going for the fuel tanks!
+3.09	レーダーを狙う！	Targeting the radar!
+3.10	やっぱり……	I knew it...
+3.11	こっちは戦い方も変わってる。	they fight differently over here.
+3.12	すぐ慣れなさい。	Get used to it fast.
+3.13	腕だけじゃ残れないって事、覚える！	Skill alone won't save you. Learn it!
+3.14	レモラ、モビュラから切り離します。	Remora separating from the Mobura.
+3.15	リリース！	Release!
+c.00	敵の増援部隊が迫っています。	Enemy reinforcements are closing in.
+c.01	引き続き残存兵力を掃討してください。	Please keep mopping up the remainder.

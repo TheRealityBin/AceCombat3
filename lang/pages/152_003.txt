@@ -1,0 +1,9 @@
+# 152/003/000.u.tim
+3.00	ニューコム所属のスペースシャトルが	We have learned that a Neucom space
+3.01	衛星軌道基地から帰還するという情報を入手した。	shuttle is returning from an orbital base.
+3.02	軌道基地から資材を運搬するはずだ。	It should be carrying materials from orbit.
+3.03	これらが奴等の手に渡るとなれば、	If those reach their hands, Neucom
+3.04	ニューコムは今後の兵器開発にあたり、	will gain a big advantage
+3.05	大きなアドバンテージを得る事となる。	in future weapons development.
+3.06	そこで帰還直前の隙を突き、	So, striking just before it lands,
+3.07	シャトルの破壊作戦を行う。	we will destroy the shuttle.

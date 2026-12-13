@@ -1,0 +1,14 @@
+# 330/001/000.u.tim
+3.00	さっき、またケンカしちゃった。	We just had another fight.
+3.01	なんか駄目……。	It's hopeless...
+3.02	どうしても、姉さんが言葉にする	I just can't believe talk like hers
+3.03	科学の力でこの世界を変えるみたいな話って	about changing this world
+3.04	……信じられないし。	with the power of science.
+3.05	それでも、自分がここにいるのは	And when I said I'm only here
+3.06	姉さんが心配だからだって言ったら、	because I'm worried about her,
+3.07	すごく怒られて。	she got really angry.
+3.08	自分のしたい事をしろって。	She said to do what I want.
+3.09	でも、ずっと自由に育ってきた	But for me, who always watched
+3.10	姉さんの後ろ姿を見てきた私には……。	my sister grow up so free...
+3.11	──ねぇ、キミは……	-- Hey, you...
+c.00	何の為に戦っているの？	what are you fighting for?

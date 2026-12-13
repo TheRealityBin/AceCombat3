@@ -1,0 +1,19 @@
+# 048/015.u/001.tim — Neucom route: stopping General
+3.00	目標の位置を目視！	Target position in sight!
+3.01	まず、ゼネラルを阻止！	First, stop General!
+3.02	黙って見てるわけにはいかないよね！	We can't just sit and watch!
+3.03	回収部隊より……援護願います！	Recovery unit... requesting cover!
+3.04	ＮＥＵへ！　任務続行不可能！	To NEU! Cannot continue mission!
+3.05	次、急いでっ！	Next, hurry!
+3.06	トロい……！	Too slow...!
+3.07	敵の増援部隊が迫っています。	Enemy reinforcements are closing in.
+3.08	至急、これらの機動艦隊を	Sink this fleet
+3.09	撃沈してください。	immediately.
+3.10	じゃあ、処分するまでっ！	Then we get rid of them!
+3.11	姉さん……。	Sis...
+3.12	せっかちな性分なんだから！	Always so impatient!
+3.13	第二陣、出動します！	Second wave, moving out!
+3.14	動力部被弾……航行不能！	Power unit hit... can't move!
+3.15	……弱すぎる。	...Too weak.
+3.16	ＮＥＵへ。目標位置へ到達！	To NEU. Reached target position!
+3.17	貴君の健闘に感謝します。	Thank you for your efforts.

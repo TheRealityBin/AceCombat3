@@ -1,0 +1,16 @@
+# 280/001/000.u.tim
+3.00	ご苦労だった。	Good work.
+3.01	まだ不慣れな環境の中で、	I recognize how well you did
+3.02	あそこまでやってくれた事を	in surroundings you're
+3.03	私は認めている。	still not used to.
+3.04	しかし、内部にはキミと、	But inside, voices criticizing you
+3.05	キミを強引に誘った私を批判する声が	and me, for forcing your recruitment,
+3.06	くすぶっている。	are still smoldering.
+3.07	この状態は、	This situation is hardly
+3.08	キミや私にとってベストな環境とは	the best environment
+3.09	言えないだろう。	for you or for me.
+3.10	この声を静めるには、	The only way to quiet them is for you
+3.11	キミが自らの力で認めさせるしかない。	to win them over with your own skill.
+c.00	紛争はますます激化する。	The conflict will intensify.
+c.01	チャンスはある。	You will have your chance.
+c.02	今後の活躍に期待している。	I look forward to your work.

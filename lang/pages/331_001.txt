@@ -1,0 +1,25 @@
+# 331/001/000.u.tim
+3.00	これは、個人的なメールです。	This is a personal mail.
+3.01	閉じたら消去されるようになってますので。	It'll erase itself once you close it.
+3.02	──実は、私……	-- The truth is, I...
+3.03	ニューコムが行う人格のコピー実験に	signed up to take part as a subject
+3.04	被験者として参加しようと思って	in Neucom's personality-copy
+3.05	登録したんだけど	experiments,
+3.06	……会社から止められちゃってて。	...but the company stopped me.
+3.07	それは、立場的な問題とか、	My boss told me to think hard
+3.08	人間関係的な部分で良く考えろなんて	about my position
+3.09	上司に言われたんだけど、	and my relationships, but
+3.10	私には……その発想が既にゼネラル的	to me... that way of thinking
+3.11	じゃないかって。	already sounds like General.
+c.00	立場とか人間関係なんて事を	Cyberizing people is supposed to
+c.01	超えてわかりあう為に、	be for understanding each other beyond
+c.02	人間の電脳化があるはずなのに。	things like position and relationships.
+c.03	そういう意味では、	In that sense, it was a shock
+c.04	ニューコムもまだまだなのかって。	that Neucom still has a long way to go...
+c.05	それがショックだったけど……	but...
+c.06	でも、私は諦めてないから。	I haven't given up.
+c.07	自分でチャンスをつくる！	I'll make my own chance!
+c.08	そんな計画にも、誘われてるし。	I've been invited to a plan like that.
+c.09	その時が来たらちゃんとキミにも話す。	When the time comes, I'll tell you properly.
+c.10	もしも……キミが望むなら、	If... you want it,
+c.11	私と一緒にチャンスを手にしてほしいとも	I'd like you to take that chance with me

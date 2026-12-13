@@ -1,0 +1,30 @@
+# 051/015.u/001.tim — Neucom route: Megafloat burning, chasing Dision
+3.00	ディジョン……あの男。	Dision... that man.
+3.01	レナをナイトレーベンに乗せ、	He said he'd put Rena in the Raven
+3.02	メガフロートを沈めるって言ってた。	and sink the Megafloat.
+3.03	これ以上、誰の好きにもさせない。	No one gets their way anymore.
+3.04	さぁ、追うからね！	Come on, we're going after him!
+3.05	メガフロートが……燃えてる。	The Megafloat... it's burning.
+3.06	ゼネラルは、まだレナの事を知らないはず。	General shouldn't know about Rena yet.
+3.07	早く化け物こうもりを探して！	Find that monster bat, quick!
+3.08	雑魚どもが、チョロチョロっ！	Small fry, scurrying around!
+3.09	相手はゼネラルじゃない……	General isn't the enemy...
+3.10	敵は、ディジョンだけ！	the only enemy is Dision!
+3.11	あ、あれは何?!	Wh-what is that?!
+3.12	凄い威力……！	Such power...!
+3.13	あ、あれの母艦……スフィルナをやらなきゃ	Its mothership... unless we get the Sphyrna
+3.14	クーデターを止められない！	we can't stop the coup!
+3.15	叩くからっ！	I'm hitting it!
+3.16	ディジョン！	Dision!
+3.17	あんたのエゴに騙されて	Pay for all the people who died
+3.18	死んだ人々の報いを受けろっ！	deceived by your ego!
+3.19	騙されただと?!	Deceived, you say?!
+3.20	オマエは、オマエの幼稚な夢を	You were only dreaming
+3.21	見てただけのくせに。	your own childish dream.
+3.22	都合のいい！	How convenient!
+3.23	それはこっちのセリフっ！	That's my line!
+3.24	やったの?!	Did we get him?!
+c.00	フィー、見てた？	Fi, did you see?
+c.01	見つけた！	Found it!
+c.02	……ディジョン。	...Dision.
+c.03	あ……見つけた！　追いかけるっ！	Ah... found him! Going after him!

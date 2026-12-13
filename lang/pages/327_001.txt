@@ -1,0 +1,21 @@
+# 327/001/000.u.tim
+3.00	ニュース見た？	Seen the news?
+3.01	もう誰にも止められないところまで	I feel like it's gone past
+3.02	来てる気がする。	where anyone can stop it.
+3.03	結局、どっちも自分たち以外を	In the end, all I can tell is that
+3.04	認めたくないってことしかわからないし。	neither side will accept anyone but itself.
+3.05	ＵＰＥＯもクラークソン代表がいなくなって	And with Director Clarkson gone, UPEO
+3.06	ただのゼネラル関連企業って感じで……。	feels like just another General affiliate...
+3.07	今、国っていうものや	Nations and politics
+3.08	政治っていうものが力をなくして、	have lost their power,
+3.09	経済がゼネラルを巨大な力にして、	the economy made General a giant,
+3.10	今度は経済を科学が否定しようとして──。	and now science tries to deny the economy --.
+3.11	いつになっても戦いはなくならない。	The fighting never goes away.
+c.00	ＳＡＲＦにいた時には、自分が戦う目的が、	In SARF, the reason I fought
+c.01	戦いをやめさせる為にあったけど……	was to make the fighting stop...
+c.02	ニューコムの科学が──ここの科学者たちが	but I can't believe that Neucom's science --
+c.03	言うような素晴らしい未来をつくるとも	its scientists -- will make the wonderful
+c.04	……私には、思えない。	future they talk about.
+c.05	──それでも自分がここにいるのは、	-- I realized the only reason I'm still here
+c.06	姉さんやキミと飛びたいって事しか	is that I want to fly
+c.07	なくなってるのに……気がついたんだ。	with my sister and you...

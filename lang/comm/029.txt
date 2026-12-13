@@ -1,0 +1,17 @@
+# 029/015.u/001.tim — General route: intercepting Clarkson
+3.00	ゼネラルリソース機に告ぐ！	Attention, General Resource aircraft!
+3.01	これ以上接近すれば攻撃する。	Come any closer and we will fire.
+3.02	退去せよ！	Withdraw!
+3.03	やはり墜とすしかないな。	Guess we'll have to shoot it down.
+3.04	敵の護衛は少数だ。	The enemy escort is small.
+3.05	手短に決める。	Let's make this quick.
+3.06	寝首を掻くようで乗らないがな。	Feels like a sneak attack, though.
+3.07	その甘さが、破滅を招く。	That softness leads to ruin.
+3.08	俺は気分じゃない。	I'm not in the mood.
+3.09	……撃てないな。	...I can't shoot.
+3.10	では、キミが撃て。	Then you shoot.
+3.11	偽りの平和を願う者たち……。	You who wish for a false peace...
+3.12	目覚めるがいい！	time to wake up!
+3.13	作戦任務終了だ。空中給油を許可する。	Mission over. Cleared to refuel.
+3.14	給油ブーム接続位置まで	Please move up to the
+3.15	前進してください。	boom connect position.

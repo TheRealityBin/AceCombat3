@@ -1,0 +1,5 @@
+Tele-existence: a system that separates a weapon's controls so it can be flown from far away.
+
+The pilot links neurally from a coffin set at a remote site and flies the weapon by tele-existence via In-sa-net.
+
+Because it runs over In-sa-net, data flow has a time lag, and the system can't get full performance from the weapon.

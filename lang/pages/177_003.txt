@@ -1,0 +1,5 @@
+# 177/003/000.u.tim
+3.00	ウロボロスの空中空母スフィルナは	Ouroboros's air carrier Sphyrna
+3.01	予想以上の戦力です。	is stronger than we expected.
+3.02	引き続きスフィルナを攻撃し、	Keep attacking the Sphyrna
+3.03	何としても撃破してください。	and destroy it, whatever it takes.

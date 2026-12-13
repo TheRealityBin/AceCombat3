@@ -1,0 +1,7 @@
+# 256/001/000.u.tim
+3.00	──まだ、帰ってない……か。	-- Not back yet... huh.
+3.01	あっ！　お帰り。	Oh! Welcome back.
+3.02	パーク司令から聞いたわ。	Commander Park told me.
+3.03	ゼネラルのエースと	You went toe to toe
+3.04	渡りあったらしいじゃない。	with General's ace, I hear.
+3.05	かなり悔しいけど、キミの事……認める。	It really bugs me, but... I admit you're good.

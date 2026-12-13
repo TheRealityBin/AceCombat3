@@ -1,0 +1,4 @@
+# 156/004/000.u.tim
+3.00	ニューコムの補給ドックの破壊に成功。	Neucom's supply dock destroyed.
+3.01	艦隊の戦力を相当量、削ることが出来た。	We cut their fleet's strength considerably.
+3.02	しかし、ディジョンの行動については詳細不明である。	But details of Dision's actions are unknown.

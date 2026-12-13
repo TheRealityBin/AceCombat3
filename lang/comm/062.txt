@@ -1,0 +1,45 @@
+# 062/015.u/001.tim — Dision route end: UPEO strike, Yoko flashback
+3.00	……よし。ゼネラルも墜ち、ニューコムも沈んだな。	...Good. General has fallen, Neucom has sunk.
+3.01	最後は、わかっているだろう？	And last... you know, don't you?
+3.02	どうした……大丈夫か？	What's wrong... are you all right?
+3.03	混乱したＵＰＥＯを叩くぞ！	We strike UPEO while it's in chaos!
+3.04	とりあえず、完成。	Done, for now.
+3.05	……ね、もういいわよ。	...Hey, that's enough.
+3.06	ねえ、もういいわよ。	Hey, you can stop now.
+3.07	おい、君。本当に寝ちゃったの？	Hey, you. Did you really fall asleep?
+3.08	おはよう。	Good morning.
+3.09	終わったのか？	Is it over?
+3.10	成功よ。	It worked.
+3.11	だったら……早いとこ頭についてる	Then... hurry and take this
+3.12	この邪魔なやつを取ってくれ。	annoying thing off my head.
+3.13	ハイハイ。	Yes, yes.
+3.14	キミのコピーはもうあっちで起動してる。	Your copy is already running over there.
+3.15	ほら……見て、このカメラ。こっちを見てる。	Look... this camera. It's watching us.
+3.16	ダレダ？	WHO IS IT?
+3.17	ヨーコ、もう、終わったんだろ？	Yoko, it's over now, right?
+3.18	ちょっとまじめに！　後にしなさい！	Hey, be serious! Not now!
+3.19	ヨーコ！	Yoko!
+3.20	オレハココニイルゾ！　キコエナイノカ？	I AM HERE! CAN'T YOU HEAR ME?
+3.21	ヨーコ！　ヤメロ！	YOKO! STOP!
+3.22	ソイツハオレジャナイ！　ヨーコォーッ！	THAT ISN'T ME! YOKOOO!
+3.23	ココは？	Where is this?
+3.24	ナンダ、コイツラは？	Who are these people?
+c.00	爆破する気か？	You mean to blow it up?
+c.01	ターゲットは確認したか？	Have you confirmed the target?
+c.02	二人しかいません。	There are only two of them.
+c.03	よし、巻き添えはあの男だけで十分。	Good. That man is enough collateral.
+c.04	あと……三十秒。	Thirty... seconds left.
+c.05	撤収！	Pull out!
+c.06	……テロか！	...Terrorists!
+c.07	ヨーコ、逃げろ！　ヨーコォ！	Yoko, run! Yokooo!
+c.08	くっ、ダメだっ！　キコエテない！	Ugh, no! SHE CAN'T HEAR me!
+c.09	よーこ！　よーこ！	Yoko! Yoko!
+c.10	はやくっ！	Hurry!
+c.11	ハヤクキヅイテくれ！	PLEASE, NOTICE ME!
+c.12	ヨーコっ！　ヨーコぉ！	Yoko! Yokooo!
+c.13	ヨーコォォォォォォッ！	YOKOOOOOOO!
+c.14	ナゼ、オレはまだシンデいないんだ……	WHY am I still not DEAD...
+c.15	……ヨーコっ……	...Yoko...
+c.16	オマエはオレにナニをしたんだ……。	WHAT did you do to me...
+c.17	ん？	Hm?
+c.18	そうか……。	I see...

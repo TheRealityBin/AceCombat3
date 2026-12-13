@@ -1,0 +1,5 @@
+# 007/015.u/001.tim
+3.00	作戦の成功を確認。	Mission success confirmed.
+3.01	引き続き火口部周辺の施設を掃討せよ。	Now sweep the facilities by the crater.
+3.02	ようよう、結構、見せてくれるな。	Well, well. Not bad at all.
+3.03	ＳＡＲＦのエースにでもなるつもり？	Out to be SARF's ace or something?

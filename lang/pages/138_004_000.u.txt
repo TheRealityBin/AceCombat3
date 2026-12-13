@@ -1,0 +1,3 @@
+# 138/004/000.u.tim
+3.00	ゼネラルリソースの攻撃を阻止、	General Resource's attack was stopped,
+3.01	ニューコムのロケットは無事、軌道に乗った。	and Neucom's rocket safely reached orbit.

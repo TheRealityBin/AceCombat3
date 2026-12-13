@@ -1,0 +1,12 @@
+# 286/001/000.u.tim
+3.00	……ん、いないようだな。	...Hm, not here, I see.
+3.01	オマエにひとこと言っておく。	Let me tell you one thing.
+3.02	あらゆる戦闘は、スピードで全てが決まる。	In any fight, speed decides everything.
+3.03	オマエが今回のような	If you keep fighting
+3.04	戦い方を続けるのなら、	like you did this time,
+3.05	長生きは無理だな。	you won't live long.
+3.06	これからは、もう少しその事を考えて	From now on, think about that
+3.07	行動しろ。	a bit more when you act.
+3.08	大体、俺たちが	Besides, there's no way
+3.09	オマエのサポートをする事など、	we're ever going
+3.10	あり得ないのだからな。	to support you.

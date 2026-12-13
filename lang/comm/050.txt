@@ -1,0 +1,36 @@
+# 050/015.u/001.tim — coup route: rescuing the Night Raven pilot from UPEO
+3.00	ありがとう。	Thank you.
+3.01	キミは説明もしてなかったのに	You trusted me even though
+3.02	私を信じてくれた。	I never explained.
+3.03	だから、どんな事があっても	So no matter what happens,
+3.04	キミの事を守る。	I'll protect you.
+3.05	我々の革命に必要な最終兵器	We will rescue from UPEO the pilot
+3.06	『ナイトレーベン』のパイロットを	of the "Night Raven", the ultimate
+3.07	ＵＰＥＯから救出する。	weapon our revolution needs.
+3.08	まずＵＰＥＯ基地を襲撃し、	First, raid the UPEO base
+3.09	地上部隊を排除。	and clear the ground forces.
+3.10	救出機が滑走路に着陸	Your task is to let the rescue
+3.11	出来るようにするのがキミの任務だ。	plane land on the runway.
+3.12	なお、キミには	For this, we have prepared
+3.13	ニューコムの新型コフィンを	a new Neucom Coffin
+3.14	用意しておいた。	for you.
+3.15	健闘を祈る。	Good luck.
+3.16	邪魔をする奴だけを叩いて！	Only hit the ones in our way!
+3.17	どうだ……自分の古巣や	Well... how does it feel
+3.18	元同僚を叩く気分は。	to hit your old nest and old comrades?
+3.19	さぞや爽快だろう。	Refreshing, I'm sure.
+3.20	着陸した！	Landed!
+3.21	これよりパイロット救出に向かいます。	Going to rescue the pilot.
+3.22	上空から援護しなさい！	Cover us from above!
+3.23	パイロット救出に成功！	Pilot rescued!
+3.24	離陸できるように進路を確保！	Clear a path so we can take off!
+c.00	さぁ、空母に戻ろう。	Now, back to the carrier.
+c.01	早くしないと逃げ切れない！	Hurry or we won't get away!
+c.02	シンシア機をやらせるな！	Don't let them get Cynthia!
+c.03	大事なパイロットがいる。	She has a precious pilot aboard.
+c.04	どうしても必要なのだ。	We need her, no matter what.
+c.05	まさか、ＵＰＥＯのアイドルが	No way... UPEO's idol
+c.06	相手とは……！	is our enemy...!
+c.07	そうだ。レナは無事だな。	Yes. Rena is safe, then.
+c.08	救出ご苦労だった。	Good work on the rescue.
+c.09	帰還するぞ。	Heading back.

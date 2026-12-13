@@ -1,0 +1,9 @@
+# 314/001/000.u.tim
+3.00	さすがだな。	You're something else.
+3.01	あの戦況で俺よりも撃墜数が勝るとはな。	Out-scoring me in a fight like that.
+3.02	どうやら、俺も奴の一件で	Seems I got too hot-headed
+3.03	頭に血が上りすぎたようだしな。	over the business with him.
+3.04	オマエのおかげで、少し冷静になれた。	Thanks to you, I cooled down a bit.
+3.05	しかし……な。	But... you know.
+3.06	それでも、奴とのケリは俺が必ずつける。	I'll still settle things with him myself.
+3.07	それだけは、覚えておいてくれ。	Remember that much.

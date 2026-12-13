@@ -1,0 +1,12 @@
+# 284/001/000.u.tim
+3.00	作戦はクリアした。	The mission is cleared.
+3.01	どうやらキースとの連携も	You seem to have worked
+3.02	巧く出来たようだ。	well with Keith, too.
+3.03	奴もキミの実力を評価していた。	He rated your skill highly.
+3.04	この調子でこれからも頼む。	Keep it up.
+3.05	我々の戦いは、まだ始まったばかりだ。	Our fight has only just begun.
+3.06	メガフロートの一件で、	The Megafloat affair
+3.07	ニューコム側もかなりの軍事力を	will have shown you that
+3.08	持っている事が	Neucom has considerable
+3.09	キミにもわかっただろう。	military strength too.
+3.10	では。	Until then.

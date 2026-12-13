@@ -1,0 +1,9 @@
+# 304/001/001.u.tim
+3.00	打ち上げが計画されている情報を掴んだ。	launch is planned, we have learned.
+3.01	その隙に空挺部隊アントリオンを送り、	We'll use the opening to send in the Antlion
+3.02	ニューコムのテクノロジーをごっそり頂く。	airborne unit and grab Neucom's technology.
+3.03	アントリオンの援軍申請に関しても、	The request for Antlion reinforcements
+3.04	上から直に認められている。	was approved directly from the top.
+3.05	──私は信じている。	-- I believe it.
+3.06	この目的には、義がある事を！	That there is justice in this aim!
+3.07	……それでは。	...Until then.

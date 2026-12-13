@@ -1,0 +1,23 @@
+# 377/001/000.u.tim
+3.00	はい、こちらはポート・エドワーズ上空まで	Yes, we're flying a few kilometers
+3.01	数キロを飛んでいるところで……	from the skies over Port Edwards...
+3.02	ご覧になれますでしょうか？	can you see?
+3.03	ポート・エドワーズから、	Several plumes of black smoke
+3.04	黒煙がいくつもあがっています。	are rising from Port Edwards.
+3.05	その上空では、	And above it, many fighters
+3.06	ニューコム、ゼネラルリソース	launched from both companies' bases,
+3.07	両企業の基地より出撃した	Neucom and General Resource,
+3.08	多数の戦闘機の姿が……あっ！	can be seen... ah!
+3.09	また爆発です！	Another explosion!
+3.10	もの凄い音がしました！	What a tremendous noise!
+3.11	みなさんには、わたしの声が届いて……。	I hope you can all hear me...
+c.00	はい、スタジオです。	Yes, this is the studio.
+c.01	ここでもう一度、今までの情報を整理し、	Let's sum up what we know
+c.02	繰り返しお伝えする事にしましょう。	once more and repeat it.
+c.03	本日午後、ＵＳＥＡのポート・エドワーズで	This afternoon in Port Edwards, USEA,
+c.04	ゼネラルリソースとニューコムが、	General Resource and Neucom
+c.05	交戦状態に突入しました。	entered a state of war.
+c.06	そしてその戦いは、現在も続いています。	The fighting is still going on.
+c.07	ＮＵＮ──新国際連合では、	The NUN -- Neo United Nations --
+c.08	事態を解決する為、	has decided to send UPEO peacekeeping
+c.09	ＵＰＥＯの治安維持部隊の派遣を決定……。	units to resolve the situation...

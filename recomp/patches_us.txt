@@ -1,0 +1,4 @@
+# USA build: same widescreen patches as patches_jp.txt, at the USA addresses (found by signature mapping).
+8005e484 { s64 v_=((s64)(s32)R[17]*65536)/gte_ws_scale; R[17]=(u32)(s32)(v_>0x7fff?0x7fff:v_); }
+8003f094 R[4]=(u32)(u16)WS_X((s16)R[4]);
+8003f0c0 R[2]=(u32)(u16)WS_X((s16)R[2]);

@@ -1,0 +1,5 @@
+# 115/004.u/NNN.tim — screen setup / brightness messages
+018.0	枠内のマークが、ちょうど一つに見えるように、テレビの明るさ	Adjust your TV brightness so the marks in the
+018.1	を調整すると、最適な明るさでゲームをお楽しみいただけます。	frame look like one, for the best picture.
+106.0	画面位置を設定します。	Set the screen position.
+106.1	枠が見えるように画面位置を調整してください。	Adjust it so the frame is visible.
